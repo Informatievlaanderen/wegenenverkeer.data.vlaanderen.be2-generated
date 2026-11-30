@@ -1,7 +1,7 @@
 {
   "title": "UPS",
   "type": "object",
-  "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren",
+  "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren.",
   "properties": {
     "@id": {
       "type": "string",
@@ -58,7 +58,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/UPS.bestekpostnummer"
       },
@@ -78,6 +78,56 @@
     },
     "asset-Versie": {
       "$ref": "#/components/schemas/AssetVersie"
+    },
+    "sturing": {
+      "type": "array",
+      "description": "Deze relatie geeft aan of er een of andere vorm van dataverkeer is tussen 2 onderdelen. Een wegverlichtingstoestel dat aan staat wordt ook als sturing beschouwd, in dit geval is het een lang ononderbroken elektrisch aan-signaal. Deze relatie heeft geen richting. Lijst van RadioheruitzendModule items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/UPS"
+          },
+          {
+            "$ref": "#/components/schemas/Netwerkelement"
+          },
+          {
+            "$ref": "#/components/schemas/Signaalfilter"
+          },
+          {
+            "$ref": "#/components/schemas/Alarmmodule"
+          },
+          {
+            "$ref": "#/components/schemas/DABRepeater"
+          },
+          {
+            "$ref": "#/components/schemas/SignaalControleModule"
+          },
+          {
+            "$ref": "#/components/schemas/Radiolistener"
+          },
+          {
+            "$ref": "#/components/schemas/FMRepeaterBox"
+          },
+          {
+            "$ref": "#/components/schemas/Omvormer"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "UPS": "#/components/schemas/UPS",
+            "Netwerkelement": "#/components/schemas/Netwerkelement",
+            "Signaalfilter": "#/components/schemas/Signaalfilter",
+            "Alarmmodule": "#/components/schemas/Alarmmodule",
+            "DABRepeater": "#/components/schemas/DABRepeater",
+            "SignaalControleModule": "#/components/schemas/SignaalControleModule",
+            "Radiolistener": "#/components/schemas/Radiolistener",
+            "FMRepeaterBox": "#/components/schemas/FMRepeaterBox",
+            "Omvormer": "#/components/schemas/Omvormer"
+          }
+        }
+      },
+      "minItems": 1
     },
     "naampad": {
       "$ref": "#/components/schemas/UPS.naampad"

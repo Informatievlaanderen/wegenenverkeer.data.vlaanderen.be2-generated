@@ -102,10 +102,10 @@
     a shacl:PropertyShape;
     rdfs:label "naam"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is."@nl;
-    rdfs:comment "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    rdfs:comment "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#AIMNaamObject.Naam>;
     shacl:class xsd:string;
-    shacl:description "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    shacl:description "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naam"@nl;
@@ -165,7 +165,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "bestekpostnummer"@nl;
-    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
+    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
     rdfs:comment "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#AIMObject.Bestekpostnummer>;
     shacl:class xsd:string;
@@ -187,10 +187,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "datum oprichting object"@nl;
-    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#AIMObject.DatumOprichtingObject>;
     shacl:class xsd:date;
-    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "datum oprichting object"@nl;
@@ -261,7 +261,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#AanvullendeGeometrieShape> a shacl:NodeShape;
   rdfs:label "Aanvullende geometrie"@nl;
-  rdfs:comment "Beschrijft een geometrie die aanvullend is bij de de werking van een asset maar beschrijft niet de asset zelf, bv. een detailplan of een werkingsgebied met een specifieke locatie, enz...De aanvullende geometrie kan al dan niet een bijlage bevatten."@nl;
+  rdfs:comment "<memo>"@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#AanvullendeGeometrie>;
   shacl:closed false;
   shacl:property [
@@ -364,10 +364,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "huisnummer"@nl;
-    rdfs:comment "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."@nl;
+    rdfs:comment "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Adres.Huisnummer>;
     shacl:class xsd:string;
-    shacl:description "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."@nl;
+    shacl:description "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "huisnummer"@nl;
@@ -464,7 +464,16 @@
     shacl:class dc:Agent;
     shacl:description "Koppelt een natuurlijk persoon,rechtspersoon of een hoedanigheid (een functie eerder dan de persoon die de functie uitoefent) aan een object in een bepaalde rol."@nl;
     shacl:name "heeft betrokkene"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/#heeft%20betrokkene>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#heeft%20betrokkene>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "heeft betrokkene"@nl;
+    rdfs:comment "Koppelt een natuurlijk persoon,rechtspersoon of een hoedanigheid (een functie eerder dan de persoon die de functie uitoefent) aan een object in een bepaalde rol."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Agent.HeeftBetrokkene>;
+    shacl:class dc:Agent;
+    shacl:description "Koppelt een natuurlijk persoon,rechtspersoon of een hoedanigheid (een functie eerder dan de persoon die de functie uitoefent) aan een object in een bepaalde rol."@nl;
+    shacl:name "heeft betrokkene"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#heeft%20betrokkene>
   ];
   shacl:targetClass dc:Agent .
 
@@ -574,14 +583,14 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#BevestigingShape> a shacl:NodeShape;
   rdfs:label "Bevestiging"@nl;
-  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
+  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Bevestiging>;
   shacl:closed false;
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#BijlageShape> a shacl:NodeShape;
   rdfs:label "Bijlage"@nl;
-  <http://purl.org/vocab/vann/usageNote> "Voor bijlagen die meerdere assettypes behandelen of aanvullende informatie bieden. Voor specifieke informatie van de asset, en waarvoor een eigenschap gedefinieerd is bv. technische fiche, detailplan, moet deze opgenomen worden via deze eigenschap."@nl;
+  <http://purl.org/vocab/vann/usageNote> "Voor bijlagen die meerdere assettypes behandelen of aanvullende informatie bieden. Voor specifieke informatie van de asset, en waarvoor een eigenschap gedefinieerd is bijvoorbeeld technische fiche, detailplan, moet deze opgenomen worden via deze eigenscha"@nl;
   rdfs:comment "Een bestand (document,afbeelding,...) dat behoort tot 1 of meerdere assets."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Bijlage>;
   shacl:closed false;
@@ -638,11 +647,11 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "website URL"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://xmlns.com/foaf/0.1/page"@nl;
-    rdfs:comment "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://xmlns.com/foaf/0.1/page."@nl;
+    rdfs:comment "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#BijlageToegangsprocedure.WebsiteURL>;
     shacl:class xsd:anyURI;
-    shacl:description "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden"@nl;
+    shacl:description "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "website URL"@nl;
@@ -672,7 +681,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#BooleanShape> a shacl:NodeShape;
   rdfs:label "Boolean"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#boolean"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#boolean."@nl;
   rdfs:comment "Beschrijft een boolean volgens http://www.w3.org/2001/XMLSchema#boolean."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Boolean>;
   shacl:closed false;
@@ -686,18 +695,18 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "contactnaam"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://xmlns.com/foaf/0.1/name"@nl;
-    rdfs:comment "Naam van bv. de persoon die men kan contacteren."@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://xmlns.com/foaf/0.1/name."@nl;
+    rdfs:comment "Naam van bijvoorbeeld de persoon die men kan contacteren."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Contactnaam>;
     shacl:class xsd:string;
-    shacl:description "Naam van bv. de persoon die men kan contacteren."@nl;
+    shacl:description "Naam van bijvoorbeeld de persoon die men kan contacteren."@nl;
     shacl:maxCount 1;
     shacl:name "contactnaam"@nl;
     shacl:path schemas:ContactPoint\.contactnaam
   ], [
     a shacl:PropertyShape;
     rdfs:label "email"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://schema.org/email"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://schema.org/email."@nl;
     rdfs:comment "Email-adres waarnaar men kan mailen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Email>;
     shacl:class xsd:string;
@@ -708,7 +717,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "telefoon"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://schema.org/telephone"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://schema.org/telephone."@nl;
     rdfs:comment "Telefoonnummer waarop men kan bellen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Telefoon>;
     shacl:class xsd:string;
@@ -719,7 +728,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "fax"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://schema.org/faxNumber"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://schema.org/faxNumber."@nl;
     rdfs:comment "Faxnummer waarnaar men kan faxen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Fax>;
     shacl:class xsd:string;
@@ -740,7 +749,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "website"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://xmlns.com/foaf/0.1/page"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://xmlns.com/foaf/0.1/page."@nl;
     rdfs:comment "Website waarnaar men kan surfen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Website>;
     shacl:class xsd:string;
@@ -751,7 +760,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "beschikbaarheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://schema.org/hoursAvailable"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://schema.org/hoursAvailable."@nl;
     rdfs:comment "Periode waarin contact kan worden opgenomen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Beschikbaarheid>;
     shacl:class schemas:OpeningHoursSpecification;
@@ -761,7 +770,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "adres"@nl;
-    <http://purl.org/vocab/vann/usageNote> "http://www.w3.org/ns/locn#address"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie http://www.w3.org/ns/locn#address."@nl;
     rdfs:comment "Adres dat men kan aanschrijven of bezoeken."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Contactinfo.Adres>;
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres>;
@@ -774,7 +783,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#DatumShape> a shacl:NodeShape;
   rdfs:label "Datum"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#date"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#date."@nl;
   rdfs:comment "Beschrijft een datum volgens http://www.w3.org/2001/XMLSchema#date."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Datum>;
   shacl:closed false;
@@ -782,7 +791,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#DatumtijdShape> a shacl:NodeShape;
   rdfs:label "Datumtijd"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#dateTime"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#dateTime.."@nl;
   rdfs:comment "Beschrijft een datumtijd volgens http://www.w3.org/2001/XMLSchema#dateTime."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Datumtijd>;
   shacl:closed false;
@@ -790,7 +799,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#DecimaalGetalShape> a shacl:NodeShape;
   rdfs:label "Decimaal getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#decimal"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#decimal."@nl;
   rdfs:comment "Beschrijft een decimaal getal volgens http://www.w3.org/2001/XMLSchema#decimal."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#DecimaalGetal>;
   shacl:closed false;
@@ -971,7 +980,7 @@
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#HeeftBetrokkene> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#HeeftBijlageShape> a shacl:NodeShape;
-  rdfs:label "HeeftBijlage"@nl;
+  rdfs:label "Heeft bijlage"@nl;
   rdfs:comment "Deze relatie legt een link tussen een object/onderdeel/installatie en een (bestands)bijlage. De richting loopt vanuit het fysiek object naar de bijlage."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#HeeftBijlage>;
   shacl:closed false;
@@ -1053,7 +1062,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mo\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mo\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#KwantitatieveWaardeInMaand.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
@@ -1084,7 +1093,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"V\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"V\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#KwantitatieveWaardeInVolt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
@@ -1112,10 +1121,10 @@
     a shacl:PropertyShape;
     rdfs:label "naampad"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient consistent te zijn met de naam."@nl;
-    rdfs:comment "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    rdfs:comment "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#NaampadObject.Naampad>;
     shacl:class xsd:string;
-    shacl:description "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    shacl:description "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naampad"@nl;
@@ -1125,7 +1134,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#NatuurlijkGetalShape> a shacl:NodeShape;
   rdfs:label "Natuurlijk getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger."@nl;
   rdfs:comment "Beschrijft een natuurlijk getal volgens http://www.w3.org/2001/XMLSchema#nonNegativeInteger."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#NatuurlijkGetal>;
   shacl:closed false;
@@ -1139,6 +1148,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "openingstijd"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie https://schema.org/opens."@nl;
     rdfs:comment "Het tijdsstip waarop de opening plaatsvindt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Openingsurenspecificatie.Openingstijd>;
     shacl:class xsd:time;
@@ -1146,10 +1156,11 @@
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "openingstijd"@nl;
-    shacl:path schemas:opens
+    shacl:path schemas:OpeningHoursSpecification\.openingstijd
   ], [
     a shacl:PropertyShape;
     rdfs:label "sluitingstijd"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie https://schema.org/closes."@nl;
     rdfs:comment "Het tijdsstip waarop de sluiting plaatsvindt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Openingsurenspecificatie.Sluitingstijd>;
     shacl:class xsd:time;
@@ -1157,10 +1168,11 @@
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "sluitingstijd"@nl;
-    shacl:path schemas:closes
+    shacl:path schemas:OpeningHoursSpecification\.sluitingstijd
   ], [
     a shacl:PropertyShape;
     rdfs:label "weekdag"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Zie https://schema.org/dayOfWeek."@nl;
     rdfs:comment "Een dag uit de week incl. weekenddagen."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Openingsurenspecificatie.Weekdag>;
     shacl:class schemas:DayOfWeek;
@@ -1168,7 +1180,7 @@
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "weekdag"@nl;
-    shacl:path schemas:dayOfWeek
+    shacl:path schemas:OpeningHoursSpecification\.weekdag
   ];
   shacl:targetClass schemas:OpeningHoursSpecification .
 
@@ -1181,7 +1193,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#StringShape> a shacl:NodeShape;
   rdfs:label "String"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#string"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#string."@nl;
   rdfs:comment "Beschrijft een tekstregel volgens http://www.w3.org/2001/XMLSchema#string."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#String>;
   shacl:closed false;
@@ -1215,7 +1227,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#TijdShape> a shacl:NodeShape;
   rdfs:label "Tijd"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#time"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#time."@nl;
   rdfs:comment "Beschrijft een tijd volgens http://www.w3.org/2001/XMLSchema#time."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Tijd>;
   shacl:closed false;
@@ -1343,10 +1355,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "opmerking"@nl;
-    rdfs:comment "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)"@nl;
+    rdfs:comment "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#Toegangstijden.Opmerking>;
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteTekstblok>;
-    shacl:description "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)"@nl;
+    shacl:description "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "opmerking"@nl;
@@ -1356,7 +1368,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#URIShape> a shacl:NodeShape;
   rdfs:label "URI"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#anyURI"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#anyURI."@nl;
   rdfs:comment "Een tekstwaarde die een verwijzing naar meer informatie van het element bevat volgens http://www.w3.org/2001/XMLSchema#anyURI ."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aim-object/ontwerpdocument/DEV#URI>;
   shacl:closed false;

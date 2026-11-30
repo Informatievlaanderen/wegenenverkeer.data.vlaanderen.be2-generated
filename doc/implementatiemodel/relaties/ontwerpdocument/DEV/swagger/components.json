@@ -711,7 +711,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -790,60 +790,6 @@
           },
           "isActief": {
             "$ref": "#/components/schemas/HeeftBijlage.isActief"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          }
-        },
-        "required": [
-          "@type",
-          "asset-Id",
-          "asset-IdBron-Asset",
-          "asset-IdDoel-Asset",
-          "typeURI",
-          "isActief",
-          "asset-Versie"
-        ]
-      },
-      "Realiseert.typeURI": {
-        "title": "Realiseert.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "Realiseert.isActief": {
-        "title": "Realiseert.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "Realiseert": {
-        "title": "Realiseert",
-        "type": "object",
-        "description": "Verwijst naar een extern element in een extern vocabularium.",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse Realiseert)",
-            "pattern": "^Realiseert$"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "asset-IdBron-Asset": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "asset-IdDoel-Asset": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/Realiseert.typeURI"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/Realiseert.isActief"
           },
           "asset-Versie": {
             "$ref": "#/components/schemas/AssetVersie"
@@ -1035,7 +981,7 @@
       "IsSoftwareOnderdeelVan": {
         "title": "IsSoftwareOnderdeelVan",
         "type": "object",
-        "description": "Deze relatie geeft de link aan tussen een software onderdeel en een ander software onderdeel waarbij de eerste bv. een service is van een grotere software.",
+        "description": "Deze relatie geeft de link aan tussen een software onderdeel en een ander software onderdeel waarbij de eerste bijvoorbeeld een service is van een grotere software.",
         "properties": {
           "@id": {
             "type": "string",
@@ -1237,60 +1183,6 @@
           "asset-Versie"
         ]
       },
-      "IsOntwerpVan.typeURI": {
-        "title": "IsOntwerpVan.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "IsOntwerpVan.isActief": {
-        "title": "IsOntwerpVan.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "IsOntwerpVan": {
-        "title": "IsOntwerpVan",
-        "type": "object",
-        "description": "Het verkeersbord of markering in ontwerp is een wijziging van een bestaand bord of markering.",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse IsOntwerpVan)",
-            "pattern": "^IsOntwerpVan$"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "asset-IdBron-Asset": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "asset-IdDoel-Asset": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/IsOntwerpVan.typeURI"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/IsOntwerpVan.isActief"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          }
-        },
-        "required": [
-          "@type",
-          "asset-Id",
-          "asset-IdBron-Asset",
-          "asset-IdDoel-Asset",
-          "typeURI",
-          "isActief",
-          "asset-Versie"
-        ]
-      },
       "IsAdministratiefOnderdeelVan.typeURI": {
         "title": "IsAdministratiefOnderdeelVan.typeURI",
         "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
@@ -1399,21 +1291,21 @@
           "asset-Versie"
         ]
       },
-      "HeeftV-Plan.typeURI": {
-        "title": "HeeftV-Plan.typeURI",
+      "HeeftVplan.typeURI": {
+        "title": "HeeftVplan.typeURI",
         "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
         "type": "string",
         "format": "uri"
       },
-      "HeeftV-Plan.isActief": {
-        "title": "HeeftV-Plan.isActief",
+      "HeeftVplan.isActief": {
+        "title": "HeeftVplan.isActief",
         "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
         "type": "boolean"
       },
-      "HeeftV-Plan": {
-        "title": "HeeftV-Plan",
+      "HeeftVplan": {
+        "title": "HeeftVplan",
         "type": "object",
-        "description": "Deze relatie duidt aan welke V plannen gekoppeld zijn aan een verkeersregelinstallatie en/of ITSapp, met aanduiding van de periode waarin deze koppeling geldig is via een indienstdatum en uitdienstdatum.",
+        "description": "Deze relatie duidt aan welke Vplannen gekoppeld zijn aan een verkeersregelinstallatie en/of ITSapp, met aanduiding van de periode waarin deze koppeling geldig is via een indienstdatum en uitdienstdatum.",
         "properties": {
           "@id": {
             "type": "string",
@@ -1421,14 +1313,14 @@
           },
           "@type": {
             "type": "string",
-            "description": "Object type (klasse HeeftV-Plan)",
-            "pattern": "^HeeftV-Plan$"
+            "description": "Object type (klasse HeeftVplan)",
+            "pattern": "^HeeftVplan$"
           },
           "dienstdatum": {
             "type": "array",
-            "description": "De datum(s) waarop een V-plan indienst of uitdienst werd genomen. Lijst van DienstdatumV-Plan items.",
+            "description": "De datum(s) waarop een Vplan indienst of uitdienst werd genomen. Lijst van DienstdatumVplan items.",
             "items": {
-              "$ref": "#/components/schemas/DienstdatumV-Plan"
+              "$ref": "#/components/schemas/DienstdatumVplan"
             },
             "minItems": 1
           },
@@ -1442,10 +1334,10 @@
             "$ref": "#/components/schemas/Identificator"
           },
           "typeURI": {
-            "$ref": "#/components/schemas/HeeftV-Plan.typeURI"
+            "$ref": "#/components/schemas/HeeftVplan.typeURI"
           },
           "isActief": {
-            "$ref": "#/components/schemas/HeeftV-Plan.isActief"
+            "$ref": "#/components/schemas/HeeftVplan.isActief"
           },
           "asset-Versie": {
             "$ref": "#/components/schemas/AssetVersie"
@@ -1554,7 +1446,7 @@
       },
       "Adres.huisnummer": {
         "title": "Adres.huisnummer",
-        "description": "Een nummer dat door de gemeente aan bv. een huis wordt toegekend.",
+        "description": "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend.",
         "type": "string"
       },
       "Adres.bus": {
@@ -1612,22 +1504,22 @@
       },
       "Contactinfo.contactnaam": {
         "title": "Contactinfo.contactnaam",
-        "description": "Naam van bv. de persoon die men kan contacteren. http://xmlns.com/foaf/0.1/name",
+        "description": "Naam van bijvoorbeeld de persoon die men kan contacteren. Zie http://xmlns.com/foaf/0.1/name.",
         "type": "string"
       },
       "Contactinfo.email": {
         "title": "Contactinfo.email",
-        "description": "Email-adres waarnaar men kan mailen. http://schema.org/email",
+        "description": "Email-adres waarnaar men kan mailen. Zie http://schema.org/email.",
         "type": "string"
       },
       "Contactinfo.telefoon": {
         "title": "Contactinfo.telefoon",
-        "description": "Telefoonnummer waarop men kan bellen. http://schema.org/telephone",
+        "description": "Telefoonnummer waarop men kan bellen. Zie http://schema.org/telephone.",
         "type": "string"
       },
       "Contactinfo.fax": {
         "title": "Contactinfo.fax",
-        "description": "Faxnummer waarnaar men kan faxen. http://schema.org/faxNumber",
+        "description": "Faxnummer waarnaar men kan faxen. Zie http://schema.org/faxNumber.",
         "type": "string"
       },
       "Contactinfo.opmerkingen": {
@@ -1637,7 +1529,7 @@
       },
       "Contactinfo.website": {
         "title": "Contactinfo.website",
-        "description": "Website waarnaar men kan surfen. http://xmlns.com/foaf/0.1/page",
+        "description": "Website waarnaar men kan surfen. Zie http://xmlns.com/foaf/0.1/page.",
         "type": "string"
       },
       "Contactinfo": {
@@ -1674,7 +1566,7 @@
           },
           "beschikbaarheid": {
             "type": "array",
-            "description": "Periode waarin contact kan worden opgenomen. http://schema.org/hoursAvailable Lijst van Openingsurenspecificatie items.",
+            "description": "Periode waarin contact kan worden opgenomen. Zie http://schema.org/hoursAvailable. Lijst van Openingsurenspecificatie items.",
             "items": {
               "$ref": "#/components/schemas/Openingsurenspecificatie"
             },
@@ -1690,12 +1582,12 @@
       },
       "Openingsurenspecificatie.openingstijd": {
         "title": "Openingsurenspecificatie.openingstijd",
-        "description": "Het tijdsstip waarop de opening plaatsvindt.",
+        "description": "Het tijdsstip waarop de opening plaatsvindt. Zie https://schema.org/opens.",
         "$ref": "#/components/schemas/Tijd"
       },
       "Openingsurenspecificatie.sluitingstijd": {
         "title": "Openingsurenspecificatie.sluitingstijd",
-        "description": "Het tijdsstip waarop de sluiting plaatsvindt.",
+        "description": "Het tijdsstip waarop de sluiting plaatsvindt. Zie https://schema.org/closes.",
         "$ref": "#/components/schemas/Tijd"
       },
       "Openingsurenspecificatie": {
@@ -1737,7 +1629,7 @@
       },
       "KwantitatieveWaardeInVolt.standaardEenheid": {
         "title": "KwantitatieveWaardeInVolt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. \"V\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. Eenheid \"V\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -1778,27 +1670,27 @@
           "standaardEenheid"
         ]
       },
-      "DienstdatumV-Plan.indienstname": {
-        "title": "DienstdatumV-Plan.indienstname",
+      "DienstdatumVplan.indienstname": {
+        "title": "DienstdatumVplan.indienstname",
         "description": "De datum waarop het VPlan effectief van toepassing wordt op de verkeersregelinstallatie.",
         "type": "string",
         "format": "date-time"
       },
-      "DienstdatumV-Plan.uitdienstname": {
-        "title": "DienstdatumV-Plan.uitdienstname",
+      "DienstdatumVplan.uitdienstname": {
+        "title": "DienstdatumVplan.uitdienstname",
         "description": "De uitdienstname is de datum waarop het VPlan niet langer van toepassing is op de verkeersregelinstallatie.",
         "type": "string",
         "format": "date-time"
       },
-      "DienstdatumV-Plan.commentaar": {
-        "title": "DienstdatumV-Plan.commentaar",
+      "DienstdatumVplan.commentaar": {
+        "title": "DienstdatumVplan.commentaar",
         "description": "Bijkomende informatie van de regeling.",
         "type": "string"
       },
-      "DienstdatumV-Plan": {
-        "title": "DienstdatumV-Plan",
+      "DienstdatumVplan": {
+        "title": "DienstdatumVplan",
         "type": "object",
-        "description": "Complex datatype ter inventarisatie van de indienst- en uitdienstname van een V-plan.",
+        "description": "Complex datatype ter inventarisatie van de indienst- en uitdienstname van een Vplan.",
         "properties": {
           "@id": {
             "type": "string",
@@ -1806,17 +1698,17 @@
           },
           "@type": {
             "type": "string",
-            "description": "Object type (klasse DienstdatumV-Plan)",
-            "pattern": "^DienstdatumV-Plan$"
+            "description": "Object type (klasse DienstdatumVplan)",
+            "pattern": "^DienstdatumVplan$"
           },
           "indienstname": {
-            "$ref": "#/components/schemas/DienstdatumV-Plan.indienstname"
+            "$ref": "#/components/schemas/DienstdatumVplan.indienstname"
           },
           "uitdienstname": {
-            "$ref": "#/components/schemas/DienstdatumV-Plan.uitdienstname"
+            "$ref": "#/components/schemas/DienstdatumVplan.uitdienstname"
           },
           "commentaar": {
-            "$ref": "#/components/schemas/DienstdatumV-Plan.commentaar"
+            "$ref": "#/components/schemas/DienstdatumVplan.commentaar"
           }
         },
         "required": [
@@ -2220,34 +2112,6 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
       },
-      "Realiseert.asset-Id": {
-        "operationId": "RealiseertGET",
-        "parameters": {
-          "id": "$response.body#/Realiseert.asset-Id/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "Realiseert.asset-IdBron-Asset": {
-        "operationId": "RealiseertGET",
-        "parameters": {
-          "id": "$response.body#/Realiseert.asset-IdBron-Asset/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "Realiseert.asset-IdDoel-Asset": {
-        "operationId": "RealiseertGET",
-        "parameters": {
-          "id": "$response.body#/Realiseert.asset-IdDoel-Asset/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "Realiseert.asset-Versie": {
-        "operationId": "RealiseertGET",
-        "parameters": {
-          "id": "$response.body#/Realiseert.asset-Versie/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
-      },
       "HeeftAanzicht.asset-Id": {
         "operationId": "HeeftAanzichtGET",
         "parameters": {
@@ -2444,34 +2308,6 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
       },
-      "IsOntwerpVan.asset-Id": {
-        "operationId": "IsOntwerpVanGET",
-        "parameters": {
-          "id": "$response.body#/IsOntwerpVan.asset-Id/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "IsOntwerpVan.asset-IdBron-Asset": {
-        "operationId": "IsOntwerpVanGET",
-        "parameters": {
-          "id": "$response.body#/IsOntwerpVan.asset-IdBron-Asset/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "IsOntwerpVan.asset-IdDoel-Asset": {
-        "operationId": "IsOntwerpVanGET",
-        "parameters": {
-          "id": "$response.body#/IsOntwerpVan.asset-IdDoel-Asset/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "IsOntwerpVan.asset-Versie": {
-        "operationId": "IsOntwerpVanGET",
-        "parameters": {
-          "id": "$response.body#/IsOntwerpVan.asset-Versie/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
-      },
       "IsAdministratiefOnderdeelVan.asset-Id": {
         "operationId": "IsAdministratiefOnderdeelVanGET",
         "parameters": {
@@ -2528,38 +2364,38 @@
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
       },
-      "HeeftV-Plan.dienstdatum": {
-        "operationId": "HeeftV-PlanGET",
+      "HeeftVplan.dienstdatum": {
+        "operationId": "HeeftVplanGET",
         "parameters": {
-          "id": "$response.body#/HeeftV-Plan.dienstdatum/@id"
+          "id": "$response.body#/HeeftVplan.dienstdatum/@id"
         },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DienstdatumV-Plan` op te halen."
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `DienstdatumVplan` op te halen."
       },
-      "HeeftV-Plan.asset-Id": {
-        "operationId": "HeeftV-PlanGET",
+      "HeeftVplan.asset-Id": {
+        "operationId": "HeeftVplanGET",
         "parameters": {
-          "id": "$response.body#/HeeftV-Plan.asset-Id/@id"
-        },
-        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-      },
-      "HeeftV-Plan.asset-IdBron-Asset": {
-        "operationId": "HeeftV-PlanGET",
-        "parameters": {
-          "id": "$response.body#/HeeftV-Plan.asset-IdBron-Asset/@id"
+          "id": "$response.body#/HeeftVplan.asset-Id/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
-      "HeeftV-Plan.asset-IdDoel-Asset": {
-        "operationId": "HeeftV-PlanGET",
+      "HeeftVplan.asset-IdBron-Asset": {
+        "operationId": "HeeftVplanGET",
         "parameters": {
-          "id": "$response.body#/HeeftV-Plan.asset-IdDoel-Asset/@id"
+          "id": "$response.body#/HeeftVplan.asset-IdBron-Asset/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
       },
-      "HeeftV-Plan.asset-Versie": {
-        "operationId": "HeeftV-PlanGET",
+      "HeeftVplan.asset-IdDoel-Asset": {
+        "operationId": "HeeftVplanGET",
         "parameters": {
-          "id": "$response.body#/HeeftV-Plan.asset-Versie/@id"
+          "id": "$response.body#/HeeftVplan.asset-IdDoel-Asset/@id"
+        },
+        "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+      },
+      "HeeftVplan.asset-Versie": {
+        "operationId": "HeeftVplanGET",
+        "parameters": {
+          "id": "$response.body#/HeeftVplan.asset-Versie/@id"
         },
         "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
       }

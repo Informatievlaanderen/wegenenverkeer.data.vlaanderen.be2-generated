@@ -2,5 +2,3 @@
 
 #||# -------------------------------------  
 
-2026-11-16T09:49:12.681Z warn: Unable to retrieve max cardinality of property [urn:oslo-toolchain:9379bb42f0352020a4d35427564d5ea44eb5790f5fd085886cfdf2392849b719](all-pompgroep.jsonld#L10869).
-

@@ -31,10 +31,10 @@
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#LaagspanningsbordShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#MontagekastShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#ArmatuurcontrollerShape>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLEDShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#PunctueleVerlichtingsmastShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#LED-DriverShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelNaHPShape>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLEDShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VoorschakelapparaatShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#StringShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#AfmetingVerkeersbordShape>,
@@ -72,7 +72,7 @@
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelModelnaamShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelMerkShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#WV-BesturingsconnectorShape>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelVerlichtGebied.Shape>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelVerlichtGebiedShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerfraaiingBuitenkastShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#MimetypeShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#ProvincieShape>,
@@ -97,6 +97,7 @@
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#LEDStuurprotocolShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#LED-DriverMerkShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#WVLEDVerlichtingsniveauShape>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#LenstypeLEDVerlichtingShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#WVLEDAantalTeVerlichtenRijstrokenShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#WVLEDLichtkleurShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#WVLEDLichtpunthoogteShape>,
@@ -124,8 +125,8 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMDBStatus.isActief>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#PunctueleVerlichtingsmast>,
@@ -153,18 +154,18 @@
     a shacl:PropertyShape;
     rdfs:label "naam"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is."@nl;
-    rdfs:comment "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    rdfs:comment "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#AIMNaamObject.Naam>;
     shacl:class xsd:string;
-    shacl:description "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    shacl:description "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naam"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMNaamObject.naam>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#PunctueleVerlichtingsmast>,
@@ -232,7 +233,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "bestekpostnummer"@nl;
-    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
+    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
     rdfs:comment "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#AIMObject.Bestekpostnummer>;
     shacl:class xsd:string;
@@ -254,18 +255,18 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "datum oprichting object"@nl;
-    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#AIMObject.DatumOprichtingObject>;
     shacl:class xsd:date;
-    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "datum oprichting object"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject.datumOprichtingObject>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#PunctueleVerlichtingsmast>,
@@ -301,8 +302,8 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMToestand.toestand>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#PunctueleVerlichtingsmast>,
@@ -339,8 +340,8 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMVersie.assetVersie>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#PunctueleVerlichtingsmast>,
@@ -378,10 +379,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "huisnummer"@nl;
-    rdfs:comment "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."@nl;
+    rdfs:comment "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Adres.Huisnummer>;
     shacl:class xsd:string;
-    shacl:description "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."@nl;
+    shacl:description "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "huisnummer"@nl;
@@ -734,7 +735,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "risicoanalyse"@nl;
-    <http://purl.org/vocab/vann/usageNote> "De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bv. EnergiemeterDNB."@nl;
+    <http://purl.org/vocab/vann/usageNote> "De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bijvoorbeeld EnergiemeterDNB."@nl;
     rdfs:comment "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Behuizing.Risicoanalyse>;
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument>;
@@ -757,10 +758,21 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "Bevestiging"@nl;
+    rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Behuizing.Bevestiging>;
+    shacl:description "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
     shacl:name "Bevestiging"@nl;
     shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Behuizing>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Kast>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buitenkast>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Montagekast>]);
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/#Bevestiging>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Bevestiging"@nl;
+    rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Behuizing.Bevestiging>;
+    shacl:description "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
+    shacl:name "Bevestiging"@nl;
+    shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Behuizing>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Kast>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buitenkast>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Montagekast>]);
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Behuizing>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Kast>,
@@ -832,7 +844,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#BevestigingShape> a shacl:NodeShape;
   rdfs:label "Bevestiging"@nl;
-  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
+  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Bevestiging>;
   shacl:closed false;
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging> .
@@ -867,7 +879,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#BooleanShape> a shacl:NodeShape;
   rdfs:label "Boolean"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#boolean"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#boolean."@nl;
   rdfs:comment "Beschrijft een boolean volgens http://www.w3.org/2001/XMLSchema#boolean."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Boolean>;
   shacl:closed false;
@@ -938,7 +950,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#DatumShape> a shacl:NodeShape;
   rdfs:label "Datum"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#date"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#date."@nl;
   rdfs:comment "Beschrijft een datum volgens http://www.w3.org/2001/XMLSchema#date."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Datum>;
   shacl:closed false;
@@ -946,7 +958,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#DatumtijdShape> a shacl:NodeShape;
   rdfs:label "Datumtijd"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#dateTime"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#dateTime.."@nl;
   rdfs:comment "Beschrijft een datumtijd volgens http://www.w3.org/2001/XMLSchema#dateTime."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Datumtijd>;
   shacl:closed false;
@@ -954,7 +966,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#DecimaalGetalShape> a shacl:NodeShape;
   rdfs:label "Decimaal getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#decimal"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#decimal."@nl;
   rdfs:comment "Beschrijft een decimaal getal volgens http://www.w3.org/2001/XMLSchema#decimal."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#DecimaalGetal>;
   shacl:closed false;
@@ -971,7 +983,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#EM-DraagconstructieShape> a shacl:NodeShape;
   rdfs:label "EM-draagconstructie"@nl;
-  rdfs:comment "Abstracte voor een elektromechanisch (EM) dragend element (bv. paal, kolom, seinbrug, galgpaal, mast) waaraan EM-toestellen bevestigd kunnen worden."@nl;
+  rdfs:comment "Abstracte voor een elektromechanisch (EM) dragend element (bijvoorbeeld paal, kolom, seinbrug, galgpaal, mast) waaraan EM-toestellen bevestigd kunnen worden."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#EM-Draagconstructie>;
   shacl:closed false;
   shacl:property [
@@ -1024,7 +1036,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "waarde"@nl;
-    <http://purl.org/vocab/vann/usageNote> "Het formaat is een decimale notatie bv. 91.198.174.232"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232"@nl;
     rdfs:comment "De string die het IPv4 adres representeert."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#IPv4-Adres.Waarde>;
     shacl:class xsd:string;
@@ -1139,7 +1151,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"a\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"a\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in jaar."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInAantalJaar.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in jaar."@nl;
@@ -1170,7 +1182,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"A\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"A\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in ampere."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInAmpèRe.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in ampere."@nl;
@@ -1201,7 +1213,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"deg\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"deg\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in decimale graden."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInDecimaleGraden.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in decimale graden."@nl;
@@ -1221,6 +1233,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"kA\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloampère."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInKiloAmpèRe.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in kiloampère."@nl;
@@ -1262,7 +1275,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mo\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mo\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInMaand.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
@@ -1282,7 +1295,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInMeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
@@ -1324,7 +1337,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mA\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mA\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in milliAmpere."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInMilliampèRe.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in milliAmpere."@nl;
@@ -1355,7 +1368,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mm\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mm\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInMillimeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."@nl;
@@ -1386,7 +1399,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m2\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m2\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInVierkanteMeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter."@nl;
@@ -1417,7 +1430,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"V\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"V\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInVolt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
@@ -1448,7 +1461,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"W\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"W\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Watt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#KwantitatieveWaardeInWatt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in Watt."@nl;
@@ -1602,7 +1615,16 @@
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Laagspanningsbord>;
     shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
     shacl:name "Voedt"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/#Voedt>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Voedt"@nl;
+    rdfs:comment "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Laagspanningsbord.Voedt>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Laagspanningsbord>;
+    shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    shacl:name "Voedt"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Laagspanningsbord> .
 
@@ -1642,7 +1664,16 @@
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Montagekast>;
     shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
     shacl:name "Voedt"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/#Voedt>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Voedt"@nl;
+    rdfs:comment "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Montagekast.Voedt>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Montagekast>;
+    shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    shacl:name "Voedt"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Montagekast> .
 
@@ -1655,10 +1686,10 @@
     a shacl:PropertyShape;
     rdfs:label "naampad"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient consistent te zijn met de naam."@nl;
-    rdfs:comment "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    rdfs:comment "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#NaampadObject.Naampad>;
     shacl:class xsd:string;
-    shacl:description "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    shacl:description "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naampad"@nl;
@@ -1671,7 +1702,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#NatuurlijkGetalShape> a shacl:NodeShape;
   rdfs:label "Natuurlijk getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger."@nl;
   rdfs:comment "Beschrijft een natuurlijk getal volgens http://www.w3.org/2001/XMLSchema#nonNegativeInteger."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#NatuurlijkGetal>;
   shacl:closed false;
@@ -1679,7 +1710,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#PunctueleVerlichtingsmastShape> a shacl:NodeShape;
   rdfs:label "Punctuele verlichtingsmast"@nl;
-  rdfs:comment "Paal waarop punctuele verlichting van niet-beveiligde oversteekplaatsen bevestigd kan worden, inclusief deurtje, klemmenblok, bevestigingsmaterialen (bv. voetplaten) en fundering (bv. buisfundering) of verankeringsmassief. Deze wordt geschilderd in afwisselende stroken zwart/geel."@nl;
+  rdfs:comment "Paal waarop punctuele verlichting van niet-beveiligde oversteekplaatsen bevestigd kan worden, inclusief deurtje, klemmenblok, bevestigingsmaterialen (bijvoorbeeld voetplaten) en fundering (bijvoorbeeld buisfundering) of verankeringsmassief. Deze wordt geschilderd in afwisselende stroken zwart/geel."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#PunctueleVerlichtingsmast>;
   shacl:closed false;
   shacl:property [
@@ -1918,13 +1949,13 @@
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#SerienummerObject>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#LEDDriver> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#StringShape> a shacl:NodeShape;
   rdfs:label "String"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#string"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#string."@nl;
   rdfs:comment "Beschrijft een tekstregel volgens http://www.w3.org/2001/XMLSchema#string."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#String>;
   shacl:closed false;
@@ -1954,7 +1985,16 @@
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Stroomkring>;
     shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
     shacl:name "Voedt"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/#Voedt>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Voedt"@nl;
+    rdfs:comment "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Stroomkring.Voedt>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Stroomkring>;
+    shacl:description "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger."@nl;
+    shacl:name "Voedt"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Voedt>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Stroomkring> .
 
@@ -1986,7 +2026,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#URIShape> a shacl:NodeShape;
   rdfs:label "URI"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#anyURI"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#anyURI."@nl;
   rdfs:comment "Een tekstwaarde die een verwijzing naar meer informatie van het element bevat volgens http://www.w3.org/2001/XMLSchema#anyURI ."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#URI>;
   shacl:closed false;
@@ -2093,8 +2133,8 @@
     shacl:nodeKind shacl:BlankNodeOrIRI;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#VerlichtingstoestelConnector.besturingsconnector>
   ];
-  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#VerlichtingstoestelConnector> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLEDShape> a shacl:NodeShape;
@@ -2104,14 +2144,14 @@
   shacl:closed false;
   shacl:property [
     a shacl:PropertyShape;
-    rdfs:label "heeft anti vandalisme"@nl;
-    rdfs:comment "Is het een antivandalisme type verlichtingstoestel?"@nl;
-    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLED.HeeftAntiVandalisme>;
+    rdfs:label "heeft antivandalisme"@nl;
+    rdfs:comment "Duidt aan of het een antivandalisme type verlichtingstoestel is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLED.HeeftAntivandalisme>;
     shacl:class xsd:boolean;
-    shacl:description "Is het een antivandalisme type verlichtingstoestel?"@nl;
+    shacl:description "Duidt aan of het een antivandalisme type verlichtingstoestel is."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
-    shacl:name "heeft anti vandalisme"@nl;
+    shacl:name "heeft antivandalisme"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED.heeftAntiVandalisme>
   ], [
     a shacl:PropertyShape;
@@ -2184,9 +2224,9 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "overhang"@nl;
-    rdfs:comment "Afstand tot de rand van de rijbaan van de verticale projectie van het verlichtingstoestel op de rijbaan in meter. Als de afstand tot de rijbaan gelijk is aan 0, dan valt de verticale projectie samen met de rand van de rijbaan, bij negatieve waardes ligt de verticale projectie in de berm en bij positieve waardes ligt de verticale projectie op de rijbaan"@nl;
+    rdfs:comment "Afstand tot de rand van de rijbaan van de verticale projectie van het verlichtingstoestel op de rijbaan in meter. Als de afstand tot de rijbaan gelijk is aan 0, dan valt de verticale projectie samen met de rand van de rijbaan, bij negatieve waardes ligt de verticale projectie in de berm en bij positieve waardes ligt de verticale projectie op de rijbaan."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLED.Overhang>;
-    shacl:description "Afstand tot de rand van de rijbaan van de verticale projectie van het verlichtingstoestel op de rijbaan in meter. Als de afstand tot de rijbaan gelijk is aan 0, dan valt de verticale projectie samen met de rand van de rijbaan, bij negatieve waardes ligt de verticale projectie in de berm en bij positieve waardes ligt de verticale projectie op de rijbaan"@nl;
+    shacl:description "Afstand tot de rand van de rijbaan van de verticale projectie van het verlichtingstoestel op de rijbaan in meter. Als de afstand tot de rijbaan gelijk is aan 0, dan valt de verticale projectie samen met de rand van de rijbaan, bij negatieve waardes ligt de verticale projectie in de berm en bij positieve waardes ligt de verticale projectie op de rijbaan."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "overhang"@nl;
@@ -2251,10 +2291,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "is lijnvormig"@nl;
-    rdfs:comment "Is de led verlichting lijnvormig, bv. een led-strip?"@nl;
+    rdfs:comment "Duidt aan of de led verlichting lijnvormig is, bijvoorbeeld een led-strip."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLED.IsLijnvormig>;
     shacl:class xsd:boolean;
-    shacl:description "Is de led verlichting lijnvormig, bv. een led-strip?"@nl;
+    shacl:description "Duidt aan of de led verlichting lijnvormig is, bijvoorbeeld een led-strip."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "is lijnvormig"@nl;
@@ -2281,21 +2321,32 @@
     shacl:minCount 1;
     shacl:name "technische fiche"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED.technischeFiche>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "lenstype"@nl;
+    rdfs:comment "Fabrikantgebonden code die de toegepaste lens of optiek van het LED-verlichtingstoestel identificeert en verwijst naar de bijbehorende lichtverdeling."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelLED.Lenstype>;
+    shacl:description "Fabrikantgebonden code die de toegepaste lens of optiek van het LED-verlichtingstoestel identificeert en verwijst naar de bijbehorende lichtverdeling."@nl;
+    shacl:maxCount 1;
+    shacl:minCount 1;
+    shacl:name "lenstype"@nl;
+    shacl:nodeKind shacl:BlankNodeOrIRI;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED.lenstype>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelNaHPShape> a shacl:NodeShape;
   rdfs:label "Verlichtingstoestel Na HP"@nl;
-  rdfs:comment "Het geheel van de natrium hoge druk lamp (NaHP) en de behuizing die werden samengesteld met als doel: * de lichtstroom van de lichtbronnen hoofdzakelijk op het te verlichten oppervlak (doorlopende wegsectie, conflictgebied,...) te richten, teneinde de zichtbaarheid te verhogen; * de lichtstroom te beheersen zodat de weggebruikers niet verblind worden en de lichthinder beperkt wordt; * het optisch systeem, de lichtbronnen en de hulpapparatuur tegen uitwendige invloeden te beschermen"@nl;
+  rdfs:comment "Het geheel van de natrium hoge druk lamp (NaHP) en de behuizing die werden samengesteld met als doel: * de lichtstroom van de lichtbronnen hoofdzakelijk op het te verlichten oppervlak (doorlopende wegsectie, conflictgebied,...) te richten, teneinde de zichtbaarheid te verhogen; * de lichtstroom te beheersen zodat de weggebruikers niet verblind worden en de lichthinder beperkt wordt; * het optisch systeem, de lichtbronnen en de hulpapparatuur tegen uitwendige invloeden te beschermen."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelNaHP>;
   shacl:closed false;
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "heeft sperfilter"@nl;
-    rdfs:comment "Is er een sperfilter aanwezig?"@nl;
+    rdfs:comment "Duidt of er een sperfilter aanwezig is."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelNaHP.HeeftSperfilter>;
     shacl:class xsd:boolean;
-    shacl:description "Is er een sperfilter aanwezig?"@nl;
+    shacl:description "Duidt of er een sperfilter aanwezig is."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "heeft sperfilter"@nl;
@@ -2303,10 +2354,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "heeft anti-vandalisme"@nl;
-    rdfs:comment "Is het een antivandalisme type verlichtingstoestel?"@nl;
+    rdfs:comment "Duidt aan of het een antivandalisme type verlichtingstoestel betreft."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelNaHP.HeeftAnti-Vandalisme>;
     shacl:class xsd:boolean;
-    shacl:description "Is het een antivandalisme type verlichtingstoestel?"@nl;
+    shacl:description "Duidt aan of het een antivandalisme type verlichtingstoestel betreft."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "heeft anti-vandalisme"@nl;
@@ -2350,7 +2401,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VerlichtingstoestelShape> a shacl:NodeShape;
   rdfs:label "Verlichtingstoestel"@nl;
-  rdfs:comment "Abstracte voor het geheel van de lichtbron en de behuizing die werden samengesteld met als doel: * de lichtstroom van de lichtbronnen hoofdzakelijk op het te verlichten oppervlak (doorlopende wegsectie, conflictgebied,...) te richten, teneinde de zichtbaarheid te verhogen; * de lichtstroom te beheersen zodat de weggebruikers niet verblind worden en de lichthinder beperkt wordt; * het optisch systeem, de lichtbronnen en de hulpapparatuur tegen uitwendige invloeden te beschermen"@nl;
+  rdfs:comment "Abstracte voor het geheel van de lichtbron en de behuizing die werden samengesteld met als doel: * de lichtstroom van de lichtbronnen hoofdzakelijk op het te verlichten oppervlak (doorlopende wegsectie, conflictgebied,...) te richten, teneinde de zichtbaarheid te verhogen; * de lichtstroom te beheersen zodat de weggebruikers niet verblind worden en de lichthinder beperkt wordt; * het optisch systeem, de lichtbronnen en de hulpapparatuur tegen uitwendige invloeden te beschermen."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Verlichtingstoestel>;
   shacl:closed false;
   shacl:property [
@@ -2367,10 +2418,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "heeft aansluitkast geïntegreerd"@nl;
-    rdfs:comment "Is de aansluitkast geïntegreerd?"@nl;
+    rdfs:comment "Duidt aan of de aansluitkast geïntegreerd is."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#Verlichtingstoestel.HeeftAansluitkastGeïNtegreerd>;
     shacl:class xsd:boolean;
-    shacl:description "Is de aansluitkast geïntegreerd?"@nl;
+    shacl:description "Duidt aan of de aansluitkast geïntegreerd is."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "heeft aansluitkast geïntegreerd"@nl;
@@ -2432,8 +2483,8 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel.verlichtGebied>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verlichtingstoestel>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP> .
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelNaHP>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#VerlichtingstoestelLED> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/punctuele-verlichting/ontwerpdocument/DEV#VoedtAangestuurdShape> a shacl:NodeShape;
   rdfs:label "Voedt aangestuurd"@nl;

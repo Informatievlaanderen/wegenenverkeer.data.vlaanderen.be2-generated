@@ -341,6 +341,14 @@
           "naam": {
             "$ref": "#/components/schemas/Agent.naam"
           },
+          "heeftBetrokkene": {
+            "type": "array",
+            "description": "Koppelt een natuurlijk persoon,rechtspersoon of een hoedanigheid (een functie eerder dan de persoon die de functie uitoefent) aan een object in een bepaalde rol. Lijst van Agent items.",
+            "items": {
+              "$ref": "#/components/schemas/Agent"
+            },
+            "minItems": 1
+          },
           "asset-Versie": {
             "$ref": "#/components/schemas/AssetVersie"
           },
@@ -675,7 +683,7 @@
       "AanvullendeGeometrie": {
         "title": "AanvullendeGeometrie",
         "type": "object",
-        "description": "Beschrijft een geometrie die aanvullend is bij de de werking van een asset maar beschrijft niet de asset zelf, bv. een detailplan of een werkingsgebied met een specifieke locatie, enz...De aanvullende geometrie kan al dan niet een bijlage bevatten.",
+        "description": "<memo>",
         "properties": {
           "@id": {
             "type": "string",
@@ -946,7 +954,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -1114,22 +1122,22 @@
       },
       "Contactinfo.contactnaam": {
         "title": "Contactinfo.contactnaam",
-        "description": "Naam van bv. de persoon die men kan contacteren. http://xmlns.com/foaf/0.1/name",
+        "description": "Naam van bijvoorbeeld de persoon die men kan contacteren. Zie http://xmlns.com/foaf/0.1/name.",
         "type": "string"
       },
       "Contactinfo.email": {
         "title": "Contactinfo.email",
-        "description": "Email-adres waarnaar men kan mailen. http://schema.org/email",
+        "description": "Email-adres waarnaar men kan mailen. Zie http://schema.org/email.",
         "type": "string"
       },
       "Contactinfo.telefoon": {
         "title": "Contactinfo.telefoon",
-        "description": "Telefoonnummer waarop men kan bellen. http://schema.org/telephone",
+        "description": "Telefoonnummer waarop men kan bellen. Zie http://schema.org/telephone.",
         "type": "string"
       },
       "Contactinfo.fax": {
         "title": "Contactinfo.fax",
-        "description": "Faxnummer waarnaar men kan faxen. http://schema.org/faxNumber",
+        "description": "Faxnummer waarnaar men kan faxen. Zie http://schema.org/faxNumber.",
         "type": "string"
       },
       "Contactinfo.opmerkingen": {
@@ -1139,7 +1147,7 @@
       },
       "Contactinfo.website": {
         "title": "Contactinfo.website",
-        "description": "Website waarnaar men kan surfen. http://xmlns.com/foaf/0.1/page",
+        "description": "Website waarnaar men kan surfen. Zie http://xmlns.com/foaf/0.1/page.",
         "type": "string"
       },
       "Contactinfo": {
@@ -1176,7 +1184,7 @@
           },
           "beschikbaarheid": {
             "type": "array",
-            "description": "Periode waarin contact kan worden opgenomen. http://schema.org/hoursAvailable Lijst van Openingsurenspecificatie items.",
+            "description": "Periode waarin contact kan worden opgenomen. Zie http://schema.org/hoursAvailable. Lijst van Openingsurenspecificatie items.",
             "items": {
               "$ref": "#/components/schemas/Openingsurenspecificatie"
             },
@@ -1219,7 +1227,7 @@
       },
       "BijlageToegangsprocedure.websiteURL": {
         "title": "BijlageToegangsprocedure.websiteURL",
-        "description": "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden http://xmlns.com/foaf/0.1/page",
+        "description": "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden. Zie http://xmlns.com/foaf/0.1/page.",
         "type": "string",
         "format": "uri"
       },
@@ -1271,7 +1279,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -1395,7 +1403,7 @@
       },
       "Adres.huisnummer": {
         "title": "Adres.huisnummer",
-        "description": "Een nummer dat door de gemeente aan bv. een huis wordt toegekend.",
+        "description": "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend.",
         "type": "string"
       },
       "Adres.bus": {
@@ -1453,12 +1461,12 @@
       },
       "Openingsurenspecificatie.openingstijd": {
         "title": "Openingsurenspecificatie.openingstijd",
-        "description": "Het tijdsstip waarop de opening plaatsvindt.",
+        "description": "Het tijdsstip waarop de opening plaatsvindt. Zie https://schema.org/opens.",
         "$ref": "#/components/schemas/Tijd"
       },
       "Openingsurenspecificatie.sluitingstijd": {
         "title": "Openingsurenspecificatie.sluitingstijd",
-        "description": "Het tijdsstip waarop de sluiting plaatsvindt.",
+        "description": "Het tijdsstip waarop de sluiting plaatsvindt. Zie https://schema.org/closes.",
         "$ref": "#/components/schemas/Tijd"
       },
       "Openingsurenspecificatie": {
@@ -1500,7 +1508,7 @@
       },
       "KwantitatieveWaardeInVolt.standaardEenheid": {
         "title": "KwantitatieveWaardeInVolt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. \"V\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. Eenheid \"V\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {

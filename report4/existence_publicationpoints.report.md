@@ -13,6 +13,4 @@ error: missing '/tmp/generated/ns/abstracten/index.html'
 error: missing '/tmp/generated/ns/proefenmeting/index.html'
 error: missing '/tmp/generated/doc/implementatiemodel/generieketypes/index.html'
 error: missing '/tmp/generated/doc/implementatiemodel/implementatietypes/index.html'
-error: missing '/tmp/generated/doc/implementatiemodel/generieketypes/ontwerpdocument/DEV/index.html'
-error: missing '/tmp/generated/doc/implementatiemodel/implementatietypes/ontwerpdocument/DEV/index.html'
 

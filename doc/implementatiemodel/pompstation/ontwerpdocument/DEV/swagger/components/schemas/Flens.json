@@ -23,6 +23,60 @@
       },
       "minItems": 1
     },
+    "sluitAanOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel. Lijst van LinkendElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/PompSchroefEnWaaier"
+          },
+          {
+            "$ref": "#/components/schemas/Afsluitkraan"
+          },
+          {
+            "$ref": "#/components/schemas/Afsluiter"
+          },
+          {
+            "$ref": "#/components/schemas/Hulpstuk"
+          },
+          {
+            "$ref": "#/components/schemas/Overstort"
+          },
+          {
+            "$ref": "#/components/schemas/Terugslagklep"
+          },
+          {
+            "$ref": "#/components/schemas/Ontluchtingsventiel"
+          },
+          {
+            "$ref": "#/components/schemas/Dompelpomp"
+          },
+          {
+            "$ref": "#/components/schemas/Flens"
+          },
+          {
+            "$ref": "#/components/schemas/Voetbocht"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "PompSchroefEnWaaier": "#/components/schemas/PompSchroefEnWaaier",
+            "Afsluitkraan": "#/components/schemas/Afsluitkraan",
+            "Afsluiter": "#/components/schemas/Afsluiter",
+            "Hulpstuk": "#/components/schemas/Hulpstuk",
+            "Overstort": "#/components/schemas/Overstort",
+            "Terugslagklep": "#/components/schemas/Terugslagklep",
+            "Ontluchtingsventiel": "#/components/schemas/Ontluchtingsventiel",
+            "Dompelpomp": "#/components/schemas/Dompelpomp",
+            "Flens": "#/components/schemas/Flens",
+            "Voetbocht": "#/components/schemas/Voetbocht"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "asset-Id": {
       "$ref": "#/components/schemas/Identificator"
     },
@@ -42,7 +96,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Flens.bestekpostnummer"
       },

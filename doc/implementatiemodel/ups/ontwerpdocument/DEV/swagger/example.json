@@ -830,7 +830,7 @@
     },
     "/id/Bevestiging/{id}": {
       "get": {
-        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "operationId": "BevestigingGET",
         "parameters": [
           {
@@ -1418,6 +1418,306 @@
             "links": {
               "Problemdetail.type": {
                 "operationId": "ModelnamenBypassSchakelaarsGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          }
+        }
+      }
+    },
+    "/id/Spanningsomvormer/{id}": {
+      "get": {
+        "summary": "Een apparaat dat de invoerspanning kan omvormen om een andere uitvoerspanning te bekomen. Typisch is dit type apparaat ook in staat om de frequentie van de elektriciteit te veranderen. Het kan dus gelijkspanning omvormen naar wisselspanning (alternator of wisselrichter), wisselspanning naar wisselspanning van een andere frequentie, of wisselspanning naar gelijkspanning (gelijkrichter).",
+        "operationId": "SpanningsomvormerGET",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Identificator van een Spanningsomvormer object.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Spanningsomvormer object gevonden.",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Spanningsomvormer"
+                }
+              }
+            },
+            "links": {
+              "Spanningsomvormer.merk": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.merk/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `MerknamenSpanningsomvormers` op te halen."
+              },
+              "Spanningsomvormer.modelnaam": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.modelnaam/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ModelnamenSpanningsomvormers` op te halen."
+              },
+              "Spanningsomvormer.ingangsspanning": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsspanning/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
+              },
+              "Spanningsomvormer.technischeFiche": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.technischeFiche/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Bestandsbijlage` op te halen."
+              },
+              "Spanningsomvormer.ingangsstroom": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsstroom/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
+              },
+              "Spanningsomvormer.uitgangsspanning": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsspanning/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
+              },
+              "Spanningsomvormer.ingangsfrequentie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsfrequentie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
+              },
+              "Spanningsomvormer.uitgangsstroom": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsstroom/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
+              },
+              "Spanningsomvormer.uitgangsfrequentie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsfrequentie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
+              },
+              "Spanningsomvormer.vermogen": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.vermogen/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInKilowatt` op te halen."
+              },
+              "Spanningsomvormer.asset-Id": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.asset-Id/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+              },
+              "Spanningsomvormer.theoretischeLevensduur": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.theoretischeLevensduur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInMaand` op te halen."
+              },
+              "Spanningsomvormer.aIM-Toestand": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.aIM-Toestand/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AIMToestand` op te halen."
+              },
+              "Spanningsomvormer.asset-Versie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.asset-Versie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid data supplied.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid authorization.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "403": {
+            "description": "Authentication failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "412": {
+            "description": "Pre-condition failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "500": {
+            "description": "Unexpected Server Error.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "502": {
+            "description": "Bad Gateway.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "504": {
+            "description": "Gateway Timeout.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
                 "parameters": {
                   "type": "$response.body#/type"
                 },
@@ -4339,7 +4639,7 @@
     },
     "/id/UPS/{id}": {
       "get": {
-        "summary": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren",
+        "summary": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren.",
         "operationId": "UPSGET",
         "parameters": [
           {
@@ -5460,306 +5760,6 @@
         }
       }
     },
-    "/id/Spanningsomvormer/{id}": {
-      "get": {
-        "summary": "Een apparaat dat de invoerspanning kan omvormen om een andere uitvoerspanning te bekomen. Typisch is dit type apparaat ook in staat om de frequentie van de elektriciteit te veranderen. Het kan dus gelijkspanning omvormen naar wisselspanning (alternator of wisselrichter), wisselspanning naar wisselspanning van een andere frequentie, of wisselspanning naar gelijkspanning (gelijkrichter).",
-        "operationId": "SpanningsomvormerGET",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "description": "Identificator van een Spanningsomvormer object.",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Spanningsomvormer object gevonden.",
-            "content": {
-              "application/ld+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Spanningsomvormer"
-                }
-              }
-            },
-            "links": {
-              "Spanningsomvormer.merk": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.merk/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `MerknamenSpanningsomvormers` op te halen."
-              },
-              "Spanningsomvormer.modelnaam": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.modelnaam/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ModelnamenSpanningsomvormers` op te halen."
-              },
-              "Spanningsomvormer.ingangsspanning": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsspanning/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
-              },
-              "Spanningsomvormer.technischeFiche": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.technischeFiche/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Bestandsbijlage` op te halen."
-              },
-              "Spanningsomvormer.ingangsstroom": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsstroom/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
-              },
-              "Spanningsomvormer.uitgangsspanning": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsspanning/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
-              },
-              "Spanningsomvormer.ingangsfrequentie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsfrequentie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
-              },
-              "Spanningsomvormer.uitgangsstroom": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsstroom/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
-              },
-              "Spanningsomvormer.uitgangsfrequentie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsfrequentie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
-              },
-              "Spanningsomvormer.vermogen": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.vermogen/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInKilowatt` op te halen."
-              },
-              "Spanningsomvormer.asset-Id": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.asset-Id/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-              },
-              "Spanningsomvormer.theoretischeLevensduur": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.theoretischeLevensduur/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInMaand` op te halen."
-              },
-              "Spanningsomvormer.aIM-Toestand": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.aIM-Toestand/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AIMToestand` op te halen."
-              },
-              "Spanningsomvormer.asset-Versie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.asset-Versie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
-              }
-            }
-          },
-          "400": {
-            "description": "Invalid data supplied.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "401": {
-            "description": "Invalid authorization.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "403": {
-            "description": "Authentication failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "404": {
-            "description": "Resource not found.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "412": {
-            "description": "Pre-condition failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "500": {
-            "description": "Unexpected Server Error.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "502": {
-            "description": "Bad Gateway.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "503": {
-            "description": "Service unavailable.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "504": {
-            "description": "Gateway Timeout.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          }
-        }
-      }
-    },
     "/id/Batterij/{id}": {
       "get": {
         "summary": "Element bestaande uit meerdere elektrochemische cellen voor het leveren van elektriciteit,die ontstaat door de omzetting van opgeslagen chemische energie in elektrische energie.",
@@ -6840,7 +6840,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -6856,601 +6856,6 @@
           "@type"
         ]
       },
-      "BypassSchakelaar.componentnummer": {
-        "title": "BypassSchakelaar.componentnummer",
-        "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
-        "type": "string"
-      },
-      "BypassSchakelaar.serienummer": {
-        "title": "BypassSchakelaar.serienummer",
-        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
-        "type": "string"
-      },
-      "BypassSchakelaar.naam": {
-        "title": "BypassSchakelaar.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
-        "type": "string"
-      },
-      "BypassSchakelaar.notitie": {
-        "title": "BypassSchakelaar.notitie",
-        "description": "Extra notitie voor het object.",
-        "type": "string"
-      },
-      "BypassSchakelaar.standaardbestekpostnummer": {
-        "title": "BypassSchakelaar.standaardbestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
-        "type": "string"
-      },
-      "BypassSchakelaar.typeURI": {
-        "title": "BypassSchakelaar.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "BypassSchakelaar.bestekpostnummer": {
-        "title": "BypassSchakelaar.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
-        "type": "string"
-      },
-      "BypassSchakelaar.datumOprichtingObject": {
-        "title": "BypassSchakelaar.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
-        "type": "string",
-        "format": "date"
-      },
-      "BypassSchakelaar.isActief": {
-        "title": "BypassSchakelaar.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "BypassSchakelaar": {
-        "title": "BypassSchakelaar",
-        "type": "object",
-        "description": "Een schakelaar die toelaat om de stroomtoevoer naar afnemende technieken via het geschakeld toestel zoals een UPS, te omzeilen en te isoleren om veilig te kunnen werken aan dat toestel terwijl de stroomtoevoer voor afnemende technieken verzekerd blijft.",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse BypassSchakelaar)",
-            "pattern": "^BypassSchakelaar$"
-          },
-          "merk": {
-            "$ref": "#/components/schemas/MerknamenBypassSchakelaar"
-          },
-          "modelnaam": {
-            "$ref": "#/components/schemas/ModelnamenBypassSchakelaars"
-          },
-          "locatie": {
-            "$ref": "#/components/schemas/BypassSchakelaarLocatie"
-          },
-          "uitvoering": {
-            "$ref": "#/components/schemas/UitvoeringSchakelaar"
-          },
-          "componentnummer": {
-            "$ref": "#/components/schemas/BypassSchakelaar.componentnummer"
-          },
-          "serienummer": {
-            "$ref": "#/components/schemas/BypassSchakelaar.serienummer"
-          },
-          "naam": {
-            "$ref": "#/components/schemas/BypassSchakelaar.naam"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "notitie": {
-            "$ref": "#/components/schemas/BypassSchakelaar.notitie"
-          },
-          "standaardbestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/BypassSchakelaar.standaardbestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/BypassSchakelaar.typeURI"
-          },
-          "bestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/BypassSchakelaar.bestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "theoretischeLevensduur": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
-          },
-          "datumOprichtingObject": {
-            "$ref": "#/components/schemas/BypassSchakelaar.datumOprichtingObject"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/BypassSchakelaar.isActief"
-          },
-          "aIM-Toestand": {
-            "$ref": "#/components/schemas/AIMToestand"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          }
-        },
-        "required": [
-          "@type",
-          "merk",
-          "modelnaam",
-          "locatie",
-          "uitvoering",
-          "componentnummer",
-          "serienummer",
-          "naam",
-          "asset-Id",
-          "notitie",
-          "standaardbestekpostnummer",
-          "typeURI",
-          "bestekpostnummer",
-          "theoretischeLevensduur",
-          "datumOprichtingObject",
-          "isActief",
-          "aIM-Toestand",
-          "asset-Versie"
-        ]
-      },
-      "Stroomverdelingssysteem.aantalAansluitpunten": {
-        "title": "Stroomverdelingssysteem.aantalAansluitpunten",
-        "description": "Geeft aan hoeveel aparte bronnen voor afname van stroom voorzien zijn in het verdeelsysteem.",
-        "type": "integer",
-        "format": "int64"
-      },
-      "Stroomverdelingssysteem.heeftAlgemeneAan-Uit": {
-        "title": "Stroomverdelingssysteem.heeftAlgemeneAan-Uit",
-        "description": "Geeft aan of het verdeelsysteem voorzien is van een eigen aan/uit schakelaar om de stroomverdeling naar alle aansluitpunten tegelijk uit en aan te schakelen.",
-        "type": "boolean"
-      },
-      "Stroomverdelingssysteem.componentnummer": {
-        "title": "Stroomverdelingssysteem.componentnummer",
-        "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.serienummer": {
-        "title": "Stroomverdelingssysteem.serienummer",
-        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.naam": {
-        "title": "Stroomverdelingssysteem.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.notitie": {
-        "title": "Stroomverdelingssysteem.notitie",
-        "description": "Extra notitie voor het object.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.standaardbestekpostnummer": {
-        "title": "Stroomverdelingssysteem.standaardbestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.typeURI": {
-        "title": "Stroomverdelingssysteem.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "Stroomverdelingssysteem.bestekpostnummer": {
-        "title": "Stroomverdelingssysteem.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
-        "type": "string"
-      },
-      "Stroomverdelingssysteem.datumOprichtingObject": {
-        "title": "Stroomverdelingssysteem.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
-        "type": "string",
-        "format": "date"
-      },
-      "Stroomverdelingssysteem.isActief": {
-        "title": "Stroomverdelingssysteem.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "Stroomverdelingssysteem": {
-        "title": "Stroomverdelingssysteem",
-        "type": "object",
-        "description": "Een stroomverdelingssysteem, ook wel Power Distribution Unit of PDU genoemd, is een inrichting met verschillende outputs voor het distribueren van elektriciteit.",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse Stroomverdelingssysteem)",
-            "pattern": "^Stroomverdelingssysteem$"
-          },
-          "merk": {
-            "$ref": "#/components/schemas/MerknamenPDU"
-          },
-          "modelnaam": {
-            "$ref": "#/components/schemas/ModelnamenPDU"
-          },
-          "aantalAansluitpunten": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.aantalAansluitpunten"
-          },
-          "heeftAlgemeneAan-Uit": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.heeftAlgemeneAan-Uit"
-          },
-          "iP-Adres": {
-            "$ref": "#/components/schemas/IPv4-Adres"
-          },
-          "componentnummer": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.componentnummer"
-          },
-          "serienummer": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.serienummer"
-          },
-          "naam": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.naam"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "notitie": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.notitie"
-          },
-          "standaardbestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/Stroomverdelingssysteem.standaardbestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.typeURI"
-          },
-          "bestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/Stroomverdelingssysteem.bestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "theoretischeLevensduur": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
-          },
-          "datumOprichtingObject": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.datumOprichtingObject"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/Stroomverdelingssysteem.isActief"
-          },
-          "aIM-Toestand": {
-            "$ref": "#/components/schemas/AIMToestand"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          }
-        },
-        "required": [
-          "@type",
-          "merk",
-          "modelnaam",
-          "aantalAansluitpunten",
-          "heeftAlgemeneAan-Uit",
-          "iP-Adres",
-          "componentnummer",
-          "serienummer",
-          "naam",
-          "asset-Id",
-          "notitie",
-          "standaardbestekpostnummer",
-          "typeURI",
-          "bestekpostnummer",
-          "theoretischeLevensduur",
-          "datumOprichtingObject",
-          "isActief",
-          "aIM-Toestand",
-          "asset-Versie"
-        ]
-      },
-      "UPS.serienummer": {
-        "title": "UPS.serienummer",
-        "description": "Unieke identificatiecode van het toestel, toegekend door de fabrikant.",
-        "type": "string"
-      },
-      "UPS.naam": {
-        "title": "UPS.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
-        "type": "string"
-      },
-      "UPS.notitie": {
-        "title": "UPS.notitie",
-        "description": "Extra notitie voor het object.",
-        "type": "string"
-      },
-      "UPS.standaardbestekpostnummer": {
-        "title": "UPS.standaardbestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
-        "type": "string"
-      },
-      "UPS.typeURI": {
-        "title": "UPS.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "UPS.bestekpostnummer": {
-        "title": "UPS.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
-        "type": "string"
-      },
-      "UPS.datumOprichtingObject": {
-        "title": "UPS.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
-        "type": "string",
-        "format": "date"
-      },
-      "UPS.isActief": {
-        "title": "UPS.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "UPS.naampad": {
-        "title": "UPS.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
-        "type": "string"
-      },
-      "UPS": {
-        "title": "UPS",
-        "type": "object",
-        "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse UPS)",
-            "pattern": "^UPS$"
-          },
-          "maxPiekvermogen": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
-          },
-          "autonomie": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInKWh"
-          },
-          "merk": {
-            "$ref": "#/components/schemas/UPSMerk"
-          },
-          "modelnaam": {
-            "$ref": "#/components/schemas/UPSModelnaam"
-          },
-          "serienummer": {
-            "$ref": "#/components/schemas/UPS.serienummer"
-          },
-          "maximaalContinuVermogen": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
-          },
-          "uitgangsstroom": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe"
-          },
-          "uitgangsfrequentie": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInHerz"
-          },
-          "naam": {
-            "$ref": "#/components/schemas/UPS.naam"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "notitie": {
-            "$ref": "#/components/schemas/UPS.notitie"
-          },
-          "standaardbestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/UPS.standaardbestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/UPS.typeURI"
-          },
-          "bestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/UPS.bestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "theoretischeLevensduur": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
-          },
-          "datumOprichtingObject": {
-            "$ref": "#/components/schemas/UPS.datumOprichtingObject"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/UPS.isActief"
-          },
-          "aIM-Toestand": {
-            "$ref": "#/components/schemas/AIMToestand"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          },
-          "naampad": {
-            "$ref": "#/components/schemas/UPS.naampad"
-          }
-        },
-        "required": [
-          "@type",
-          "maxPiekvermogen",
-          "autonomie",
-          "merk",
-          "modelnaam",
-          "serienummer",
-          "maximaalContinuVermogen",
-          "uitgangsstroom",
-          "uitgangsfrequentie",
-          "naam",
-          "asset-Id",
-          "notitie",
-          "standaardbestekpostnummer",
-          "typeURI",
-          "bestekpostnummer",
-          "theoretischeLevensduur",
-          "datumOprichtingObject",
-          "isActief",
-          "aIM-Toestand",
-          "asset-Versie",
-          "naampad"
-        ]
-      },
-      "Batterijlader.serienummer": {
-        "title": "Batterijlader.serienummer",
-        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
-        "type": "string"
-      },
-      "Batterijlader.naampad": {
-        "title": "Batterijlader.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
-        "type": "string"
-      },
-      "Batterijlader.naam": {
-        "title": "Batterijlader.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
-        "type": "string"
-      },
-      "Batterijlader.notitie": {
-        "title": "Batterijlader.notitie",
-        "description": "Extra notitie voor het object.",
-        "type": "string"
-      },
-      "Batterijlader.standaardbestekpostnummer": {
-        "title": "Batterijlader.standaardbestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
-        "type": "string"
-      },
-      "Batterijlader.typeURI": {
-        "title": "Batterijlader.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "Batterijlader.bestekpostnummer": {
-        "title": "Batterijlader.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
-        "type": "string"
-      },
-      "Batterijlader.datumOprichtingObject": {
-        "title": "Batterijlader.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
-        "type": "string",
-        "format": "date"
-      },
-      "Batterijlader.isActief": {
-        "title": "Batterijlader.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "Batterijlader": {
-        "title": "Batterijlader",
-        "type": "object",
-        "description": "Een aparte permanente lader die een batterij oplaadt. Deze wordt ook wel een druppelaar of druppellader genoemd. Doorgaans wordt de batterij opgeladen door gebruik te maken van de netvoeding.",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse Batterijlader)",
-            "pattern": "^Batterijlader$"
-          },
-          "merk": {
-            "$ref": "#/components/schemas/MerknamenBatterijladers"
-          },
-          "modelnaam": {
-            "$ref": "#/components/schemas/ModelnamenBatterijladers"
-          },
-          "serienummer": {
-            "$ref": "#/components/schemas/Batterijlader.serienummer"
-          },
-          "naampad": {
-            "$ref": "#/components/schemas/Batterijlader.naampad"
-          },
-          "naam": {
-            "$ref": "#/components/schemas/Batterijlader.naam"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "notitie": {
-            "$ref": "#/components/schemas/Batterijlader.notitie"
-          },
-          "standaardbestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/Batterijlader.standaardbestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/Batterijlader.typeURI"
-          },
-          "bestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/Batterijlader.bestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "theoretischeLevensduur": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
-          },
-          "datumOprichtingObject": {
-            "$ref": "#/components/schemas/Batterijlader.datumOprichtingObject"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/Batterijlader.isActief"
-          },
-          "aIM-Toestand": {
-            "$ref": "#/components/schemas/AIMToestand"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          }
-        },
-        "required": [
-          "@type",
-          "merk",
-          "modelnaam",
-          "serienummer",
-          "naampad",
-          "naam",
-          "asset-Id",
-          "notitie",
-          "standaardbestekpostnummer",
-          "typeURI",
-          "bestekpostnummer",
-          "theoretischeLevensduur",
-          "datumOprichtingObject",
-          "isActief",
-          "aIM-Toestand",
-          "asset-Versie"
-        ]
-      },
       "Spanningsomvormer.componentnummer": {
         "title": "Spanningsomvormer.componentnummer",
         "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
@@ -7463,7 +6868,7 @@
       },
       "Spanningsomvormer.naam": {
         "title": "Spanningsomvormer.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Spanningsomvormer.notitie": {
@@ -7484,12 +6889,12 @@
       },
       "Spanningsomvormer.bestekpostnummer": {
         "title": "Spanningsomvormer.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Spanningsomvormer.datumOprichtingObject": {
         "title": "Spanningsomvormer.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -7575,7 +6980,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Spanningsomvormer.bestekpostnummer"
             },
@@ -7624,6 +7029,601 @@
           "asset-Versie"
         ]
       },
+      "BypassSchakelaar.componentnummer": {
+        "title": "BypassSchakelaar.componentnummer",
+        "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
+        "type": "string"
+      },
+      "BypassSchakelaar.serienummer": {
+        "title": "BypassSchakelaar.serienummer",
+        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
+        "type": "string"
+      },
+      "BypassSchakelaar.naam": {
+        "title": "BypassSchakelaar.naam",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "type": "string"
+      },
+      "BypassSchakelaar.notitie": {
+        "title": "BypassSchakelaar.notitie",
+        "description": "Extra notitie voor het object.",
+        "type": "string"
+      },
+      "BypassSchakelaar.standaardbestekpostnummer": {
+        "title": "BypassSchakelaar.standaardbestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
+        "type": "string"
+      },
+      "BypassSchakelaar.typeURI": {
+        "title": "BypassSchakelaar.typeURI",
+        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
+        "type": "string",
+        "format": "uri"
+      },
+      "BypassSchakelaar.bestekpostnummer": {
+        "title": "BypassSchakelaar.bestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "type": "string"
+      },
+      "BypassSchakelaar.datumOprichtingObject": {
+        "title": "BypassSchakelaar.datumOprichtingObject",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
+        "type": "string",
+        "format": "date"
+      },
+      "BypassSchakelaar.isActief": {
+        "title": "BypassSchakelaar.isActief",
+        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
+        "type": "boolean"
+      },
+      "BypassSchakelaar": {
+        "title": "BypassSchakelaar",
+        "type": "object",
+        "description": "Een schakelaar die toelaat om de stroomtoevoer naar afnemende technieken via het geschakeld toestel zoals een UPS, te omzeilen en te isoleren om veilig te kunnen werken aan dat toestel terwijl de stroomtoevoer voor afnemende technieken verzekerd blijft.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse BypassSchakelaar)",
+            "pattern": "^BypassSchakelaar$"
+          },
+          "merk": {
+            "$ref": "#/components/schemas/MerknamenBypassSchakelaar"
+          },
+          "modelnaam": {
+            "$ref": "#/components/schemas/ModelnamenBypassSchakelaars"
+          },
+          "locatie": {
+            "$ref": "#/components/schemas/BypassSchakelaarLocatie"
+          },
+          "uitvoering": {
+            "$ref": "#/components/schemas/UitvoeringSchakelaar"
+          },
+          "componentnummer": {
+            "$ref": "#/components/schemas/BypassSchakelaar.componentnummer"
+          },
+          "serienummer": {
+            "$ref": "#/components/schemas/BypassSchakelaar.serienummer"
+          },
+          "naam": {
+            "$ref": "#/components/schemas/BypassSchakelaar.naam"
+          },
+          "asset-Id": {
+            "$ref": "#/components/schemas/Identificator"
+          },
+          "notitie": {
+            "$ref": "#/components/schemas/BypassSchakelaar.notitie"
+          },
+          "standaardbestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/BypassSchakelaar.standaardbestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "typeURI": {
+            "$ref": "#/components/schemas/BypassSchakelaar.typeURI"
+          },
+          "bestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/BypassSchakelaar.bestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "theoretischeLevensduur": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+          },
+          "datumOprichtingObject": {
+            "$ref": "#/components/schemas/BypassSchakelaar.datumOprichtingObject"
+          },
+          "isActief": {
+            "$ref": "#/components/schemas/BypassSchakelaar.isActief"
+          },
+          "aIM-Toestand": {
+            "$ref": "#/components/schemas/AIMToestand"
+          },
+          "asset-Versie": {
+            "$ref": "#/components/schemas/AssetVersie"
+          }
+        },
+        "required": [
+          "@type",
+          "merk",
+          "modelnaam",
+          "locatie",
+          "uitvoering",
+          "componentnummer",
+          "serienummer",
+          "naam",
+          "asset-Id",
+          "notitie",
+          "standaardbestekpostnummer",
+          "typeURI",
+          "bestekpostnummer",
+          "theoretischeLevensduur",
+          "datumOprichtingObject",
+          "isActief",
+          "aIM-Toestand",
+          "asset-Versie"
+        ]
+      },
+      "Stroomverdelingssysteem.aantalAansluitpunten": {
+        "title": "Stroomverdelingssysteem.aantalAansluitpunten",
+        "description": "Geeft aan hoeveel aparte bronnen voor afname van stroom voorzien zijn in het verdeelsysteem.",
+        "type": "integer",
+        "format": "int64"
+      },
+      "Stroomverdelingssysteem.heeftAlgemeneAan-Uit": {
+        "title": "Stroomverdelingssysteem.heeftAlgemeneAan-Uit",
+        "description": "Geeft aan of het verdeelsysteem voorzien is van een eigen aan/uit schakelaar om de stroomverdeling naar alle aansluitpunten tegelijk uit en aan te schakelen.",
+        "type": "boolean"
+      },
+      "Stroomverdelingssysteem.componentnummer": {
+        "title": "Stroomverdelingssysteem.componentnummer",
+        "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.serienummer": {
+        "title": "Stroomverdelingssysteem.serienummer",
+        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.naam": {
+        "title": "Stroomverdelingssysteem.naam",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.notitie": {
+        "title": "Stroomverdelingssysteem.notitie",
+        "description": "Extra notitie voor het object.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.standaardbestekpostnummer": {
+        "title": "Stroomverdelingssysteem.standaardbestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.typeURI": {
+        "title": "Stroomverdelingssysteem.typeURI",
+        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
+        "type": "string",
+        "format": "uri"
+      },
+      "Stroomverdelingssysteem.bestekpostnummer": {
+        "title": "Stroomverdelingssysteem.bestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "type": "string"
+      },
+      "Stroomverdelingssysteem.datumOprichtingObject": {
+        "title": "Stroomverdelingssysteem.datumOprichtingObject",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
+        "type": "string",
+        "format": "date"
+      },
+      "Stroomverdelingssysteem.isActief": {
+        "title": "Stroomverdelingssysteem.isActief",
+        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
+        "type": "boolean"
+      },
+      "Stroomverdelingssysteem": {
+        "title": "Stroomverdelingssysteem",
+        "type": "object",
+        "description": "Een stroomverdelingssysteem, ook wel Power Distribution Unit of PDU genoemd, is een inrichting met verschillende outputs voor het distribueren van elektriciteit.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Stroomverdelingssysteem)",
+            "pattern": "^Stroomverdelingssysteem$"
+          },
+          "merk": {
+            "$ref": "#/components/schemas/MerknamenPDU"
+          },
+          "modelnaam": {
+            "$ref": "#/components/schemas/ModelnamenPDU"
+          },
+          "aantalAansluitpunten": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.aantalAansluitpunten"
+          },
+          "heeftAlgemeneAan-Uit": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.heeftAlgemeneAan-Uit"
+          },
+          "iP-Adres": {
+            "$ref": "#/components/schemas/IPv4-Adres"
+          },
+          "componentnummer": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.componentnummer"
+          },
+          "serienummer": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.serienummer"
+          },
+          "naam": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.naam"
+          },
+          "asset-Id": {
+            "$ref": "#/components/schemas/Identificator"
+          },
+          "notitie": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.notitie"
+          },
+          "standaardbestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Stroomverdelingssysteem.standaardbestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "typeURI": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.typeURI"
+          },
+          "bestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Stroomverdelingssysteem.bestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "theoretischeLevensduur": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+          },
+          "datumOprichtingObject": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.datumOprichtingObject"
+          },
+          "isActief": {
+            "$ref": "#/components/schemas/Stroomverdelingssysteem.isActief"
+          },
+          "aIM-Toestand": {
+            "$ref": "#/components/schemas/AIMToestand"
+          },
+          "asset-Versie": {
+            "$ref": "#/components/schemas/AssetVersie"
+          }
+        },
+        "required": [
+          "@type",
+          "merk",
+          "modelnaam",
+          "aantalAansluitpunten",
+          "heeftAlgemeneAan-Uit",
+          "iP-Adres",
+          "componentnummer",
+          "serienummer",
+          "naam",
+          "asset-Id",
+          "notitie",
+          "standaardbestekpostnummer",
+          "typeURI",
+          "bestekpostnummer",
+          "theoretischeLevensduur",
+          "datumOprichtingObject",
+          "isActief",
+          "aIM-Toestand",
+          "asset-Versie"
+        ]
+      },
+      "UPS.serienummer": {
+        "title": "UPS.serienummer",
+        "description": "Unieke identificatiecode van het toestel, toegekend door de fabrikant.",
+        "type": "string"
+      },
+      "UPS.naam": {
+        "title": "UPS.naam",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "type": "string"
+      },
+      "UPS.notitie": {
+        "title": "UPS.notitie",
+        "description": "Extra notitie voor het object.",
+        "type": "string"
+      },
+      "UPS.standaardbestekpostnummer": {
+        "title": "UPS.standaardbestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
+        "type": "string"
+      },
+      "UPS.typeURI": {
+        "title": "UPS.typeURI",
+        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
+        "type": "string",
+        "format": "uri"
+      },
+      "UPS.bestekpostnummer": {
+        "title": "UPS.bestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "type": "string"
+      },
+      "UPS.datumOprichtingObject": {
+        "title": "UPS.datumOprichtingObject",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
+        "type": "string",
+        "format": "date"
+      },
+      "UPS.isActief": {
+        "title": "UPS.isActief",
+        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
+        "type": "boolean"
+      },
+      "UPS.naampad": {
+        "title": "UPS.naampad",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "type": "string"
+      },
+      "UPS": {
+        "title": "UPS",
+        "type": "object",
+        "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse UPS)",
+            "pattern": "^UPS$"
+          },
+          "maxPiekvermogen": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
+          },
+          "autonomie": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInKWh"
+          },
+          "merk": {
+            "$ref": "#/components/schemas/UPSMerk"
+          },
+          "modelnaam": {
+            "$ref": "#/components/schemas/UPSModelnaam"
+          },
+          "serienummer": {
+            "$ref": "#/components/schemas/UPS.serienummer"
+          },
+          "maximaalContinuVermogen": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
+          },
+          "uitgangsstroom": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe"
+          },
+          "uitgangsfrequentie": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInHerz"
+          },
+          "naam": {
+            "$ref": "#/components/schemas/UPS.naam"
+          },
+          "asset-Id": {
+            "$ref": "#/components/schemas/Identificator"
+          },
+          "notitie": {
+            "$ref": "#/components/schemas/UPS.notitie"
+          },
+          "standaardbestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/UPS.standaardbestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "typeURI": {
+            "$ref": "#/components/schemas/UPS.typeURI"
+          },
+          "bestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/UPS.bestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "theoretischeLevensduur": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+          },
+          "datumOprichtingObject": {
+            "$ref": "#/components/schemas/UPS.datumOprichtingObject"
+          },
+          "isActief": {
+            "$ref": "#/components/schemas/UPS.isActief"
+          },
+          "aIM-Toestand": {
+            "$ref": "#/components/schemas/AIMToestand"
+          },
+          "asset-Versie": {
+            "$ref": "#/components/schemas/AssetVersie"
+          },
+          "naampad": {
+            "$ref": "#/components/schemas/UPS.naampad"
+          }
+        },
+        "required": [
+          "@type",
+          "maxPiekvermogen",
+          "autonomie",
+          "merk",
+          "modelnaam",
+          "serienummer",
+          "maximaalContinuVermogen",
+          "uitgangsstroom",
+          "uitgangsfrequentie",
+          "naam",
+          "asset-Id",
+          "notitie",
+          "standaardbestekpostnummer",
+          "typeURI",
+          "bestekpostnummer",
+          "theoretischeLevensduur",
+          "datumOprichtingObject",
+          "isActief",
+          "aIM-Toestand",
+          "asset-Versie",
+          "naampad"
+        ]
+      },
+      "Batterijlader.serienummer": {
+        "title": "Batterijlader.serienummer",
+        "description": "Het unieke nummer waarmee het toestel door de fabrikant geïdentificeerd is.",
+        "type": "string"
+      },
+      "Batterijlader.naampad": {
+        "title": "Batterijlader.naampad",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "type": "string"
+      },
+      "Batterijlader.naam": {
+        "title": "Batterijlader.naam",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "type": "string"
+      },
+      "Batterijlader.notitie": {
+        "title": "Batterijlader.notitie",
+        "description": "Extra notitie voor het object.",
+        "type": "string"
+      },
+      "Batterijlader.standaardbestekpostnummer": {
+        "title": "Batterijlader.standaardbestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
+        "type": "string"
+      },
+      "Batterijlader.typeURI": {
+        "title": "Batterijlader.typeURI",
+        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
+        "type": "string",
+        "format": "uri"
+      },
+      "Batterijlader.bestekpostnummer": {
+        "title": "Batterijlader.bestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "type": "string"
+      },
+      "Batterijlader.datumOprichtingObject": {
+        "title": "Batterijlader.datumOprichtingObject",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
+        "type": "string",
+        "format": "date"
+      },
+      "Batterijlader.isActief": {
+        "title": "Batterijlader.isActief",
+        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
+        "type": "boolean"
+      },
+      "Batterijlader": {
+        "title": "Batterijlader",
+        "type": "object",
+        "description": "Een aparte permanente lader die een batterij oplaadt. Deze wordt ook wel een druppelaar of druppellader genoemd. Doorgaans wordt de batterij opgeladen door gebruik te maken van de netvoeding.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse Batterijlader)",
+            "pattern": "^Batterijlader$"
+          },
+          "merk": {
+            "$ref": "#/components/schemas/MerknamenBatterijladers"
+          },
+          "modelnaam": {
+            "$ref": "#/components/schemas/ModelnamenBatterijladers"
+          },
+          "serienummer": {
+            "$ref": "#/components/schemas/Batterijlader.serienummer"
+          },
+          "naampad": {
+            "$ref": "#/components/schemas/Batterijlader.naampad"
+          },
+          "naam": {
+            "$ref": "#/components/schemas/Batterijlader.naam"
+          },
+          "asset-Id": {
+            "$ref": "#/components/schemas/Identificator"
+          },
+          "notitie": {
+            "$ref": "#/components/schemas/Batterijlader.notitie"
+          },
+          "standaardbestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Batterijlader.standaardbestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "typeURI": {
+            "$ref": "#/components/schemas/Batterijlader.typeURI"
+          },
+          "bestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/Batterijlader.bestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "theoretischeLevensduur": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+          },
+          "datumOprichtingObject": {
+            "$ref": "#/components/schemas/Batterijlader.datumOprichtingObject"
+          },
+          "isActief": {
+            "$ref": "#/components/schemas/Batterijlader.isActief"
+          },
+          "aIM-Toestand": {
+            "$ref": "#/components/schemas/AIMToestand"
+          },
+          "asset-Versie": {
+            "$ref": "#/components/schemas/AssetVersie"
+          }
+        },
+        "required": [
+          "@type",
+          "merk",
+          "modelnaam",
+          "serienummer",
+          "naampad",
+          "naam",
+          "asset-Id",
+          "notitie",
+          "standaardbestekpostnummer",
+          "typeURI",
+          "bestekpostnummer",
+          "theoretischeLevensduur",
+          "datumOprichtingObject",
+          "isActief",
+          "aIM-Toestand",
+          "asset-Versie"
+        ]
+      },
       "Batterij.fabricatiedatum": {
         "title": "Batterij.fabricatiedatum",
         "description": "De datum waarop de batterij geproduceerd is.",
@@ -7637,7 +7637,7 @@
       },
       "Batterij.naam": {
         "title": "Batterij.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Batterij.notitie": {
@@ -7658,12 +7658,12 @@
       },
       "Batterij.bestekpostnummer": {
         "title": "Batterij.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Batterij.datumOprichtingObject": {
         "title": "Batterij.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -7674,7 +7674,7 @@
       },
       "Batterij.naampad": {
         "title": "Batterij.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Batterij": {
@@ -7737,7 +7737,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Batterij.bestekpostnummer"
             },
@@ -7809,12 +7809,12 @@
       },
       "AutomatischeOmschakelaar.bestekpostnummer": {
         "title": "AutomatischeOmschakelaar.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "AutomatischeOmschakelaar.datumOprichtingObject": {
         "title": "AutomatischeOmschakelaar.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -7868,7 +7868,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/AutomatischeOmschakelaar.bestekpostnummer"
             },
@@ -7953,7 +7953,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8161,7 +8161,7 @@
       },
       "KwantitatieveWaardeInMillimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMillimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. \"mm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. Eenheid \"mm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8204,7 +8204,7 @@
       },
       "IPv4-Adres.waarde": {
         "title": "IPv4-Adres.waarde",
-        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bv. 91.198.174.232",
+        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232",
         "type": "string"
       },
       "IPv4-Adres": {
@@ -8238,7 +8238,7 @@
       },
       "KwantitatieveWaardeInWatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInWatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. \"W\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. Eenheid \"W\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8287,7 +8287,7 @@
       },
       "KwantitatieveWaardeInAmpèRe.standaardEenheid": {
         "title": "KwantitatieveWaardeInAmpèRe.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. \"A\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. Eenheid \"A\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8336,7 +8336,7 @@
       },
       "KwantitatieveWaardeInAmpereUur.standaardEenheid": {
         "title": "KwantitatieveWaardeInAmpereUur.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur. \"Ah\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur. Eenheid \"Ah\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8385,7 +8385,7 @@
       },
       "KwantitatieveWaardeInVolt.standaardEenheid": {
         "title": "KwantitatieveWaardeInVolt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. \"V\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. Eenheid \"V\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8434,7 +8434,7 @@
       },
       "KwantitatieveWaardeInKWh.standaardEenheid": {
         "title": "KwantitatieveWaardeInKWh.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur. \"kWh\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur. Eenheid \"kWh\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8483,7 +8483,7 @@
       },
       "KwantitatieveWaardeInHerz.standaardEenheid": {
         "title": "KwantitatieveWaardeInHerz.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in hertz. \"s\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in hertz. Eenheid \"s\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -8532,7 +8532,7 @@
       },
       "KwantitatieveWaardeInKilowatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInKilowatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt. \"kW\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt. Eenheid \"kW\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {

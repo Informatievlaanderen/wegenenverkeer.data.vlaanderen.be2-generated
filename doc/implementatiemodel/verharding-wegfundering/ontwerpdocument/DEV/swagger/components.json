@@ -837,12 +837,12 @@
       },
       "Baanlichaam.bestekpostnummer": {
         "title": "Baanlichaam.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Baanlichaam.datumOprichtingObject": {
         "title": "Baanlichaam.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -893,7 +893,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Baanlichaam.bestekpostnummer"
             },
@@ -954,7 +954,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -996,7 +996,7 @@
       },
       "Geotextiel.heeftVulling": {
         "title": "Geotextiel.heeftVulling",
-        "description": "Aanduiding of er vulling zoals bv. houtsnippers, grind,... in een omhulsel van geotextiel aanwezig is.",
+        "description": "Aanduiding of er vulling zoals bijvoorbeeld houtsnippers, grind,... in een omhulsel van geotextiel aanwezig is.",
         "type": "boolean"
       },
       "Geotextiel.isIngezaaid": {
@@ -1022,12 +1022,12 @@
       },
       "Geotextiel.bestekpostnummer": {
         "title": "Geotextiel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Geotextiel.datumOprichtingObject": {
         "title": "Geotextiel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1085,6 +1085,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1104,7 +1130,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Geotextiel.bestekpostnummer"
             },
@@ -1168,12 +1194,12 @@
       },
       "Slemlaag.bestekpostnummer": {
         "title": "Slemlaag.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Slemlaag.datumOprichtingObject": {
         "title": "Slemlaag.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1220,6 +1246,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1239,7 +1291,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Slemlaag.bestekpostnummer"
             },
@@ -1306,12 +1358,12 @@
       },
       "ColloidaalBeton.bestekpostnummer": {
         "title": "ColloidaalBeton.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "ColloidaalBeton.datumOprichtingObject": {
         "title": "ColloidaalBeton.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1355,6 +1407,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1374,7 +1452,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/ColloidaalBeton.bestekpostnummer"
             },
@@ -1464,12 +1542,12 @@
       },
       "BestratingVanBetonstraatsteen.bestekpostnummer": {
         "title": "BestratingVanBetonstraatsteen.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanBetonstraatsteen.datumOprichtingObject": {
         "title": "BestratingVanBetonstraatsteen.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1536,6 +1614,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1555,7 +1659,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanBetonstraatsteen.bestekpostnummer"
             },
@@ -1626,12 +1730,12 @@
       },
       "BeschermingWapening.bestekpostnummer": {
         "title": "BeschermingWapening.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BeschermingWapening.datumOprichtingObject": {
         "title": "BeschermingWapening.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1675,6 +1779,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1694,7 +1824,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BeschermingWapening.bestekpostnummer"
             },
@@ -1760,12 +1890,12 @@
       },
       "Onderbouw.bestekpostnummer": {
         "title": "Onderbouw.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Onderbouw.datumOprichtingObject": {
         "title": "Onderbouw.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1818,6 +1948,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -1837,7 +1993,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Onderbouw.bestekpostnummer"
             },
@@ -1910,12 +2066,12 @@
       },
       "Stortsteen.bestekpostnummer": {
         "title": "Stortsteen.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Stortsteen.datumOprichtingObject": {
         "title": "Stortsteen.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -1987,6 +2143,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2006,7 +2188,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Stortsteen.bestekpostnummer"
             },
@@ -2073,12 +2255,12 @@
       },
       "BestratingVanBetontegel.bestekpostnummer": {
         "title": "BestratingVanBetontegel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanBetontegel.datumOprichtingObject": {
         "title": "BestratingVanBetontegel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2142,6 +2324,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2161,7 +2369,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanBetontegel.bestekpostnummer"
             },
@@ -2231,12 +2439,12 @@
       },
       "Steenslagverharding.bestekpostnummer": {
         "title": "Steenslagverharding.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Steenslagverharding.datumOprichtingObject": {
         "title": "Steenslagverharding.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2277,6 +2485,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2296,7 +2530,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Steenslagverharding.bestekpostnummer"
             },
@@ -2360,12 +2594,12 @@
       },
       "BestratingVanGrasbetontegel.bestekpostnummer": {
         "title": "BestratingVanGrasbetontegel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanGrasbetontegel.datumOprichtingObject": {
         "title": "BestratingVanGrasbetontegel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2423,6 +2657,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2442,7 +2702,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanGrasbetontegel.bestekpostnummer"
             },
@@ -2515,12 +2775,12 @@
       },
       "DrukspreidendeConstructie.bestekpostnummer": {
         "title": "DrukspreidendeConstructie.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "DrukspreidendeConstructie.datumOprichtingObject": {
         "title": "DrukspreidendeConstructie.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2532,7 +2792,7 @@
       "DrukspreidendeConstructie": {
         "title": "DrukspreidendeConstructie",
         "type": "object",
-        "description": "Een ondergrondse constructieve laag, geplaatst tussen verharding en groeimedium of ondergrond (bv. doorwortelbare fundering), bedoeld om belastingen te spreiden, bodemverdichting te beperken en opdruk van de verharding door wortelgroei te voorkomen, meestal uitgevoerd met sandwichpanelen of gelijkaardige prefab-units.",
+        "description": "Een ondergrondse constructieve laag, geplaatst tussen verharding en groeimedium of ondergrond (bijvoorbeeld doorwortelbare fundering), bedoeld om belastingen te spreiden, bodemverdichting te beperken en opdruk van de verharding door wortelgroei te voorkomen, meestal uitgevoerd met sandwichpanelen of gelijkaardige prefab-units.",
         "properties": {
           "@id": {
             "type": "string",
@@ -2564,6 +2824,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2583,7 +2869,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/DrukspreidendeConstructie.bestekpostnummer"
             },
@@ -2650,12 +2936,12 @@
       },
       "Verankeringslandhoofd.bestekpostnummer": {
         "title": "Verankeringslandhoofd.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Verankeringslandhoofd.datumOprichtingObject": {
         "title": "Verankeringslandhoofd.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2706,7 +2992,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Verankeringslandhoofd.bestekpostnummer"
             },
@@ -2763,12 +3049,12 @@
       },
       "VerhardingGras-Kunststofplaat.bestekpostnummer": {
         "title": "VerhardingGras-Kunststofplaat.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "VerhardingGras-Kunststofplaat.datumOprichtingObject": {
         "title": "VerhardingGras-Kunststofplaat.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2826,6 +3112,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2845,7 +3157,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/VerhardingGras-Kunststofplaat.bestekpostnummer"
             },
@@ -2913,12 +3225,12 @@
       },
       "BestratingVanKassei.bestekpostnummer": {
         "title": "BestratingVanKassei.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanKassei.datumOprichtingObject": {
         "title": "BestratingVanKassei.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2976,6 +3288,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -2995,7 +3333,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanKassei.bestekpostnummer"
             },
@@ -3063,12 +3401,12 @@
       },
       "BitumineuzeLaag.bestekpostnummer": {
         "title": "BitumineuzeLaag.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BitumineuzeLaag.datumOprichtingObject": {
         "title": "BitumineuzeLaag.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3079,12 +3417,12 @@
       },
       "BitumineuzeLaag.naampad": {
         "title": "BitumineuzeLaag.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "BitumineuzeLaag.naam": {
         "title": "BitumineuzeLaag.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "BitumineuzeLaag": {
@@ -3131,6 +3469,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3150,7 +3514,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BitumineuzeLaag.bestekpostnummer"
             },
@@ -3226,12 +3590,12 @@
       },
       "Stortdraad.bestekpostnummer": {
         "title": "Stortdraad.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Stortdraad.datumOprichtingObject": {
         "title": "Stortdraad.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3269,6 +3633,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3288,7 +3678,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Stortdraad.bestekpostnummer"
             },
@@ -3353,12 +3743,12 @@
       },
       "Cementbetonverharding.bestekpostnummer": {
         "title": "Cementbetonverharding.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Cementbetonverharding.datumOprichtingObject": {
         "title": "Cementbetonverharding.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3369,12 +3759,12 @@
       },
       "Cementbetonverharding.naampad": {
         "title": "Cementbetonverharding.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Cementbetonverharding.naam": {
         "title": "Cementbetonverharding.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Cementbetonverharding": {
@@ -3430,6 +3820,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3449,7 +3865,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Cementbetonverharding.bestekpostnummer"
             },
@@ -3533,12 +3949,12 @@
       },
       "BestratingVanMozaiekkei.bestekpostnummer": {
         "title": "BestratingVanMozaiekkei.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanMozaiekkei.datumOprichtingObject": {
         "title": "BestratingVanMozaiekkei.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3599,6 +4015,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3618,7 +4060,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanMozaiekkei.bestekpostnummer"
             },
@@ -3687,12 +4129,12 @@
       },
       "Dolomietverharding.bestekpostnummer": {
         "title": "Dolomietverharding.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Dolomietverharding.datumOprichtingObject": {
         "title": "Dolomietverharding.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3733,6 +4175,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3752,7 +4220,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Dolomietverharding.bestekpostnummer"
             },
@@ -3816,12 +4284,12 @@
       },
       "OnbegroeidVoorkomen.bestekpostnummer": {
         "title": "OnbegroeidVoorkomen.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "OnbegroeidVoorkomen.datumOprichtingObject": {
         "title": "OnbegroeidVoorkomen.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3862,6 +4330,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -3881,7 +4375,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/OnbegroeidVoorkomen.bestekpostnummer"
             },
@@ -3945,12 +4439,12 @@
       },
       "ScheurremmendeLaag.bestekpostnummer": {
         "title": "ScheurremmendeLaag.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "ScheurremmendeLaag.datumOprichtingObject": {
         "title": "ScheurremmendeLaag.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3994,6 +4488,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4013,7 +4533,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/ScheurremmendeLaag.bestekpostnummer"
             },
@@ -4074,12 +4594,12 @@
       },
       "WaterdoorlatendeBestrating.bestekpostnummer": {
         "title": "WaterdoorlatendeBestrating.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "WaterdoorlatendeBestrating.datumOprichtingObject": {
         "title": "WaterdoorlatendeBestrating.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4091,7 +4611,7 @@
       "WaterdoorlatendeBestrating": {
         "title": "WaterdoorlatendeBestrating",
         "type": "object",
-        "description": "Betonstraatstenen of betontegels die omwille van hun vormkenmerken (bv. drainageopeningen of verbrede voegen) of betonstructuur (poreus beton met een open korrelopbouw) water doorlaten zoals omschreven in PTV 122.",
+        "description": "Betonstraatstenen of betontegels die omwille van hun vormkenmerken (bijvoorbeeld drainageopeningen of verbrede voegen) of betonstructuur (poreus beton met een open korrelopbouw) water doorlaten zoals omschreven in PTV 122.",
         "properties": {
           "@id": {
             "type": "string",
@@ -4146,6 +4666,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4165,7 +4711,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/WaterdoorlatendeBestrating.bestekpostnummer"
             },
@@ -4236,12 +4782,12 @@
       },
       "Afdichting.bestekpostnummer": {
         "title": "Afdichting.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Afdichting.datumOprichtingObject": {
         "title": "Afdichting.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4291,6 +4837,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4310,7 +4882,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Afdichting.bestekpostnummer"
             },
@@ -4373,12 +4945,12 @@
       },
       "DunneOverlaging.bestekpostnummer": {
         "title": "DunneOverlaging.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "DunneOverlaging.datumOprichtingObject": {
         "title": "DunneOverlaging.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4431,6 +5003,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4450,7 +5048,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/DunneOverlaging.bestekpostnummer"
             },
@@ -4529,12 +5127,12 @@
       },
       "Schanskorf.bestekpostnummer": {
         "title": "Schanskorf.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Schanskorf.datumOprichtingObject": {
         "title": "Schanskorf.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4601,6 +5199,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4620,7 +5244,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Schanskorf.bestekpostnummer"
             },
@@ -4691,12 +5315,12 @@
       },
       "Walsbetonverharding.bestekpostnummer": {
         "title": "Walsbetonverharding.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Walsbetonverharding.datumOprichtingObject": {
         "title": "Walsbetonverharding.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4734,6 +5358,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4753,7 +5403,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Walsbetonverharding.bestekpostnummer"
             },
@@ -4821,12 +5471,12 @@
       },
       "Wegdekvoeg.bestekpostnummer": {
         "title": "Wegdekvoeg.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Wegdekvoeg.datumOprichtingObject": {
         "title": "Wegdekvoeg.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4877,7 +5527,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Wegdekvoeg.bestekpostnummer"
             },
@@ -4934,12 +5584,12 @@
       },
       "Ternairmengselverharding.bestekpostnummer": {
         "title": "Ternairmengselverharding.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Ternairmengselverharding.datumOprichtingObject": {
         "title": "Ternairmengselverharding.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -4977,6 +5627,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -4996,7 +5672,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Ternairmengselverharding.bestekpostnummer"
             },
@@ -5059,12 +5735,12 @@
       },
       "Bestrijking.bestekpostnummer": {
         "title": "Bestrijking.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Bestrijking.datumOprichtingObject": {
         "title": "Bestrijking.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5111,6 +5787,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5130,7 +5832,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Bestrijking.bestekpostnummer"
             },
@@ -5192,12 +5894,12 @@
       },
       "Beschermlaag.bestekpostnummer": {
         "title": "Beschermlaag.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Beschermlaag.datumOprichtingObject": {
         "title": "Beschermlaag.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5238,6 +5940,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5257,7 +5985,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Beschermlaag.bestekpostnummer"
             },
@@ -5317,12 +6045,12 @@
       },
       "BestratingVanGebakkenStraatsteen.bestekpostnummer": {
         "title": "BestratingVanGebakkenStraatsteen.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanGebakkenStraatsteen.datumOprichtingObject": {
         "title": "BestratingVanGebakkenStraatsteen.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5383,6 +6111,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5402,7 +6156,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanGebakkenStraatsteen.bestekpostnummer"
             },
@@ -5471,12 +6225,12 @@
       },
       "GeexpandeerdPolystyreen.bestekpostnummer": {
         "title": "GeexpandeerdPolystyreen.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "GeexpandeerdPolystyreen.datumOprichtingObject": {
         "title": "GeexpandeerdPolystyreen.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5514,6 +6268,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5533,7 +6313,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/GeexpandeerdPolystyreen.bestekpostnummer"
             },
@@ -5592,12 +6372,12 @@
       },
       "BestratingVanNatuursteentegel.bestekpostnummer": {
         "title": "BestratingVanNatuursteentegel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BestratingVanNatuursteentegel.datumOprichtingObject": {
         "title": "BestratingVanNatuursteentegel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5661,6 +6441,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5680,7 +6486,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BestratingVanNatuursteentegel.bestekpostnummer"
             },
@@ -5750,12 +6556,12 @@
       },
       "Noppendrainage.bestekpostnummer": {
         "title": "Noppendrainage.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Noppendrainage.datumOprichtingObject": {
         "title": "Noppendrainage.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5793,6 +6599,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5812,7 +6644,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Noppendrainage.bestekpostnummer"
             },
@@ -5871,12 +6703,12 @@
       },
       "Draineerlaag.bestekpostnummer": {
         "title": "Draineerlaag.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Draineerlaag.datumOprichtingObject": {
         "title": "Draineerlaag.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -5923,6 +6755,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -5942,7 +6800,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Draineerlaag.bestekpostnummer"
             },
@@ -6004,12 +6862,12 @@
       },
       "Betonmatras.bestekpostnummer": {
         "title": "Betonmatras.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Betonmatras.datumOprichtingObject": {
         "title": "Betonmatras.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -6050,6 +6908,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -6069,7 +6953,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Betonmatras.bestekpostnummer"
             },
@@ -6141,12 +7025,12 @@
       },
       "Asfaltmat.bestekpostnummer": {
         "title": "Asfaltmat.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Asfaltmat.datumOprichtingObject": {
         "title": "Asfaltmat.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -6187,6 +7071,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -6206,7 +7116,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Asfaltmat.bestekpostnummer"
             },
@@ -6278,12 +7188,12 @@
       },
       "Wiepenmat.bestekpostnummer": {
         "title": "Wiepenmat.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Wiepenmat.datumOprichtingObject": {
         "title": "Wiepenmat.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -6324,6 +7234,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -6343,7 +7279,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Wiepenmat.bestekpostnummer"
             },
@@ -6415,12 +7351,12 @@
       },
       "Betonmat.bestekpostnummer": {
         "title": "Betonmat.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Betonmat.datumOprichtingObject": {
         "title": "Betonmat.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -6461,6 +7397,32 @@
           "laagrol": {
             "$ref": "#/components/schemas/LaagRol"
           },
+          "ligtOp": {
+            "type": "array",
+            "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van Laag items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ArtificiëLeLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/AndereLaag"
+                },
+                {
+                  "$ref": "#/components/schemas/Onderbouw"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "ArtificiëLeLaag": "#/components/schemas/ArtificiëLeLaag",
+                  "AndereLaag": "#/components/schemas/AndereLaag",
+                  "Onderbouw": "#/components/schemas/Onderbouw"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "asset-Id": {
             "$ref": "#/components/schemas/Identificator"
           },
@@ -6480,7 +7442,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Betonmat.bestekpostnummer"
             },
@@ -6587,7 +7549,7 @@
       },
       "KwantitatieveWaardeInMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. \"m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. Eenheid \"m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -6642,7 +7604,7 @@
       },
       "KwantitatieveWaardeInVierkanteMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInVierkanteMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter. \"m2\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter. Eenheid \"m2\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -6691,7 +7653,7 @@
       },
       "KwantitatieveWaardeInCentimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInCentimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. \"cm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. Eenheid \"cm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -6862,7 +7824,7 @@
           "gebruiksdomein": {
             "$ref": "#/components/schemas/Gebruiksdomein"
           },
-          "grootsteKorrelafmeting(Dmax)": {
+          "grootsteKorrelafmetingDmax": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter"
           },
           "isCementMetBeperktAlkaligehalte": {
@@ -6905,7 +7867,7 @@
           "betonomgevingsklassen",
           "betonsterkteklasse",
           "gebruiksdomein",
-          "grootsteKorrelafmeting(Dmax)",
+          "grootsteKorrelafmetingDmax",
           "isCementMetBeperktAlkaligehalte",
           "isCementMetHogeBestandheidTegenSulfaten",
           "isCementMetHogeAanvangssterkte",
@@ -6919,7 +7881,7 @@
       },
       "KwantitatieveWaardeInKilogram.standaardeenheid": {
         "title": "KwantitatieveWaardeInKilogram.standaardeenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilogram. \"kg\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilogram. Eenheid \"kg\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -7011,7 +7973,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -7190,7 +8152,7 @@
       },
       "KwantitatieveWaardeInMillimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMillimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. \"mm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. Eenheid \"mm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -7233,7 +8195,7 @@
       },
       "KwantitatieveWaardeInKubiekeMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInKubiekeMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter. \"m3\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter. Eenheid \"m3\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -7288,7 +8250,7 @@
       },
       "KwantitatieveWaardeInTon.standaardEenheid": {
         "title": "KwantitatieveWaardeInTon.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ton. \"t\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ton. Eenheid \"t\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {

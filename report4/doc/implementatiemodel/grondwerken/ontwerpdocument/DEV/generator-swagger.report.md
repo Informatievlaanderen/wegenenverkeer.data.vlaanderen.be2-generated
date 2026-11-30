@@ -2,5 +2,3 @@
 
 #||#  -------------------------------------  
 
-2026-11-16T09:48:55.364Z error: Unknown cardinality for attribute [urn:oslo-toolchain:7d2fb448cf91063aa2d5c512e2b5a8a1085892ef46f504f8918b1535960b6ef3](all-grondwerken.jsonld#L4206)
-

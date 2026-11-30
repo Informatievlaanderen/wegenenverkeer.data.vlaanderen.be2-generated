@@ -15,6 +15,32 @@
     "meteropnameFrequentie": {
       "$ref": "#/components/schemas/EnergiemeterDNBMeteropnameFrequentie"
     },
+    "sturing": {
+      "type": "array",
+      "description": "Deze relatie geeft aan of er een of andere vorm van dataverkeer is tussen 2 onderdelen. Een wegverlichtingstoestel dat aan staat wordt ook als sturing beschouwd, in dit geval is het een lang ononderbroken elektrisch aan-signaal. Deze relatie heeft geen richting. Lijst van DNBMeter items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/EnergiemeterDNBReactief"
+          },
+          {
+            "$ref": "#/components/schemas/EnergiemeterDNBPiek"
+          },
+          {
+            "$ref": "#/components/schemas/EnergiemeterDNB"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "EnergiemeterDNBReactief": "#/components/schemas/EnergiemeterDNBReactief",
+            "EnergiemeterDNBPiek": "#/components/schemas/EnergiemeterDNBPiek",
+            "EnergiemeterDNB": "#/components/schemas/EnergiemeterDNB"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "metertype": {
       "$ref": "#/components/schemas/ElektrischMetertype"
     },
@@ -46,7 +72,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/EnergiemeterDNBPiek.bestekpostnummer"
       },
