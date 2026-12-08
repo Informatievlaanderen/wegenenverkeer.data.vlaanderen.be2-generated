@@ -2,215 +2,215 @@
 
 #||# -------------------------------------
 
-2026-12-08T15:51:43.806Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.688Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.807Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.690Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.807Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:Generalisatie is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:Generalisatie is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.807Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:Generalisatie has name "Generalisatie". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:Generalisatie has name "Generalisatie". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:Generalisatie is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:Generalisatie is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:Generalisatie has name "Generalisatie". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:Generalisatie has name "Generalisatie". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.808Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.691Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.809Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:LigtOp is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.692Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:LigtOp is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.809Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:LigtOp has name "LigtOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.692Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:LigtOp has name "LigtOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.809Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:LigtOp is not an association with a source role. Ignoring this connector.
+2026-12-08T20:59:00.692Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:LigtOp is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:51:43.809Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:LigtOp has name "LigtOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T20:59:00.692Z info: Connector OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:LigtOp has name "LigtOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:51:43.810Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+2026-12-08T20:59:00.693Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-08T15:51:43.813Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.698Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.814Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.699Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.814Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.700Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.814Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.700Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:ConstructieElement has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.700Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:ConstructieElement has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Voedingspunt has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.700Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Voedingspunt has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.700Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:ConstructieElement has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:ConstructieElement has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.701Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.702Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.702Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.702Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.702Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.702Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.703Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.704Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:LigtOp has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:LigtOp has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.705Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlLaagRol has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlLaagRol has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlZonnepaneelModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlZonnepaneelModelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Voedingspunt has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Voedingspunt has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlZonnepaneelMerk has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.706Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlZonnepaneelMerk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlWeergegevenVervoersmodiOpKaart has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.707Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlWeergegevenVervoersmodiOpKaart has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.707Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.707Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlHoppinzuilType has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.707Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:KlHoppinzuilType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:lengte has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.708Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:lengte has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:breedte has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.709Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:breedte has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:oppervlakte has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.709Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:oppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:laagRol has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.709Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Laag:laagRol has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:aanzetpeil has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.709Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Fundering:aanzetpeil has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:weergegevenVervoersmodiOpKaart has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.710Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:weergegevenVervoersmodiOpKaart has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:zuilnaam has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.710Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:zuilnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:zuilnummer has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.710Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Abstracten:Hoppinzuil:zuilnummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.710Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.711Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.711Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.711Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.711Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.712Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.712Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.712Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.712Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.713Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.714Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.715Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.715Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.715Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.715Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.716Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:vermogen has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.716Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:vermogen has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:merk has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.716Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:merk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.716Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:modelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:technischeFiche has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.716Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:Zonnepaneel:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:macrokaart has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.717Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:macrokaart has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:microkaart has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.717Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:microkaart has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:type has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.717Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:AnalogeHoppinzuil:type has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:schermHoogte has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.717Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Hoppinpunten:OSLO-Onderdeel:DigitaleHoppinzuil:schermHoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.832Z warn: [ConverterHandler]: Entity with path LigtOp (target) has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.718Z warn: [ConverterHandler]: Entity with path LigtOp (target) has an empty value for tag usageNote-nl.
 
-2026-12-08T15:51:43.832Z warn: [ConverterHandler]: Entity with path LigtOp (source) has an empty value for tag usageNote-nl.
+2026-12-08T20:59:00.718Z warn: [ConverterHandler]: Entity with path LigtOp (source) has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
 
