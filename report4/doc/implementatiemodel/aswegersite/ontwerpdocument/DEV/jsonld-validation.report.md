@@ -2,17 +2,17 @@
 
 #||# -------------------------------------  
 
-2026-12-08T15:25:55.450Z info: [JsonLdValidationService]: Loaded 63 URI prefixes into whitelist
+2026-12-08T15:55:36.463Z info: [JsonLdValidationService]: Loaded 63 URI prefixes into whitelist
 
-2026-12-08T15:25:55.861Z warn: [JsonLdValidationService]: Found non-whitelisted assigned URI: https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aswegersite for subject: [urn:oslo-toolchain:018c643b5077b87431efb9faf0d56c7fcae6d0dc7e725d2bf970a0300c142fb5](all-aswegersite.jsonld#L147)
+2026-12-08T15:55:36.913Z warn: [JsonLdValidationService]: Found non-whitelisted assigned URI: https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/aswegersite for subject: [urn:oslo-toolchain:018c643b5077b87431efb9faf0d56c7fcae6d0dc7e725d2bf970a0300c142fb5](all-aswegersite.jsonld#L147)
 
-2026-12-08T15:25:55.875Z info: [JsonLdValidationService]: Validation found 1 non-whitelisted assigned URIs
+2026-12-08T15:55:36.934Z info: [JsonLdValidationService]: Validation found 1 non-whitelisted assigned URIs
 
-2026-12-08T15:25:55.875Z info: [JsonLdValidationService]: Validation successful! All sentences seem to be valid, no spelling mistakes or abbreviations found.
+2026-12-08T15:55:36.935Z info: [JsonLdValidationService]: Validation successful! All sentences seem to be valid, no spelling mistakes or abbreviations found.
 
-2026-12-08T15:25:55.875Z info: [JsonLdValidationService]: Validation successful! All labels seem to be valid, no spelling mistakes or abbreviations found.
+2026-12-08T15:55:36.935Z info: [JsonLdValidationService]: Validation successful! All labels seem to be valid, no spelling mistakes or abbreviations found.
 
-2026-12-08T15:25:55.875Z info: [JsonLdValidationService]: Validation successful! All base URIs seem to be valid.
+2026-12-08T15:55:36.935Z info: [JsonLdValidationService]: Validation successful! All base URIs seem to be valid.
 
-2026-12-08T15:25:55.875Z info: [JsonLdValidationService]: Validation successful! All referenced classes and attributes seem to be included.
+2026-12-08T15:55:36.935Z info: [JsonLdValidationService]: Validation successful! All referenced classes and attributes seem to be included.
 

@@ -2,301 +2,301 @@
 
 #||# -------------------------------------
 
-2026-12-08T15:22:09.812Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:Sturing)
+2026-12-08T15:52:04.869Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:Sturing)
 
-2026-12-08T15:22:09.813Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt)
+2026-12-08T15:52:04.871Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt)
 
-2026-12-08T15:22:09.813Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:Sturing)
+2026-12-08T15:52:04.871Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:Sturing)
 
-2026-12-08T15:22:09.815Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.873Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.873Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.874Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.874Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.874Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.874Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.816Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:HoortBij is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.875Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:HoortBij is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:HoortBij is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:HoortBij is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:HoortBij is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:HoortBij is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:HoortBij has name "HoortBij". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:(LuchtkwaliteitControleUnit -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:(LuchtkwaliteitControleUnit -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:(Luchtkwaliteitreflector -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:(Luchtkwaliteitreflector -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:(LuchtkwaliteitZenderOntvanger -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:(LuchtkwaliteitZenderOntvanger -> Luchtkwaliteittoestel) is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-12-08T15:22:09.817Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:52:04.876Z info: Connector OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LKSensorDoorverbinddoos:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-12-08T15:22:09.818Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+2026-12-08T15:52:04.876Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-08T15:22:09.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.881Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.882Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.882Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.883Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:BekledingComponent has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.883Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:BekledingComponent has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.883Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.883Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.883Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.884Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.884Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:KlLuchtkwaliteitOpstellingMerk has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.884Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:KlLuchtkwaliteitOpstellingMerk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:KlLuchtkwaliteitOpstellingModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.884Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:KlLuchtkwaliteitOpstellingModelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.884Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.885Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.886Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Installatie:Luchtkwaliteitsensor has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.887Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlAlgIngressProtectionCode has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlAlgIngressProtectionCode has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Sturing has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Sturing has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Voedt has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Voedt has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:HoortBij has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:HoortBij has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.888Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOKaartModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOKaartModelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIORichting has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIORichting has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOBitSnelheid has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.889Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOBitSnelheid has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOKaartMerk has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOKaartMerk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOSignaaltype has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:KlIOSignaaltype has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.890Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject:componentnummer has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.892Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:ElektrischComponentennummerObject:componentnummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject:serienummer has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.892Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:SerienummerObject:serienummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:merk has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.892Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:merk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.893Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Abstracten:Luchtkwaliteittoestel:modelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.893Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.893Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.894Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.894Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.834Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.894Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.894Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.895Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.895Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.895Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.896Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.896Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.898Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.898Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.898Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.899Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.900Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.900Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Voedt:aansluitspanning has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.900Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Voedt:aansluitspanning has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:stroomkringnummer has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.900Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Stroomkring:stroomkringnummer has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:poortadres has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.900Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:poortadres has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:firmwareversie has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:firmwareversie has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:merk has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:merk has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:richting has already a value for label-nl in language nl, but will be overwritten.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:richting has already a value for label-nl in language nl, but will be overwritten.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:richting has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:richting has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:signaalType has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:signaalType has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:bitsnelheid has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:bitsnelheid has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:technischeFiche has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:IOKaart:modelnaam has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:isBeschermd has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:Luchtkwaliteitreflector:isBeschermd has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:isBeschermd has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:isBeschermd has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:ipKlasse has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.901Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:ipKlasse has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetNoX has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetNoX has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetCO has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetCO has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetZicht has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetZicht has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetTemperatuur has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetTemperatuur has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetExplosiegevaar has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetExplosiegevaar has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetLuchtsnelheid has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitZenderOntvanger:meetLuchtsnelheid has an empty value for tag usageNote-nl.
 
-2026-12-08T15:22:09.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:ipKlasse has an empty value for tag usageNote-nl.
+2026-12-08T15:52:04.902Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Luchtkwaliteit:OSLO-Onderdeel:LuchtkwaliteitControleUnit:ipKlasse has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
 
