@@ -1,0 +1,64 @@
+{
+  "title": "Besluit",
+  "type": "object",
+  "description": "De authentieke schriftelijke neerslag van een beslissing van een bestuursorgaan. Deze beslissing houdt een rechtshandeling in waarbij sprake is van een beoogd rechtsgevolg.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Besluit)",
+      "pattern": "^Besluit$",
+      "default": "Besluit"
+    },
+    "beschrijving": {
+      "$ref": "#/components/schemas/Besluit.beschrijving"
+    },
+    "citeeropschrift": {
+      "$ref": "#/components/schemas/Besluit.citeeropschrift"
+    },
+    "motivering": {
+      "$ref": "#/components/schemas/Besluit.motivering"
+    },
+    "publicatiedatum": {
+      "$ref": "#/components/schemas/Besluit.publicatiedatum"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Besluit.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Besluit.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Besluit.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Besluit.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "beschrijving",
+    "citeeropschrift",
+    "motivering",
+    "publicatiedatum",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

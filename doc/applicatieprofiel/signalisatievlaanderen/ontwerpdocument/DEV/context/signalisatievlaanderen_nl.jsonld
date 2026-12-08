@@ -1,0 +1,917 @@
+{
+  "@context": {
+    "AIMDatabankStatus": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMDBStatus",
+    "AIMNaamObject": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMNaamObject",
+    "AIMNaamObject.naam": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMNaamObject.naam",
+      "@type": "@id"
+    },
+    "AIMObject": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject",
+    "AIMObject.asset-Id": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject.assetId",
+      "@type": "@id"
+    },
+    "AIMObject.datumOprichtingObject": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject.datumOprichtingObject",
+      "@type": "@id"
+    },
+    "AIMObject.notitie": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject.notitie",
+      "@type": "@id"
+    },
+    "AIMObject.typeURI": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMObject.typeURI",
+      "@type": "@id"
+    },
+    "AIMToestand": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMToestand",
+    "AIMVersie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMVersie",
+    "AOWSType": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#AOWSType",
+    "AanvullendReglement": "https://data.vlaanderen.be/ns/besluit#AanvullendReglement",
+    "AanvullendReglementOntwerp": "https://data.vlaanderen.be/ns/mobiliteit#AanvullendReglementOntwerp",
+    "AanvullendReglementOntwerp.naam": {
+      "@id": "http://purl.org/dc/terms/title",
+      "@type": "@id"
+    },
+    "AanzichtVerkeersbordopstelling": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling",
+    "AanzichtVerkeersbordopstellingVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS",
+    "AanzichtVerkeersbordopstellingVKS.orientatiehoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.orientatiehoek",
+      "@type": "@id"
+    },
+    "Adres": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres",
+    "AfmetingBxhInMillimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxhInMm",
+    "AfmetingBxhInMillimeter.breedte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxhInMm.breedte",
+      "@type": "@id"
+    },
+    "AfmetingBxhInMillimeter.hoogte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxhInMm.hoogte",
+      "@type": "@id"
+    },
+    "AfmetingBxlInCentimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxlInCm",
+    "AfmetingBxlInCentimeter.breedte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxlInCm.breedte",
+      "@type": "@id"
+    },
+    "AfmetingBxlInCentimeter.lengte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingBxlInCm.lengte",
+      "@type": "@id"
+    },
+    "AfmetingDiameterInCentimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingDiameterInCm",
+    "AfmetingDiameterInCentimeter.diameter": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingDiameterInCm.diameter",
+      "@type": "@id"
+    },
+    "AfmetingDiameterInMillimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingDiameterInMm",
+    "AfmetingDiameterInMillimeter.diameter": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingDiameterInMm.diameter",
+      "@type": "@id"
+    },
+    "AfmetingGrondvlak": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingGrondvlak",
+    "AfmetingGrondvlak.rond": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingGrondvlak.rond",
+      "@type": "@id"
+    },
+    "AfmetingVerkeersbord": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord",
+    "AfmetingVerkeersbord.rond": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.rond",
+      "@type": "@id"
+    },
+    "AfmetingZijdeInMillimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingZijdeInMm",
+    "AssetVersie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAssetVersie",
+    "BaseAttributenSignalisatieVlaanderen": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#BaseAttributenSV",
+    "BaseAttributenSignalisatieVlaanderen.asset-Id": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#AIMObject.assetId",
+      "@type": "@id"
+    },
+    "BaseAttributenSignalisatieVlaanderen.datumOprichtingObject": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#AIMObject.datumOprichtingObject",
+      "@type": "@id"
+    },
+    "BaseAttributenSignalisatieVlaanderen.notitie": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#AIMObject.notitie",
+      "@type": "@id"
+    },
+    "BaseAttributenSignalisatieVlaanderen.typeURI": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#AIMObject.typeURI",
+      "@type": "@id"
+    },
+    "BeschermendeLaag": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcBeschermendeLaag",
+    "Besluit": "https://data.vlaanderen.be/ns/besluit#Besluit",
+    "BesluitUrlVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#BesluitUrlVKS",
+    "Bestandsbijlage": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument",
+    "Bestandsbijlage.uri": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument.uri",
+      "@type": "@id"
+    },
+    "BevatMaatregelOntwerp": "http://purl.org/dc/terms/references",
+    "BevatOntwerp": "http://purl.org/dc/terms/hasPart",
+    "BevatVerkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#bevatVerkeersteken",
+    "Bevestiging": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
+    "Boolean": "http://www.w3.org/2001/XMLSchema#boolean",
+    "Corrosiebelastingscategorie": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Datum": "http://www.w3.org/2001/XMLSchema#date",
+    "Datumtijd": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "DecimaalGetal": "http://www.w3.org/2001/XMLSchema#decimal",
+    "DirectioneleRelatie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DirectioneleRelatie",
+    "DirectioneleRelatieSignalisatieVlaanderen": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DirectioneleRelatiesSV",
+    "Draagconstructie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Draagconstructie",
+    "DraagconstructieBeschermlaag": "http://www.w3.org/2004/02/skos/core#Concept",
+    "DwarseMarkering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DwarseMarkering",
+    "DwarseMarkering.code": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DwarseMarkering.code",
+      "@type": "@id"
+    },
+    "DwarseMarkering.oppervlakte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DwarseMarkering.oppervlakte",
+      "@type": "@id"
+    },
+    "DwarseMarkering.soortOmschrijving": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DwarseMarkering.soortOmschrijving",
+      "@type": "@id"
+    },
+    "DwarseMarkeringCode": "http://www.w3.org/2004/02/skos/core#Concept",
+    "DwarseMarkeringSoort": "http://www.w3.org/2004/02/skos/core#Concept",
+    "DwarseMarkeringToegang": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#DwarseMarkeringToegang",
+    "DwarseMarkeringVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS",
+    "DwarseMarkeringVKS.orientatiehoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS.orientatiehoek",
+      "@type": "@id"
+    },
+    "DwarseMarkeringVKS.verschuiningshoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS.verschuiningshoek",
+      "@type": "@id"
+    },
+    "ExterneReferentie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie",
+    "FabricageTypeRetroreflecterendVerkeersbord": "http://www.w3.org/2004/02/skos/core#Concept",
+    "FiguratieCode": "http://www.w3.org/2004/02/skos/core#Concept",
+    "FiguratieSoort": "http://www.w3.org/2004/02/skos/core#Concept",
+    "FiguratieType": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Figuratiemarkering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#FiguratieMarkering",
+    "Figuratiemarkering.code": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#FiguratieMarkering.code",
+      "@type": "@id"
+    },
+    "Figuratiemarkering.oppervlakte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#FiguratieMarkering.oppervlakte",
+      "@type": "@id"
+    },
+    "Figuratiemarkering.soortOmschrijving": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#FiguratieMarkering.soortOmschrijving",
+      "@type": "@id"
+    },
+    "Figuratiemarkering.type": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#FiguratieMarkering.type",
+      "@type": "@id"
+    },
+    "FiguratiemarkeringToegang": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#FiguratieMarkeringToegang",
+    "FiguratiemarkeringVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS",
+    "FiguratiemarkeringVKS.orientatiehoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS.orientatiehoek",
+      "@type": "@id"
+    },
+    "FiguratiemarkeringVKS.verschuiningshoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS.verschuiningshoek",
+      "@type": "@id"
+    },
+    "FolieType": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Fundering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Fundering",
+    "Fundering.hoogte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Fundering.hoogte",
+      "@type": "@id"
+    },
+    "Funderingsmassief": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief",
+    "GeheelGetal": "http://www.w3.org/2001/XMLSchema#integer",
+    "Gemeente": "http://www.w3.org/2004/02/skos/core#Concept",
+    "GroepDwarse-EnFiguratiemarkering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie",
+    "GroeperingAlleSoortenMarkering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering",
+    "HeeftAanzicht": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#HeeftAanzicht",
+    "HeeftGerelateerdVerkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#heeftGerelateerdVerkeersteken",
+    "HeeftMogelijkOnderbord": "https://data.vlaanderen.be/ns/mobiliteit#heeftMogelijkOnderbord",
+    "HeeftOnderbord": "https://data.vlaanderen.be/ns/mobiliteit#heeftOnderbord",
+    "HeeftOntwerp": "https://data.vlaanderen.be/ns/mobiliteit#heeftOntwerp",
+    "HeeftVerkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#heeftVerkeersteken",
+    "HeeftWaardeVoor": "https://data.vlaanderen.be/ns/mobiliteit#heeftWaardeVoor",
+    "HoortBij": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#HoortBij",
+    "Identificator": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcIdentificator",
+    "IsGebaseerdOp": "https://www.w3.org/ns/prov#wasDerivedFrom",
+    "IsOntwerpVan": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#IsOntwerpVan",
+    "IsOntwerpVoor": "https://data.vlaanderen.be/ns/mobiliteit#isOntwerpVoor",
+    "KeuzelijstOperationeleStatus": "http://www.w3.org/2004/02/skos/core#Concept",
+    "KleurMarkering": "http://www.w3.org/2004/02/skos/core#Concept",
+    "KwantitatieveWaardeInCentimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter",
+    "KwantitatieveWaardeInCentimeter.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInCentimeter.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInDecimaleGraden": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden",
+    "KwantitatieveWaardeInDecimaleGraden.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInDecimaleGraden.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInKubiekeMeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter",
+    "KwantitatieveWaardeInKubiekeMeter.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInKubiekeMeter.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeter",
+    "KwantitatieveWaardeInMeter.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeter.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMeter.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeter.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMeterTAW": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW",
+    "KwantitatieveWaardeInMeterTAW.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMeterTAW.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMillimeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter",
+    "KwantitatieveWaardeInMillimeter.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInMillimeter.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInRadialen.": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen",
+    "KwantitatieveWaardeInRadialen..standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInRadialen..waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.waarde",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInVierkanteMeter": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter",
+    "KwantitatieveWaardeInVierkanteMeter.standaardEenheid": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter.standaardEenheid",
+      "@type": "@id"
+    },
+    "KwantitatieveWaardeInVierkanteMeter.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter.waarde",
+      "@type": "@id"
+    },
+    "LinkObjectSV": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#LinkObjectSV",
+    "Literal": "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "Markering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering",
+    "Markering.kleur": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.kleur",
+      "@type": "@id"
+    },
+    "Markering.opvatting": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.opvatting",
+      "@type": "@id"
+    },
+    "MarkeringOpvatting": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcMarkeringOpvatting",
+    "MarkeringOpvatting.opvatting": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcMarkeringOpvatting.opvatting",
+      "@type": "@id"
+    },
+    "Markeringsproduct": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Markeringssysteem": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Markeringswaarborgperiode": "http://www.w3.org/2004/02/skos/core#Concept",
+    "MateriaalSoorten": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Mimetype": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Mobiliteitsmaatregel": "https://data.vlaanderen.be/ns/mobiliteit#Mobiliteitsmaatregel",
+    "MobiliteitsmaatregelOntwerp": "https://data.vlaanderen.be/ns/mobiliteit#MobiliteitsmaatregelOntwerp",
+    "NatuurlijkGetal": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "OndergrondSV": "http://www.w3.org/2004/02/skos/core#Concept",
+    "OntwerpVanMaatregel": "https://data.vlaanderen.be/ns/mobiliteit#ontwerpVanMaatregel",
+    "OntwerpVoorVerkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#OntwerpVerkeersteken",
+    "OntwerpVoorVerkeersteken.status": {
+      "@id": "https://semiceu.github.io/ADMS/releases/2.00/#status",
+      "@type": "@id"
+    },
+    "OverlangseMarkering": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering",
+    "OverlangseMarkering.code": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering.code",
+      "@type": "@id"
+    },
+    "OverlangseMarkering.lengte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering.lengte",
+      "@type": "@id"
+    },
+    "OverlangseMarkering.oppervlakte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering.oppervlakte",
+      "@type": "@id"
+    },
+    "OverlangseMarkering.type": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering.type",
+      "@type": "@id"
+    },
+    "OverlangseMarkeringCode": "http://www.w3.org/2004/02/skos/core#Concept",
+    "OverlangseMarkeringType": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Periode": "http://data.europa.eu/m8g/PeriodOfTime",
+    "PositieSoort": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Productidentificatiecode": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcProductidentificatiecode",
+    "Provincie": "http://www.w3.org/2004/02/skos/core#Concept",
+    "RAL-Kleur": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteKleurRAL",
+    "RAL-Kleur.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteKleurRAL.waarde",
+      "@type": "@id"
+    },
+    "Realiseert": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
+    "Relatieobject": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#RelatieObject",
+    "Relatieobject.asset-Id": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#RelatieObject.assetId",
+      "@type": "@id"
+    },
+    "Relatieobject.typeURI": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#RelatieObject.typeURI",
+      "@type": "@id"
+    },
+    "RetroreflecterendVerkeersbord": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord",
+    "RetroreflecterendeFolie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendeFolie",
+    "Signalisatie": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Signalisatie",
+    "SignalisatieMarkeringOpvatting": "http://www.w3.org/2004/02/skos/core#Concept",
+    "SignalisatieOntwerp": "https://data.vlaanderen.be/ns/mobiliteit#SignalisatieOntwerp",
+    "SignalisatieOntwerp.datum": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#SignalisatieOntwerp.datum",
+      "@type": "@id"
+    },
+    "SignalisatieOntwerp.status": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#SignalisatieOntwerp.status",
+      "@type": "@id"
+    },
+    "SignalisatieOntwerpStatus": "https://wegenenverkeer.data.vlaanderen.be/id/conceptscheme/KlAIMToestand",
+    "SoortMarkeringsproduct": "http://www.w3.org/2004/02/skos/core#Concept",
+    "String": "http://www.w3.org/2001/XMLSchema#string",
+    "Tekstblok": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteTekstblok",
+    "Tekstblok.waarde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteTekstblok.waarde",
+      "@type": "@id"
+    },
+    "Tijd": "http://www.w3.org/2001/XMLSchema#time",
+    "Tijdschema": "https://schema.org/Schedule",
+    "Tijdsduur": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DteTijdsduur",
+    "Tijdsduur.waarde": {
+      "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+      "@type": "@id"
+    },
+    "URI": "http://www.w3.org/2001/XMLSchema#anyURI",
+    "VKSSteun": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VKSSteun",
+    "VKSSteun.type": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VKSSteun.type",
+      "@type": "@id"
+    },
+    "VKSSteuntype": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Variabele": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabele",
+    "Variabele.uri": {
+      "@id": "http://lblod.data.gift/vocabularies/variables/Variable.uri",
+      "@type": "@id"
+    },
+    "Variabele.waarde": {
+      "@container": "@set",
+      "@id": "http://lblod.data.gift/variables/defaultValue",
+      "@type": "@id"
+    },
+    "VariabeleInstantie": "http://lblod.data.gift/vocabularies/variables/VariableInstance",
+    "VariabeleInstantieMetLocatie": "http://lblod.data.gift/vocabularies/variables/VariableInstanceWithLocationValue",
+    "VariabeleInstantieMetVerwijzing": "http://lblod.data.gift/vocabularies/variables/VariableInstanceWithResourceValue",
+    "VariabeleInstantieMetWaarde": "http://lblod.data.gift/vocabularies/variables/VariableInstanceWithLiteralValue",
+    "VariabeleWaarden": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabeleWaarden",
+    "VariabeleWaarden.datum": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabeleWaarden.datum",
+      "@type": "@id"
+    },
+    "VerankeringSV": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Verkeersbord": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord",
+    "Verkeersbord-Verkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#VerkeersbordVerkeersteken",
+    "Verkeersbordconcept": "https://data.vlaanderen.be/ns/mobiliteit#Verkeersbordconcept",
+    "Verkeersbordopstelling": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling",
+    "VerkeersbordopstellingVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordopstellingVKS",
+    "Verkeersbordsteun": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun",
+    "Verkeersbordsteun.breedte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.breedte",
+      "@type": "@id"
+    },
+    "Verkeersbordsteun.diameter": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.diameter",
+      "@type": "@id"
+    },
+    "Verkeersbordsteun.lengte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.lengte",
+      "@type": "@id"
+    },
+    "Verkeersbordsteun.type": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.type",
+      "@type": "@id"
+    },
+    "VerkeersbordsteunVKS": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordsteunVKS",
+    "VerkeersbordsteunVKS.kleur": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordsteunVKS.kleur",
+      "@type": "@id"
+    },
+    "Verkeersbordsteuntype": "http://www.w3.org/2004/02/skos/core#Concept",
+    "Verkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#Verkeersteken",
+    "VerkeerstekenOntwerpStatus": "https://data.vlaanderen.be/id/conceptscheme/Verkeerstekenontwerpstatus",
+    "VerkeerstekenWettelijkeStatus": "http://www.w3.org/2004/02/skos/core#Concept",
+    "VerwijdertMaatregel": "https://data.vlaanderen.be/ns/mobiliteit#verwijdertMaatregel",
+    "WegmarkeringVerkeersteken": "https://data.vlaanderen.be/ns/mobiliteit#WegmarkeringVerkeersteken",
+    "Wegmarkeringsconcept": "https://data.vlaanderen.be/ns/mobiliteit#Wegmarkeringsconcept",
+    "WordtAangeduidDoor": "https://data.vlaanderen.be/ns/mobiliteit#wordtAangeduidDoor",
+    "aIM-Toestand": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#AIMToestand.toestand",
+      "@type": "@id"
+    },
+    "aantal": {
+      "@id": "https://schema.org/repeatCount",
+      "@type": "@id"
+    },
+    "aanzetpeil": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Fundering.aanzetpeil",
+      "@type": "@id"
+    },
+    "achthoekig": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.achthoekig",
+      "@type": "@id"
+    },
+    "adresvoorstelling": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#adresVoorstelling",
+      "@type": "@id"
+    },
+    "afbeelding": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#grafischeWeergave",
+      "@type": "@id"
+    },
+    "afmeting": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord.afmeting",
+      "@type": "@id"
+    },
+    "afmetingGrondvlak": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.afmetingGrondvlak",
+      "@type": "@id"
+    },
+    "asset-IdBron-Asset": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#RelatieObject.bronAssetId",
+      "@type": "@id"
+    },
+    "asset-IdDoel-Asset": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#RelatieObject.doelAssetId",
+      "@type": "@id"
+    },
+    "asset-Versie": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMVersie.assetVersie",
+      "@type": "@id"
+    },
+    "begin": {
+      "@id": "http://data.europa.eu/m8g/startTime",
+      "@type": "@id"
+    },
+    "beschermendeLaag": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordsteunVKS.beschermendeLaag",
+      "@type": "@id"
+    },
+    "beschermlaag": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcBeschermendeLaag.beschermlaag",
+      "@type": "@id"
+    },
+    "beschrijving": {
+      "@id": "http://data.europa.eu/eli/ontology#description",
+      "@type": "@id"
+    },
+    "bestandsnaam": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument.bestandsnaam",
+      "@type": "@id"
+    },
+    "bevatVerkeersteken": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#bevatVerkeersteken",
+      "@type": "@id"
+    },
+    "buitenwerkingtreding": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#buitenwerkingtreding",
+      "@type": "@id"
+    },
+    "bus": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.bus",
+      "@type": "@id"
+    },
+    "citeeropschrift": {
+      "@id": "http://data.europa.eu/eli/ontology#title_short",
+      "@type": "@id"
+    },
+    "codelijst": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabeleWaarden.codelijstwaarde",
+      "@type": "@id"
+    },
+    "context": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAssetVersie.context",
+      "@type": "@id"
+    },
+    "corrosieklasse": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcBeschermendeLaag.corrosieklasse",
+      "@type": "@id"
+    },
+    "driehoekig": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.driehoekig",
+      "@type": "@id"
+    },
+    "duur": {
+      "@id": "https://schema.org/duration",
+      "@type": "@id"
+    },
+    "einddatum": {
+      "@id": "https://schema.org/endDate",
+      "@type": "@id"
+    },
+    "einde": {
+      "@id": "http://data.europa.eu/m8g/endTime",
+      "@type": "@id"
+    },
+    "eindtijd": {
+      "@id": "https://schema.org/endTime",
+      "@type": "@id"
+    },
+    "externReferentienummer": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie.externReferentienummer",
+      "@type": "@id"
+    },
+    "externePartij": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie.externePartij",
+      "@type": "@id"
+    },
+    "fabricageDatum": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord.fabricageDatum",
+      "@type": "@id"
+    },
+    "fabricageType": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord.fabricageType",
+      "@type": "@id"
+    },
+    "fabricagevoorschrift": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.fabricagevoorschrift",
+      "@type": "@id"
+    },
+    "folietype": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendeFolie.folietype",
+      "@type": "@id"
+    },
+    "frequentie": {
+      "@id": "https://schema.org/repeatFrequency",
+      "@type": "@id"
+    },
+    "funderingshoogte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.funderingshoogte",
+      "@type": "@id"
+    },
+    "gelinktWegsegment": {
+      "@container": "@set",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordopstellingVKS.gelinktWegsegment",
+      "@type": "@id"
+    },
+    "gemeente": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.gemeente",
+      "@type": "@id"
+    },
+    "getal": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabeleWaarden.getal",
+      "@type": "@id"
+    },
+    "heeftGerelateerdVerkeersteken": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#heeftGerelateerdVerkeersteken",
+      "@type": "@id"
+    },
+    "heeftMogelijkOnderbord": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#heeftMogelijkOnderbord",
+      "@type": "@id"
+    },
+    "heeftOnderbord": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#heeftOnderbord",
+      "@type": "@id"
+    },
+    "hoek": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.hoek",
+      "@type": "@id"
+    },
+    "hoortBij": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort%20bij",
+      "@type": "@id"
+    },
+    "horizontaleVerschuiving": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord.horizontaleVerschuiving",
+      "@type": "@id"
+    },
+    "huisnummer": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.huisnummer",
+      "@type": "@id"
+    },
+    "identificator": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcIdentificator.identificator",
+      "@type": "@id"
+    },
+    "inwerkingtreding": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#inwerkingstijd",
+      "@type": "@id"
+    },
+    "isActief": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AIMDBStatus.isActief",
+      "@type": "@id"
+    },
+    "isBeginZone": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#isBeginZone",
+      "@type": "@id"
+    },
+    "isEindeZone": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#isEindeZone",
+      "@type": "@id"
+    },
+    "isGebaseerdOp": {
+      "@id": "https://www.w3.org/ns/prov#wasDerivedFrom",
+      "@type": "@id"
+    },
+    "isGoedgekeurd": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#AOWSType.isGoedgekeurd",
+      "@type": "@id"
+    },
+    "isHandwerk": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.isHandwerk",
+      "@type": "@id"
+    },
+    "isOntwerpVan": {
+      "@id": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#IsOntwerpVan",
+      "@type": "@id"
+    },
+    "isPermanent": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.isPermanent",
+      "@type": "@id"
+    },
+    "isPrefab": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.isPrefab",
+      "@type": "@id"
+    },
+    "isTijdelijk": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.isTijdelijk",
+      "@type": "@id"
+    },
+    "keuringsverslag": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcProductidentificatiecode.keuringsverslag",
+      "@type": "@id"
+    },
+    "lengteBovengronds": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.lengteBovengronds",
+      "@type": "@id"
+    },
+    "lengteOndergronds": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.lengteOndergronds",
+      "@type": "@id"
+    },
+    "linkTechnischeFiche": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcProductidentificatiecode.linkTechnischeFiche",
+      "@type": "@id"
+    },
+    "markeringsoort": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.markeringsoort",
+      "@type": "@id"
+    },
+    "markeringsproduct": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.markeringsproduct",
+      "@type": "@id"
+    },
+    "markeringssysteem": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.markeringssysteem",
+      "@type": "@id"
+    },
+    "markeringsysteemCOPRO": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.markeringsysteemCopro",
+      "@type": "@id"
+    },
+    "materiaal": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.materiaal",
+      "@type": "@id"
+    },
+    "mime-Type": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument.mimeType",
+      "@type": "@id"
+    },
+    "motivering": {
+      "@id": "https://data.vlaanderen.be/ns/besluit#motivering",
+      "@type": "@id"
+    },
+    "naam": {
+      "@id": "http://purl.org/dc/terms/title",
+      "@type": "@id"
+    },
+    "omschrijving": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument.omschrijving",
+      "@type": "@id"
+    },
+    "ondergrond": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordsteunVKS.ondergrond",
+      "@type": "@id"
+    },
+    "operationeleStatus": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.operationeleStatus",
+      "@type": "@id"
+    },
+    "opmaakdatum": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument.opmaakdatum",
+      "@type": "@id"
+    },
+    "opstelhoogte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord.opstelhoogte",
+      "@type": "@id"
+    },
+    "perDag": {
+      "@container": "@set",
+      "@id": "https://schema.org/byDay",
+      "@type": "@id"
+    },
+    "perDagVanDeMaand": {
+      "@container": "@set",
+      "@id": "https://schema.org/byMonthDay",
+      "@type": "@id"
+    },
+    "perMaand": {
+      "@container": "@set",
+      "@id": "https://schema.org/byMonth",
+      "@type": "@id"
+    },
+    "perSetpositie": {
+      "@id": "https://data.vlaanderen.be/ns/generiek#perSetPositie",
+      "@type": "@id"
+    },
+    "plaatsbepaling": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#plaatsbepaling",
+      "@type": "@id"
+    },
+    "positie": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering.positie",
+      "@type": "@id"
+    },
+    "positieTenOpzichteVanDeRijweg": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling.positieTovRijweg",
+      "@type": "@id"
+    },
+    "postcode": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.postcode",
+      "@type": "@id"
+    },
+    "producent": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcProductidentificatiecode.producent",
+      "@type": "@id"
+    },
+    "productidentificatiecode": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcProductidentificatiecode.productidentificatiecode",
+      "@type": "@id"
+    },
+    "provincie": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.provincie",
+      "@type": "@id"
+    },
+    "publicatiedatum": {
+      "@id": "http://data.europa.eu/eli/ontology#date_publication",
+      "@type": "@id"
+    },
+    "realiseert": {
+      "@container": "@set",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
+      "@type": "@id"
+    },
+    "rechthoekig": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingGrondvlak.rechthoekig",
+      "@type": "@id"
+    },
+    "ruit": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.ruit",
+      "@type": "@id"
+    },
+    "soortSteun": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling.soortSteun",
+      "@type": "@id"
+    },
+    "startdatum": {
+      "@id": "https://schema.org/startDate",
+      "@type": "@id"
+    },
+    "starttijd": {
+      "@id": "https://schema.org/startTime",
+      "@type": "@id"
+    },
+    "straatnaam": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAdres.straatnaam",
+      "@type": "@id"
+    },
+    "technischeFiche": {
+      "@container": "@set",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering.technischeFiche",
+      "@type": "@id"
+    },
+    "tekst": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabeleWaarden.tekst",
+      "@type": "@id"
+    },
+    "tijdsinterval": {
+      "@container": "@set",
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#periode",
+      "@type": "@id"
+    },
+    "timestamp": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAssetVersie.timestamp",
+      "@type": "@id"
+    },
+    "toegekendDoor": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcIdentificator.toegekendDoor",
+      "@type": "@id"
+    },
+    "totaleOppervlakte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie.totaleOppervlakte",
+      "@type": "@id"
+    },
+    "totaleOppervlakteGroepering": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering.totaleGroepOppervlakte",
+      "@type": "@id"
+    },
+    "tussenruimte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie.tussenruimte",
+      "@type": "@id"
+    },
+    "uRLBesluit": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#BesluitUrlVKS.urlBesluit",
+      "@type": "@id"
+    },
+    "uitzonderingsdatum": {
+      "@container": "@set",
+      "@id": "https://schema.org/exceptDate",
+      "@type": "@id"
+    },
+    "verankering": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordsteunVKS.verankering",
+      "@type": "@id"
+    },
+    "verantwoordelijkeOrganisatie": {
+      "@id": "http://purl.org/dc/terms/publisher",
+      "@type": "@id"
+    },
+    "versieGoedgekeurd": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#AOWSType.versieGoedgekeurd",
+      "@type": "@id"
+    },
+    "versienummer": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAssetVersie.versienummer",
+      "@type": "@id"
+    },
+    "vierhoekig": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.vierhoekig",
+      "@type": "@id"
+    },
+    "volume": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Funderingsmassief.volume",
+      "@type": "@id"
+    },
+    "waarborgperiode": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcMarkeringOpvatting.waarborgperiode",
+      "@type": "@id"
+    },
+    "waarde": {
+      "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+      "@type": "@id"
+    },
+    "wanddikte": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun.wanddikte",
+      "@type": "@id"
+    },
+    "wegsegment": {
+      "@container": "@set",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling.wegSegment",
+      "@type": "@id"
+    },
+    "wettelijkeStatus": {
+      "@id": "https://data.vlaanderen.be/ns/mobiliteit#Verkeersteken.wettelijkeStatus",
+      "@type": "@id"
+    },
+    "zeshoekig": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtuAfmetingVerkeersbord.zeshoekig",
+      "@type": "@id"
+    },
+    "zijde": {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcAfmetingZijdeInMm.zijde",
+      "@type": "@id"
+    }
+  }
+}

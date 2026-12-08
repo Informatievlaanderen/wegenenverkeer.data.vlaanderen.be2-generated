@@ -1,0 +1,44 @@
+{
+  "title": "HeeftWaardeVoor",
+  "type": "object",
+  "description": "Heeft waarde voor.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse HeeftWaardeVoor)",
+      "pattern": "^HeeftWaardeVoor$",
+      "default": "HeeftWaardeVoor"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdBron-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdDoel-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/HeeftWaardeVoor.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/HeeftWaardeVoor.isActief"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "asset-IdBron-Asset",
+    "asset-IdDoel-Asset",
+    "typeURI",
+    "isActief",
+    "asset-Versie"
+  ]
+}

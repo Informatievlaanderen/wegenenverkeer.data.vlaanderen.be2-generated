@@ -1,0 +1,44 @@
+{
+  "title": "BevatVerkeersteken",
+  "type": "object",
+  "description": "Verkeersteken (in ontwerp) dat bevat wordt door een resource.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse BevatVerkeersteken)",
+      "pattern": "^BevatVerkeersteken$",
+      "default": "BevatVerkeersteken"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdBron-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdDoel-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/BevatVerkeersteken.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/BevatVerkeersteken.isActief"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "asset-IdBron-Asset",
+    "asset-IdDoel-Asset",
+    "typeURI",
+    "isActief",
+    "asset-Versie"
+  ]
+}

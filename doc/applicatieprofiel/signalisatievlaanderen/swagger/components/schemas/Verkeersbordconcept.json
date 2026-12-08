@@ -1,0 +1,28 @@
+{
+  "title": "Verkeersbordconcept",
+  "type": "object",
+  "description": "Inhoudelijke definitie van de betekenis van een verkeersbord zoals opgenomen in de wegcode.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Verkeersbordconcept)",
+      "pattern": "^Verkeersbordconcept$",
+      "default": "Verkeersbordconcept"
+    },
+    "isGebaseerdOp": {
+      "type": "array",
+      "description": "undefined Lijst van Verkeersbord-Verkeersteken items.",
+      "items": {
+        "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

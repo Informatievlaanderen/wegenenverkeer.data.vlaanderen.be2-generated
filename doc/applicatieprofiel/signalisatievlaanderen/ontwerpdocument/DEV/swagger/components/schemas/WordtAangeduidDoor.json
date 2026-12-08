@@ -1,0 +1,44 @@
+{
+  "title": "WordtAangeduidDoor",
+  "type": "object",
+  "description": "Een verkeersteken dat bijdraagt tot de aanduiding van een mobiliteitsmaatregel.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse WordtAangeduidDoor)",
+      "pattern": "^WordtAangeduidDoor$",
+      "default": "WordtAangeduidDoor"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdBron-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdDoel-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/WordtAangeduidDoor.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/WordtAangeduidDoor.isActief"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "asset-IdBron-Asset",
+    "asset-IdDoel-Asset",
+    "typeURI",
+    "isActief",
+    "asset-Versie"
+  ]
+}

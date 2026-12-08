@@ -1,0 +1,147 @@
+{
+  "title": "Figuratiemarkering",
+  "type": "object",
+  "description": "Een markering als figuratie op de weg aangebracht om het verkeer te waarschuwen,informeren of regelen.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Figuratiemarkering)",
+      "pattern": "^Figuratiemarkering$",
+      "default": "Figuratiemarkering"
+    },
+    "code": {
+      "$ref": "#/components/schemas/FiguratieCode"
+    },
+    "type": {
+      "$ref": "#/components/schemas/FiguratieType"
+    },
+    "soortOmschrijving": {
+      "$ref": "#/components/schemas/FiguratieSoort"
+    },
+    "oppervlakte": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInVierkanteMeter"
+    },
+    "isGoedgekeurd": {
+      "$ref": "#/components/schemas/Figuratiemarkering.isGoedgekeurd"
+    },
+    "versieGoedgekeurd": {
+      "$ref": "#/components/schemas/Figuratiemarkering.versieGoedgekeurd"
+    },
+    "markeringsysteemCOPRO": {
+      "$ref": "#/components/schemas/Productidentificatiecode"
+    },
+    "opvatting": {
+      "$ref": "#/components/schemas/MarkeringOpvatting"
+    },
+    "markeringsoort": {
+      "$ref": "#/components/schemas/SoortMarkeringsproduct"
+    },
+    "isTijdelijk": {
+      "$ref": "#/components/schemas/Figuratiemarkering.isTijdelijk"
+    },
+    "technischeFiche": {
+      "type": "array",
+      "description": "De technische fiche(s) van de markering. Lijst van Bestandsbijlage items.",
+      "items": {
+        "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "isHandwerk": {
+      "$ref": "#/components/schemas/Figuratiemarkering.isHandwerk"
+    },
+    "markeringssysteem": {
+      "$ref": "#/components/schemas/Markeringssysteem"
+    },
+    "kleur": {
+      "$ref": "#/components/schemas/KleurMarkering"
+    },
+    "markeringsproduct": {
+      "$ref": "#/components/schemas/Markeringsproduct"
+    },
+    "realiseert": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Verkeersteken": "#/components/schemas/Verkeersteken",
+          "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
+          "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      }
+    },
+    "uRLBesluit": {
+      "$ref": "#/components/schemas/Figuratiemarkering.uRLBesluit"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Figuratiemarkering.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Figuratiemarkering.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Figuratiemarkering.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Figuratiemarkering.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    },
+    "verschuiningshoek": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInDecimaleGraden"
+    },
+    "orientatiehoek": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInRadialen."
+    }
+  },
+  "required": [
+    "@type",
+    "code",
+    "type",
+    "soortOmschrijving",
+    "oppervlakte",
+    "isGoedgekeurd",
+    "versieGoedgekeurd",
+    "markeringsysteemCOPRO",
+    "opvatting",
+    "markeringsoort",
+    "isTijdelijk",
+    "technischeFiche",
+    "isHandwerk",
+    "markeringssysteem",
+    "kleur",
+    "markeringsproduct",
+    "realiseert",
+    "uRLBesluit",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie",
+    "verschuiningshoek",
+    "orientatiehoek"
+  ]
+}

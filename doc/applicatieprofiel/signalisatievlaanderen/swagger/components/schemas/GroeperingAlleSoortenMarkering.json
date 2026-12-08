@@ -1,0 +1,74 @@
+{
+  "title": "GroeperingAlleSoortenMarkering",
+  "type": "object",
+  "description": "Groepering om alle soorten markeringen te groeperen.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse GroeperingAlleSoortenMarkering)",
+      "pattern": "^GroeperingAlleSoortenMarkering$",
+      "default": "GroeperingAlleSoortenMarkering"
+    },
+    "totaleOppervlakteGroepering": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInVierkanteMeter"
+    },
+    "realiseert": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Verkeersteken": "#/components/schemas/Verkeersteken",
+          "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
+          "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      }
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/GroeperingAlleSoortenMarkering.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/GroeperingAlleSoortenMarkering.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/GroeperingAlleSoortenMarkering.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/GroeperingAlleSoortenMarkering.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "totaleOppervlakteGroepering",
+    "realiseert",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

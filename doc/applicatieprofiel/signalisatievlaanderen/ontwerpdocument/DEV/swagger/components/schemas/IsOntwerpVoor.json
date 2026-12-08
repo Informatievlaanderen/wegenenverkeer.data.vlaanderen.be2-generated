@@ -1,0 +1,44 @@
+{
+  "title": "IsOntwerpVoor",
+  "type": "object",
+  "description": "Mobiliteitsmaatregel die deel uitmaakt van het ontwerp",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse IsOntwerpVoor)",
+      "pattern": "^IsOntwerpVoor$",
+      "default": "IsOntwerpVoor"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdBron-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdDoel-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/IsOntwerpVoor.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/IsOntwerpVoor.isActief"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "asset-IdBron-Asset",
+    "asset-IdDoel-Asset",
+    "typeURI",
+    "isActief",
+    "asset-Versie"
+  ]
+}

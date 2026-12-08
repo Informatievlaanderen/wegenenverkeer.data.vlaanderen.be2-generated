@@ -1,0 +1,73 @@
+{
+  "title": "SignalisatieOntwerp",
+  "type": "object",
+  "description": "Een gestructureerde dataset die verkeerstekens in ontwerpfase beschrijft, inclusief hun geografische locatie, type en levenscyclusstatus, gegroepeerd per verkeersmaatregel.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse SignalisatieOntwerp)",
+      "pattern": "^SignalisatieOntwerp$",
+      "default": "SignalisatieOntwerp"
+    },
+    "naam": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.naam"
+    },
+    "datum": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.datum"
+    },
+    "status": {
+      "$ref": "#/components/schemas/SignalisatieOntwerpStatus"
+    },
+    "verantwoordelijkeOrganisatie": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.verantwoordelijkeOrganisatie"
+    },
+    "bevatVerkeersteken": {
+      "type": "array",
+      "description": "Geeft aan dat een concreet verkeersteken één of meer andere verkeerstekens fysiek bevat, weergeeft of draagt op een specifieke locatie. Lijst van OntwerpVoorVerkeersteken items.",
+      "items": {
+        "$ref": "#/components/schemas/OntwerpVoorVerkeersteken"
+      },
+      "minItems": 1
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/SignalisatieOntwerp.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "naam",
+    "datum",
+    "status",
+    "verantwoordelijkeOrganisatie",
+    "bevatVerkeersteken",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "HeeftOnderbord",
+  "type": "object",
+  "description": "Onderbord dat een bepaling toevoegt aan het verkeersteken.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse HeeftOnderbord)",
+      "pattern": "^HeeftOnderbord$",
+      "default": "HeeftOnderbord"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdBron-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "asset-IdDoel-Asset": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/HeeftOnderbord.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/HeeftOnderbord.isActief"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "asset-IdBron-Asset",
+    "asset-IdDoel-Asset",
+    "typeURI",
+    "isActief",
+    "asset-Versie"
+  ]
+}

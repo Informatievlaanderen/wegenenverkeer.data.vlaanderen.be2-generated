@@ -1,0 +1,28 @@
+{
+  "title": "Wegmarkeringsconcept",
+  "type": "object",
+  "description": "Inhoudelijke definitie van de betekenis van een wegmarkering zoals opgenomen in de wegcode.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Wegmarkeringsconcept)",
+      "pattern": "^Wegmarkeringsconcept$",
+      "default": "Wegmarkeringsconcept"
+    },
+    "isGebaseerdOp": {
+      "type": "array",
+      "description": "undefined Lijst van WegmarkeringVerkeersteken items.",
+      "items": {
+        "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type"
+  ]
+}

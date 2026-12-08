@@ -1,0 +1,48 @@
+{
+  "title": "Mobiliteitsmaatregel",
+  "type": "object",
+  "description": "Maatregel om de beweging en verplaatsing van de weggebruiker op het openbaar domein of privé domein met openbaar karakter te organiseren.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Mobiliteitsmaatregel)",
+      "pattern": "^Mobiliteitsmaatregel$",
+      "default": "Mobiliteitsmaatregel"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Mobiliteitsmaatregel.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Mobiliteitsmaatregel.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Mobiliteitsmaatregel.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Mobiliteitsmaatregel.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

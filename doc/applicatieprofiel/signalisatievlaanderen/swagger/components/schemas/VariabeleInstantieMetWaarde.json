@@ -1,0 +1,52 @@
+{
+  "title": "VariabeleInstantieMetWaarde",
+  "type": "object",
+  "description": "De invulling van een variabele met een waarde.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse VariabeleInstantieMetWaarde)",
+      "pattern": "^VariabeleInstantieMetWaarde$",
+      "default": "VariabeleInstantieMetWaarde"
+    },
+    "waarde": {
+      "$ref": "#/components/schemas/Variabele"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/VariabeleInstantieMetWaarde.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/VariabeleInstantieMetWaarde.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/VariabeleInstantieMetWaarde.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/VariabeleInstantieMetWaarde.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "waarde",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

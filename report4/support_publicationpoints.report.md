@@ -2,4 +2,6 @@
 #||# 
 #||#   + adding supporting /home/circleci/project/config/dev/master.publication.json
 #||#  
+#||#   + adding supporting /home/circleci/project/config/dev/signalisaitevlaanderen.publication.json
+#||#  
 #||#  All directories are supported

@@ -1,0 +1,56 @@
+{
+  "title": "GroepDwarse-EnFiguratiemarkering",
+  "type": "object",
+  "description": "Groepering van de dwarse- en figuratiemarkering.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse GroepDwarse-EnFiguratiemarkering)",
+      "pattern": "^GroepDwarse-EnFiguratiemarkering$",
+      "default": "GroepDwarse-EnFiguratiemarkering"
+    },
+    "tussenruimte": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
+    },
+    "totaleOppervlakte": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInVierkanteMeter"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/GroepDwarse-EnFiguratiemarkering.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/GroepDwarse-EnFiguratiemarkering.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/GroepDwarse-EnFiguratiemarkering.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/GroepDwarse-EnFiguratiemarkering.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "tussenruimte",
+    "totaleOppervlakte",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

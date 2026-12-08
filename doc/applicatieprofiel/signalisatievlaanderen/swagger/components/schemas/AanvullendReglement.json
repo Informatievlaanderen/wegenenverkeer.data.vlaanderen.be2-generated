@@ -1,0 +1,72 @@
+{
+  "title": "AanvullendReglement",
+  "type": "object",
+  "description": "Een aanvullend reglement op de politie van het wegverkeer is een besluit met betrekking tot de aanpassing van de algemene wegcode aan plaatselijke omstandigheden met een blijvend of periodiek karakter.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse AanvullendReglement)",
+      "pattern": "^AanvullendReglement$",
+      "default": "AanvullendReglement"
+    },
+    "tijdsinterval": {
+      "type": "array",
+      "description": "Periode waarbinnen het aanvullend reglement geldig is. Aanvullend reglement kan uit meerdere periodes bestaan. Lijst van Periode items.",
+      "items": {
+        "$ref": "#/components/schemas/Periode"
+      },
+      "minItems": 1
+    },
+    "beschrijving": {
+      "$ref": "#/components/schemas/AanvullendReglement.beschrijving"
+    },
+    "citeeropschrift": {
+      "$ref": "#/components/schemas/AanvullendReglement.citeeropschrift"
+    },
+    "motivering": {
+      "$ref": "#/components/schemas/AanvullendReglement.motivering"
+    },
+    "publicatiedatum": {
+      "$ref": "#/components/schemas/AanvullendReglement.publicatiedatum"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/AanvullendReglement.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/AanvullendReglement.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/AanvullendReglement.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/AanvullendReglement.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "beschrijving",
+    "citeeropschrift",
+    "motivering",
+    "publicatiedatum",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

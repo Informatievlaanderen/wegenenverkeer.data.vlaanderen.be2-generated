@@ -1,0 +1,72 @@
+{
+  "title": "Verkeersbordopstelling",
+  "type": "object",
+  "description": "Het geheel van verticale verkeerssignalisatie die bevestigd is aan één of meerdere draagconstructies op éénzelfde geolocatie.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Verkeersbordopstelling)",
+      "pattern": "^Verkeersbordopstelling$",
+      "default": "Verkeersbordopstelling"
+    },
+    "positieTenOpzichteVanDeRijweg": {
+      "$ref": "#/components/schemas/PositieSoort"
+    },
+    "wegsegment": {
+      "type": "array",
+      "description": "Wegsegment waarbij de verkeersbordopstelling geplaatst is. Dit is niet noodzakelijk het wegsegment waarop het verkeersbord van toepassing is. Lijst van ExterneReferentie items.",
+      "items": {
+        "$ref": "#/components/schemas/ExterneReferentie"
+      },
+      "minItems": 1
+    },
+    "soortSteun": {
+      "$ref": "#/components/schemas/VKSSteuntype"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Verkeersbordopstelling.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Verkeersbordopstelling.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Verkeersbordopstelling.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Verkeersbordopstelling.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    },
+    "gelinktWegsegment": {
+      "type": "array",
+      "description": "Gelinkt wegsegment waarbij de verkeersbordopstelling geplaatst is. Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS). Lijst van ExterneReferentie items.",
+      "items": {
+        "$ref": "#/components/schemas/ExterneReferentie"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "@type",
+    "positieTenOpzichteVanDeRijweg",
+    "soortSteun",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

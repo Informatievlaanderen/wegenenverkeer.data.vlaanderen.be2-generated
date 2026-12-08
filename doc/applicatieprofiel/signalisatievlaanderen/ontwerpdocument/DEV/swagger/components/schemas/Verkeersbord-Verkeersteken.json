@@ -1,0 +1,177 @@
+{
+  "title": "Verkeersbord-Verkeersteken",
+  "type": "object",
+  "description": "Verkeersteken dat gerealiseerd wordt met een verkeersbord.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Verkeersbord-Verkeersteken)",
+      "pattern": "^Verkeersbord-Verkeersteken$",
+      "default": "Verkeersbord-Verkeersteken"
+    },
+    "isBeginZone": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.isBeginZone"
+    },
+    "isEindeZone": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.isEindeZone"
+    },
+    "heeftOnderbord": {
+      "type": "array",
+      "description": "Onderbord dat een bepaling toevoegt aan het verkeersteken. Zowel het verkeersteken als het onderbord zijn verkeerstekens die beiden tot een verkeersbord leiden. Lijst van Verkeersbord-Verkeersteken items.",
+      "items": {
+        "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+      },
+      "minItems": 1
+    },
+    "isGebaseerdOp": {
+      "$ref": "#/components/schemas/Verkeersbordconcept"
+    },
+    "adresvoorstelling": {
+      "$ref": "#/components/schemas/Adres"
+    },
+    "afbeelding": {
+      "type": "array",
+      "description": "Foto van het verkeersteken. Lijst van Bestandsbijlage items.",
+      "items": {
+        "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "buitenwerkingtreding": {
+      "type": "array",
+      "description": "Periode waarbinnen het verkeersteken niet geldig is. Lijst van Tijdschema items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema"
+      },
+      "minItems": 1
+    },
+    "inwerkingtreding": {
+      "type": "array",
+      "description": "Wanneer het verkeersteken actief is. Lijst van Tijdschema items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema"
+      },
+      "minItems": 1
+    },
+    "plaatsbepaling": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.plaatsbepaling"
+    },
+    "wettelijkeStatus": {
+      "$ref": "#/components/schemas/VerkeerstekenWettelijkeStatus"
+    },
+    "bevatVerkeersteken": {
+      "type": "array",
+      "description": "undefined Lijst van Verkeersteken items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Verkeersteken"
+          },
+          {
+            "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+          },
+          {
+            "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Verkeersteken": "#/components/schemas/Verkeersteken",
+            "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
+            "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "heeftGerelateerdVerkeersteken": {
+      "type": "array",
+      "description": "Verkeersteken dat hieraan gerelateerd is. Dit duidt de feitelijke relatie aan tussen 2 verkeerstekens. Bijvoorbeeld: begin en einde van een parkeerzone. Lijst van Verkeersteken items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Verkeersteken"
+          },
+          {
+            "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+          },
+          {
+            "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Verkeersteken": "#/components/schemas/Verkeersteken",
+            "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
+            "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "realiseert": {
+      "type": "array",
+      "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/DwarseMarkeringToegang"
+          },
+          {
+            "$ref": "#/components/schemas/FiguratiemarkeringToegang"
+          },
+          {
+            "$ref": "#/components/schemas/OverlangseMarkering"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
+            "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
+            "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Verkeersbord-Verkeersteken.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "wettelijkeStatus",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

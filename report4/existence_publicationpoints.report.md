@@ -13,3 +13,11 @@ error: missing '/tmp/generated/ns/proefenmeting/index.html'
 error: missing '/tmp/generated/doc/implementatiemodel/generieketypes/index.html'
 error: missing '/tmp/generated/doc/implementatiemodel/implementatietypes/index.html'
 
+#||#    + checking /home/circleci/project/config/dev/signalisaitevlaanderen.publication.json
+#||# 
+Directory check
+
+index.html check
+error: missing '/tmp/generated/doc/applicatieprofiel/signalisatievlaanderen/index.html'
+error: missing '/tmp/generated/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/index.html'
+

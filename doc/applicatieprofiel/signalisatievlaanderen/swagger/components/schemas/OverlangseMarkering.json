@@ -1,0 +1,143 @@
+{
+  "title": "OverlangseMarkering",
+  "type": "object",
+  "description": "Een markering overlangs op de weg aangebracht om het verkeer te waarschuwen, informeren of regelen.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse OverlangseMarkering)",
+      "pattern": "^OverlangseMarkering$",
+      "default": "OverlangseMarkering"
+    },
+    "code": {
+      "$ref": "#/components/schemas/OverlangseMarkeringCode"
+    },
+    "oppervlakte": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInVierkanteMeter"
+    },
+    "type": {
+      "$ref": "#/components/schemas/OverlangseMarkeringType"
+    },
+    "lengte": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
+    },
+    "positie": {
+      "$ref": "#/components/schemas/PositieSoort"
+    },
+    "isGoedgekeurd": {
+      "$ref": "#/components/schemas/OverlangseMarkering.isGoedgekeurd"
+    },
+    "versieGoedgekeurd": {
+      "$ref": "#/components/schemas/OverlangseMarkering.versieGoedgekeurd"
+    },
+    "markeringsysteemCOPRO": {
+      "$ref": "#/components/schemas/Productidentificatiecode"
+    },
+    "opvatting": {
+      "$ref": "#/components/schemas/MarkeringOpvatting"
+    },
+    "markeringsoort": {
+      "$ref": "#/components/schemas/SoortMarkeringsproduct"
+    },
+    "isTijdelijk": {
+      "$ref": "#/components/schemas/OverlangseMarkering.isTijdelijk"
+    },
+    "technischeFiche": {
+      "type": "array",
+      "description": "De technische fiche(s) van de markering. Lijst van Bestandsbijlage items.",
+      "items": {
+        "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "isHandwerk": {
+      "$ref": "#/components/schemas/OverlangseMarkering.isHandwerk"
+    },
+    "markeringssysteem": {
+      "$ref": "#/components/schemas/Markeringssysteem"
+    },
+    "kleur": {
+      "$ref": "#/components/schemas/KleurMarkering"
+    },
+    "markeringsproduct": {
+      "$ref": "#/components/schemas/Markeringsproduct"
+    },
+    "realiseert": {
+      "oneOf": [
+        {
+          "$ref": "#/components/schemas/Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/Verkeersbord-Verkeersteken"
+        },
+        {
+          "$ref": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      ],
+      "discriminator": {
+        "propertyName": "@type",
+        "mapping": {
+          "Verkeersteken": "#/components/schemas/Verkeersteken",
+          "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
+          "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
+        }
+      }
+    },
+    "uRLBesluit": {
+      "$ref": "#/components/schemas/OverlangseMarkering.uRLBesluit"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/OverlangseMarkering.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/OverlangseMarkering.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/OverlangseMarkering.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/OverlangseMarkering.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "code",
+    "oppervlakte",
+    "type",
+    "lengte",
+    "positie",
+    "isGoedgekeurd",
+    "versieGoedgekeurd",
+    "markeringsysteemCOPRO",
+    "opvatting",
+    "markeringsoort",
+    "isTijdelijk",
+    "technischeFiche",
+    "isHandwerk",
+    "markeringssysteem",
+    "kleur",
+    "markeringsproduct",
+    "realiseert",
+    "uRLBesluit",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

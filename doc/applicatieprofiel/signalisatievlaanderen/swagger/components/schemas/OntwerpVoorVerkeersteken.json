@@ -1,0 +1,61 @@
+{
+  "title": "OntwerpVoorVerkeersteken",
+  "type": "object",
+  "description": "Associatieklasse tussen het AR ontwerp en een verkeersteken.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse OntwerpVoorVerkeersteken)",
+      "pattern": "^OntwerpVoorVerkeersteken$",
+      "default": "OntwerpVoorVerkeersteken"
+    },
+    "status": {
+      "$ref": "#/components/schemas/VerkeerstekenOntwerpStatus"
+    },
+    "bevatVerkeersteken": {
+      "type": "array",
+      "description": "Geeft aan dat een concreet verkeersteken één of meer andere verkeerstekens fysiek bevat, weergeeft of draagt op een specifieke locatie. Lijst van SignalisatieOntwerp items.",
+      "items": {
+        "$ref": "#/components/schemas/SignalisatieOntwerp"
+      },
+      "minItems": 1
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/OntwerpVoorVerkeersteken.notitie"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/OntwerpVoorVerkeersteken.datumOprichtingObject"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/OntwerpVoorVerkeersteken.typeURI"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/OntwerpVoorVerkeersteken.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "status",
+    "bevatVerkeersteken",
+    "asset-Id",
+    "notitie",
+    "datumOprichtingObject",
+    "typeURI",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "VKSSteun",
+  "type": "object",
+  "description": "Steunen voor verkeerssignalisatie.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse VKSSteun)",
+      "pattern": "^VKSSteun$",
+      "default": "VKSSteun"
+    },
+    "type": {
+      "$ref": "#/components/schemas/VKSSteuntype"
+    },
+    "naam": {
+      "$ref": "#/components/schemas/VKSSteun.naam"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/VKSSteun.notitie"
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/VKSSteun.typeURI"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/VKSSteun.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/VKSSteun.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "type",
+    "naam",
+    "asset-Id",
+    "notitie",
+    "typeURI",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}

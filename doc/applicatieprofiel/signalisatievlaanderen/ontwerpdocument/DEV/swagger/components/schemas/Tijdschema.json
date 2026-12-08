@@ -1,0 +1,77 @@
+{
+  "title": "Tijdschema",
+  "type": "object",
+  "description": "Overzicht van de tijdstippen waarop iets plaatsvindt.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Tijdschema)",
+      "pattern": "^Tijdschema$",
+      "default": "Tijdschema"
+    },
+    "perDag": {
+      "type": "array",
+      "description": "Dagen van de week waarop het plaatsvindt. Gebruik de URI's van schema.org, bv https://schema.org/Monday voor maandag. Deze verwijzen door naar Wikidata waar ook de Nederlandse vertaling te vinden is, bv http://www.wikidata.org/entity/Q105 voor maandag. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema.perDag"
+      },
+      "minItems": 1
+    },
+    "perMaand": {
+      "type": "array",
+      "description": "Maanden van het jaar waarop het plaatsvindt. Lijst van GeheelGetal items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema.perMaand"
+      },
+      "minItems": 1
+    },
+    "perDagVanDeMaand": {
+      "type": "array",
+      "description": "Dagen van de maand waarop het plaatsvindt. Lijst van GeheelGetal items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema.perDagVanDeMaand"
+      },
+      "minItems": 1
+    },
+    "uitzonderingsdatum": {
+      "type": "array",
+      "description": "Datums waarop het uitzonderlijk niet plaatsvindt. Lijst van Datum items.",
+      "items": {
+        "$ref": "#/components/schemas/Tijdschema.uitzonderingsdatum"
+      },
+      "minItems": 1
+    },
+    "frequentie": {
+      "$ref": "#/components/schemas/Tijdschema.frequentie"
+    },
+    "aantal": {
+      "$ref": "#/components/schemas/Tijdschema.aantal"
+    },
+    "startdatum": {
+      "$ref": "#/components/schemas/Tijdschema.startdatum"
+    },
+    "einddatum": {
+      "$ref": "#/components/schemas/Tijdschema.einddatum"
+    },
+    "starttijd": {
+      "$ref": "#/components/schemas/Tijdschema.starttijd"
+    },
+    "eindtijd": {
+      "$ref": "#/components/schemas/Tijdschema.eindtijd"
+    },
+    "duur": {
+      "$ref": "#/components/schemas/Tijdsduur"
+    },
+    "perSetpositie": {
+      "$ref": "#/components/schemas/Tijdschema.perSetpositie"
+    }
+  },
+  "required": [
+    "@type",
+    "frequentie"
+  ]
+}
