@@ -10,19 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Camera)",
-      "pattern": "^Camera$"
-    },
-    "modelnaam": {
-      "$ref": "#/components/schemas/CameraModelnaam"
-    },
-    "heeftSpitsstrook": {
-      "$ref": "#/components/schemas/Camera.heeftSpitsstrook"
-    },
-    "heeftFlits": {
-      "$ref": "#/components/schemas/Camera.heeftFlits"
-    },
-    "isPTZ": {
-      "$ref": "#/components/schemas/Camera.isPTZ"
+      "pattern": "^Camera$",
+      "default": "Camera"
     },
     "heeftAID": {
       "$ref": "#/components/schemas/Camera.heeftAID"
@@ -42,20 +31,6 @@
     "servicePrioriteit": {
       "$ref": "#/components/schemas/Serviceprioriteit"
     },
-    "ipAdres": {
-      "$ref": "#/components/schemas/IPv4-Adres"
-    },
-    "rijrichting": {
-      "$ref": "#/components/schemas/Rijrichting"
-    },
-    "technischeFiche": {
-      "type": "array",
-      "description": "Technische fiche van dit element met opsplitsing tussen CCTV, AID en PTZ-camera's. Bestanden van het type pdf. Lijst van Bestandsbijlage items.",
-      "items": {
-        "$ref": "#/components/schemas/Bestandsbijlage"
-      },
-      "minItems": 1
-    },
     "beeldverwerkingsinstelling": {
       "type": "array",
       "description": "Geeft aan welke types beeldverwerking die camera zelf uitvoert dus zonder gebruik te maken van een externe verwerkingseenheid. Wanneer de camera de beeldverwerking niet zelf doet maar enkel beelden  verstuurt voor verwerking in een externe eenheid, moet die externe eenheid als aparte asset aangemaakt worden indien het specifieke type bestaat in de OTL of moet een instantie van Software gebruikt worden wanneer geen specifieke externe verwerkingseenheid voorzien is. Dit attribuut kan dus enkel gebruikt worden indien de camera of een verwerkingseenheid van de camera zelf de analyse doet en die analyse doorstuurt naar een asset die met de analyse werkt en niet met de beelden. Lijst van CameraBeeldverwerkingsinstellingen items.",
@@ -73,8 +48,34 @@
     "cameradoeleinde": {
       "$ref": "#/components/schemas/CameraDoeleinde"
     },
-    "toegankelijkheidPlaats": {
-      "$ref": "#/components/schemas/ToegankelijkheidPlaats"
+    "ipAdres": {
+      "$ref": "#/components/schemas/IPv4-Adres"
+    },
+    "rijrichting": {
+      "$ref": "#/components/schemas/Rijrichting"
+    },
+    "technischeFiche": {
+      "type": "array",
+      "description": "Technische fiche van dit element met opsplitsing tussen CCTV, AID en PTZ-camera's. Bestanden van het type pdf. Lijst van Bestandsbijlage items.",
+      "items": {
+        "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "modelnaam": {
+      "$ref": "#/components/schemas/CameraModelnaam"
+    },
+    "heeftSpitsstrook": {
+      "$ref": "#/components/schemas/Camera.heeftSpitsstrook"
+    },
+    "heeftFlits": {
+      "$ref": "#/components/schemas/Camera.heeftFlits"
+    },
+    "isPTZ": {
+      "$ref": "#/components/schemas/Camera.isPTZ"
+    },
+    "beslotenheidPlaats": {
+      "$ref": "#/components/schemas/BeslotenheidPlaats"
     },
     "serienummer": {
       "$ref": "#/components/schemas/Camera.serienummer"
@@ -104,7 +105,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Camera.bestekpostnummer"
       },
@@ -128,24 +129,24 @@
   },
   "required": [
     "@type",
-    "modelnaam",
-    "heeftSpitsstrook",
-    "heeftFlits",
-    "isPTZ",
     "heeftAID",
     "merk",
     "configuratieBestandAID",
     "dNSNaam",
     "opstelhoogte",
     "servicePrioriteit",
-    "ipAdres",
-    "rijrichting",
-    "technischeFiche",
     "beeldverwerkingsinstelling",
     "spectrum",
     "opstelwijze",
     "cameradoeleinde",
-    "toegankelijkheidPlaats",
+    "ipAdres",
+    "rijrichting",
+    "technischeFiche",
+    "modelnaam",
+    "heeftSpitsstrook",
+    "heeftFlits",
+    "isPTZ",
+    "beslotenheidPlaats",
     "serienummer",
     "naampad",
     "naam",

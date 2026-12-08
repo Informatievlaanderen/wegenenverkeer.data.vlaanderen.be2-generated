@@ -121,10 +121,10 @@
     a shacl:PropertyShape;
     rdfs:label "naam"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is."@nl;
-    rdfs:comment "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    rdfs:comment "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#AIMNaamObject.Naam>;
     shacl:class xsd:string;
-    shacl:description "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+    shacl:description "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naam"@nl;
@@ -197,7 +197,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "bestekpostnummer"@nl;
-    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
+    <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
     rdfs:comment "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#AIMObject.Bestekpostnummer>;
     shacl:class xsd:string;
@@ -219,10 +219,10 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "datum oprichting object"@nl;
-    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#AIMObject.DatumOprichtingObject>;
     shacl:class xsd:date;
-    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+    shacl:description "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "datum oprichting object"@nl;
@@ -438,7 +438,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#BevestigingShape> a shacl:NodeShape;
   rdfs:label "Bevestiging"@nl;
-  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
+  rdfs:comment "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Bevestiging>;
   shacl:closed false;
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging> .
@@ -530,7 +530,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#BooleanShape> a shacl:NodeShape;
   rdfs:label "Boolean"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#boolean"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#boolean."@nl;
   rdfs:comment "Beschrijft een boolean volgens http://www.w3.org/2001/XMLSchema#boolean."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Boolean>;
   shacl:closed false;
@@ -853,18 +853,41 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "Sluit aan op"@nl;
+    rdfs:comment "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Buis.SluitAanOp>;
+    shacl:description "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel."@nl;
     shacl:name "Sluit aan op"@nl;
     shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buis>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Persleiding>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Brandleiding>]);
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/#Sluit%20aan%20op>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Sluit%20aan%20op>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Sluit aan op"@nl;
+    rdfs:comment "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Buis.SluitAanOp>;
+    shacl:description "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel."@nl;
+    shacl:name "Sluit aan op"@nl;
+    shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buis>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Persleiding>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Brandleiding>]);
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Sluit%20aan%20op>
   ], [
     a shacl:PropertyShape;
     rdfs:label "Omhult"@nl;
     <http://purl.org/vocab/vann/usageNote> "Relatie uit gebruik sinds versie 2.8.0-RC1"@nl;
+    rdfs:comment "Deze relatie geeft aan dat het ene onderdeel het andere omhult. Dit vereist geen gesloten omhulling: de omhulling kan een open zijde hebben of bestaan uit open ruimtes. Deze relatie heeft een richting en gaat van het omhullende onderdeel naar het onderdeel dat omhuld wordt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Buis.Omhult>;
+    shacl:description "Deze relatie geeft aan dat het ene onderdeel het andere omhult. Dit vereist geen gesloten omhulling: de omhulling kan een open zijde hebben of bestaan uit open ruimtes. Deze relatie heeft een richting en gaat van het omhullende onderdeel naar het onderdeel dat omhuld wordt."@nl;
     shacl:name "Omhult"@nl;
     shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buis>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Persleiding>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Brandleiding>]);
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/#Omhult>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Omhult>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "Omhult"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Relatie uit gebruik sinds versie 2.8.0-RC1"@nl;
+    rdfs:comment "Deze relatie geeft aan dat het ene onderdeel het andere omhult. Dit vereist geen gesloten omhulling: de omhulling kan een open zijde hebben of bestaan uit open ruimtes. Deze relatie heeft een richting en gaat van het omhullende onderdeel naar het onderdeel dat omhuld wordt."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Buis.Omhult>;
+    shacl:description "Deze relatie geeft aan dat het ene onderdeel het andere omhult. Dit vereist geen gesloten omhulling: de omhulling kan een open zijde hebben of bestaan uit open ruimtes. Deze relatie heeft een richting en gaat van het omhullende onderdeel naar het onderdeel dat omhuld wordt."@nl;
+    shacl:name "Omhult"@nl;
+    shacl:or ([shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buis>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Persleiding>] [shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Brandleiding>]);
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Omhult>
   ];
   shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Buis>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Persleiding>,
@@ -872,7 +895,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#DatumShape> a shacl:NodeShape;
   rdfs:label "Datum"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#date"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#date."@nl;
   rdfs:comment "Beschrijft een datum volgens http://www.w3.org/2001/XMLSchema#date."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Datum>;
   shacl:closed false;
@@ -880,7 +903,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#DatumtijdShape> a shacl:NodeShape;
   rdfs:label "Datumtijd"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#dateTime"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#dateTime.."@nl;
   rdfs:comment "Beschrijft een datumtijd volgens http://www.w3.org/2001/XMLSchema#dateTime."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Datumtijd>;
   shacl:closed false;
@@ -888,7 +911,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#DecimaalGetalShape> a shacl:NodeShape;
   rdfs:label "Decimaal getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#decimal"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#decimal."@nl;
   rdfs:comment "Beschrijft een decimaal getal volgens http://www.w3.org/2001/XMLSchema#decimal."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#DecimaalGetal>;
   shacl:closed false;
@@ -1008,7 +1031,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#IO-KaartShape> a shacl:NodeShape;
   rdfs:label "IO-Kaart"@nl;
-  rdfs:comment "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bv. een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten."@nl;
+  rdfs:comment "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bijvoorbeeld een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#IO-Kaart>;
   shacl:closed false;
   shacl:property [
@@ -1150,7 +1173,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"bar\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"bar\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in bar."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInBar.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in bar."@nl;
@@ -1181,7 +1204,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"cm\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"cm\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in centimeter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInCentimeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in centimeter."@nl;
@@ -1212,7 +1235,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"[in_i]\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"[in_i]\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem)."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInInch.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem)."@nl;
@@ -1243,7 +1266,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"kW\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"kW\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInKilowatt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt."@nl;
@@ -1263,7 +1286,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m3/s\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m3/s\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInKubiekeMeterPerSeconde.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde."@nl;
@@ -1294,7 +1317,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m3\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m3\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInKubiekeMeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."@nl;
@@ -1336,7 +1359,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mo\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mo\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInMaand.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
@@ -1356,7 +1379,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInMeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
@@ -1387,7 +1410,7 @@
   shacl:property [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"m\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"m\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInMeterTAW.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
@@ -1429,7 +1452,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"mm\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"mm\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInMillimeter.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."@nl;
@@ -1460,7 +1483,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"‰\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"‰\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in promille."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInPromille.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in promille."@nl;
@@ -1491,7 +1514,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"V\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"V\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInVolt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
@@ -1522,7 +1545,7 @@
   ], [
     a shacl:PropertyShape;
     rdfs:label "standaard eenheid"@nl;
-    <http://purl.org/vocab/vann/usageNote> "\"W\"^^cdt:ucumunit"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Eenheid \"W\"^^cdt:ucumunit."@nl;
     rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Watt."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#KwantitatieveWaardeInWatt.StandaardEenheid>;
     shacl:description "De standaard eenheid bij dit datatype is uitgedrukt in Watt."@nl;
@@ -1561,10 +1584,10 @@
     a shacl:PropertyShape;
     rdfs:label "naampad"@nl;
     <http://purl.org/vocab/vann/usageNote> "Dient consistent te zijn met de naam."@nl;
-    rdfs:comment "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    rdfs:comment "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#NaampadObject.Naampad>;
     shacl:class xsd:string;
-    shacl:description "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+    shacl:description "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "naampad"@nl;
@@ -1580,7 +1603,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#NatuurlijkGetalShape> a shacl:NodeShape;
   rdfs:label "Natuurlijk getal"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger."@nl;
   rdfs:comment "Beschrijft een natuurlijk getal volgens http://www.w3.org/2001/XMLSchema#nonNegativeInteger."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#NatuurlijkGetal>;
   shacl:closed false;
@@ -1602,7 +1625,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#PersleidingShape> a shacl:NodeShape;
   rdfs:label "Persleiding"@nl;
-  rdfs:comment "Ondergronds kanaal of pijp voor afvoer van een vloeistof of gas onder druk."@nl;
+  rdfs:comment "Leiding voor het transport van een vloeistof of gas onder druk."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#Persleiding>;
   shacl:closed false;
   shacl:property [
@@ -1660,7 +1683,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#StringShape> a shacl:NodeShape;
   rdfs:label "String"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#string"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#string."@nl;
   rdfs:comment "Beschrijft een tekstregel volgens http://www.w3.org/2001/XMLSchema#string."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#String>;
   shacl:closed false;
@@ -1732,7 +1755,7 @@
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#URIShape> a shacl:NodeShape;
   rdfs:label "URI"@nl;
-  <http://purl.org/vocab/vann/usageNote> "https://www.w3.org/TR/xmlschema-2/#anyURI"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Zie https://www.w3.org/TR/xmlschema-2/#anyURI."@nl;
   rdfs:comment "Een tekstwaarde die een verwijzing naar meer informatie van het element bevat volgens http://www.w3.org/2001/XMLSchema#anyURI ."@nl;
   rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/brandleiding/ontwerpdocument/DEV#URI>;
   shacl:closed false;

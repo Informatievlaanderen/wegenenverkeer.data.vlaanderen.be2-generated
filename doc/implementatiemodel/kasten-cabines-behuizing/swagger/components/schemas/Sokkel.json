@@ -1,7 +1,7 @@
 {
   "title": "Sokkel",
   "type": "object",
-  "description": "Onderdeel dat zich voornamelijk boven het maaiveld bevindt en als doel heeft het object dat er op rust te verhogen, het object te omhullen ter bescherming of de ondergrond te nivelleren. Afhankelijk van de grootte van dat object en van de omvang van de sokkel, kan die ook zorgen voor nodige stabiliteit zoals een fundering.",
+  "description": "Onderdeel dat zich voornamelijk boven het maaiveld bevindt en dient als voet voor uitrusting langs de weg, zoals een wegkantkast, cabine, steun of slagboomkolom. Het verhoogt of beschermt die uitrusting of zorgt voor een vlakke ondergrond. Het kan ook bijdragen aan de stabiliteit.",
   "properties": {
     "@id": {
       "type": "string",
@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Sokkel)",
-      "pattern": "^Sokkel$"
+      "pattern": "^Sokkel$",
+      "default": "Sokkel"
     },
     "hoogteBovenHetMaaiveld": {
       "$ref": "#/components/schemas/KwantitatieveWaardeInCentimeter"
@@ -26,6 +27,14 @@
     },
     "materiaal": {
       "$ref": "#/components/schemas/MateriaalSoorten"
+    },
+    "bevestiging": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van Sokkel items.",
+      "items": {
+        "$ref": "#/components/schemas/Sokkel"
+      },
+      "minItems": 1
     },
     "naam": {
       "$ref": "#/components/schemas/Sokkel.naam"
@@ -49,7 +58,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Sokkel.bestekpostnummer"
       },

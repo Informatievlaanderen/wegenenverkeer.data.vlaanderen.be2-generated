@@ -10,9 +10,10 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse IndoorKast)",
-      "pattern": "^IndoorKast$"
+      "pattern": "^IndoorKast$",
+      "default": "IndoorKast"
     },
-    "m-Plan": {
+    "mPlan": {
       "type": "array",
       "description": "Mechanisch plan van de volledige installatie. Er wordt 1 plan toegevoegd per installatie/techniek die op de kast is aangesloten. Bestanden van het type dwg of pdf. Lijst van Bestandsbijlage items.",
       "items": {
@@ -20,9 +21,35 @@
       },
       "minItems": 1
     },
+    "heeftVerlichting": {
+      "$ref": "#/components/schemas/IndoorKast.heeftVerlichting"
+    },
+    "kastmateriaal": {
+      "$ref": "#/components/schemas/MateriaalSoorten"
+    },
+    "indelingsplan": {
+      "$ref": "#/components/schemas/Bestandsbijlage"
+    },
+    "afmeting": {
+      "$ref": "#/components/schemas/AfmetingBxlxhInMillimeter"
+    },
+    "adres": {
+      "$ref": "#/components/schemas/Adres"
+    },
+    "risicoanalyse": {
+      "type": "array",
+      "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bijvoorbeeld EnergiemeterDNB. Lijst van Bestandsbijlage items.",
+      "items": {
+        "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "tabelUitwendigeInvloeden": {
+      "$ref": "#/components/schemas/Bestandsbijlage"
+    },
     "bevestiging": {
       "type": "array",
-      "description": "undefined . Lijst van Behuizing items.",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van Behuizing items.",
       "items": {
         "oneOf": [
           {
@@ -46,36 +73,10 @@
       },
       "minItems": 1
     },
-    "heeftVerlichting": {
-      "$ref": "#/components/schemas/IndoorKast.heeftVerlichting"
-    },
-    "kastmateriaal": {
-      "$ref": "#/components/schemas/MateriaalSoorten"
-    },
-    "indelingsplan": {
-      "$ref": "#/components/schemas/Bestandsbijlage"
-    },
-    "afmeting": {
-      "$ref": "#/components/schemas/AfmetingBxlxhInMillimeter"
-    },
-    "adres": {
-      "$ref": "#/components/schemas/Adres"
-    },
-    "risicoanalyse": {
-      "type": "array",
-      "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. NOTE. Lijst van Bestandsbijlage items.",
-      "items": {
-        "$ref": "#/components/schemas/Bestandsbijlage"
-      },
-      "minItems": 1
-    },
-    "tabelUitwendigeInvloeden": {
-      "$ref": "#/components/schemas/Bestandsbijlage"
-    },
     "naam": {
       "$ref": "#/components/schemas/IndoorKast.naam"
     },
-    "asset-Id": {
+    "assetId": {
       "$ref": "#/components/schemas/Identificator"
     },
     "notitie": {
@@ -83,7 +84,7 @@
     },
     "standaardbestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. . Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/IndoorKast.standaardbestekpostnummer"
       },
@@ -94,7 +95,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/IndoorKast.bestekpostnummer"
       },
@@ -109,10 +110,10 @@
     "isActief": {
       "$ref": "#/components/schemas/IndoorKast.isActief"
     },
-    "aIM-Toestand": {
+    "aIMToestand": {
       "$ref": "#/components/schemas/AIMToestand"
     },
-    "asset-Versie": {
+    "assetVersie": {
       "$ref": "#/components/schemas/AssetVersie"
     },
     "naampad": {
@@ -121,7 +122,7 @@
   },
   "required": [
     "@type",
-    "m-Plan",
+    "mPlan",
     "heeftVerlichting",
     "kastmateriaal",
     "indelingsplan",
@@ -130,7 +131,7 @@
     "risicoanalyse",
     "tabelUitwendigeInvloeden",
     "naam",
-    "asset-Id",
+    "assetId",
     "notitie",
     "standaardbestekpostnummer",
     "typeURI",
@@ -138,8 +139,8 @@
     "theoretischeLevensduur",
     "datumOprichtingObject",
     "isActief",
-    "aIM-Toestand",
-    "asset-Versie",
+    "aIMToestand",
+    "assetVersie",
     "naampad"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "title": "IO-Kaart",
   "type": "object",
-  "description": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bv. een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
+  "description": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bijvoorbeeld een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
   "properties": {
     "@id": {
       "type": "string",
@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse IO-Kaart)",
-      "pattern": "^IO-Kaart$"
+      "pattern": "^IO-Kaart$",
+      "default": "IO-Kaart"
     },
     "poortadres": {
       "$ref": "#/components/schemas/IO-Kaart.poortadres"
@@ -41,6 +42,14 @@
     "modelnaam": {
       "$ref": "#/components/schemas/IO-KaartModelnaam"
     },
+    "sturing": {
+      "type": "array",
+      "description": "Deze relatie geeft aan of er een of andere vorm van dataverkeer is tussen 2 onderdelen. Een wegverlichtingstoestel dat aan staat wordt ook als sturing beschouwd, in dit geval is het een lang ononderbroken elektrisch aan-signaal. Deze relatie heeft geen richting. Lijst van IO-Kaart items.",
+      "items": {
+        "$ref": "#/components/schemas/IO-Kaart"
+      },
+      "minItems": 1
+    },
     "componentnummer": {
       "$ref": "#/components/schemas/IO-Kaart.componentnummer"
     },
@@ -69,7 +78,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/IO-Kaart.bestekpostnummer"
       },

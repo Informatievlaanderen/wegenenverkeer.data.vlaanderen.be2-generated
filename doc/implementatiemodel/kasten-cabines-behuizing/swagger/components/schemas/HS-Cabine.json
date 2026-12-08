@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse HS-Cabine)",
-      "pattern": "^HS-Cabine$"
+      "pattern": "^HS-Cabine$",
+      "default": "HS-Cabine"
     },
     "lokaalKlasse": {
       "$ref": "#/components/schemas/CabineLokaalKlasse"
@@ -70,7 +71,7 @@
     },
     "risicoanalyse": {
       "type": "array",
-      "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bv. EnergiemeterDNB. Lijst van Bestandsbijlage items.",
+      "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bijvoorbeeld EnergiemeterDNB. Lijst van Bestandsbijlage items.",
       "items": {
         "$ref": "#/components/schemas/Bestandsbijlage"
       },
@@ -78,6 +79,44 @@
     },
     "tabelUitwendigeInvloeden": {
       "$ref": "#/components/schemas/Bestandsbijlage"
+    },
+    "bevestiging": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van Behuizing items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Kast"
+          },
+          {
+            "$ref": "#/components/schemas/Inloopbehuizing"
+          },
+          {
+            "$ref": "#/components/schemas/Gebouw"
+          },
+          {
+            "$ref": "#/components/schemas/Lokaal"
+          },
+          {
+            "$ref": "#/components/schemas/TechnischePut"
+          },
+          {
+            "$ref": "#/components/schemas/Doorverbinddoos"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Kast": "#/components/schemas/Kast",
+            "Inloopbehuizing": "#/components/schemas/Inloopbehuizing",
+            "Gebouw": "#/components/schemas/Gebouw",
+            "Lokaal": "#/components/schemas/Lokaal",
+            "TechnischePut": "#/components/schemas/TechnischePut",
+            "Doorverbinddoos": "#/components/schemas/Doorverbinddoos"
+          }
+        }
+      },
+      "minItems": 1
     },
     "naam": {
       "$ref": "#/components/schemas/HS-Cabine.naam"
@@ -101,7 +140,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/HS-Cabine.bestekpostnummer"
       },

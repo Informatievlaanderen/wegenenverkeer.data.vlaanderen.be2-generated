@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Agent)",
-      "pattern": "^Agent$"
+      "pattern": "^Agent$",
+      "default": "Agent"
     },
     "agentIdentificatie": {
       "$ref": "#/components/schemas/Identificator"
@@ -25,6 +26,14 @@
     },
     "naam": {
       "$ref": "#/components/schemas/Agent.naam"
+    },
+    "heeftBetrokkene": {
+      "type": "array",
+      "description": "Koppelt een natuurlijk persoon,rechtspersoon of een hoedanigheid (een functie eerder dan de persoon die de functie uitoefent) aan een object in een bepaalde rol. Lijst van Agent items.",
+      "items": {
+        "$ref": "#/components/schemas/Agent"
+      },
+      "minItems": 1
     },
     "asset-Versie": {
       "$ref": "#/components/schemas/AssetVersie"

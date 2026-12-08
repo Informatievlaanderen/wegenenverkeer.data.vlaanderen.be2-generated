@@ -1414,7 +1414,7 @@
     },
     "/id/Hulppost/{id}": {
       "get": {
-        "summary": "De verzameling van hulpgerelateerde technieken en objecten op een bepaalde plaats,bv.een nis in een tunnel.",
+        "summary": "De verzameling van hulpgerelateerde technieken en objecten op een bepaalde plaats,bijvoorbeeld een nis in een tunnel.",
         "operationId": "HulppostGET",
         "parameters": [
           {
@@ -3120,7 +3120,7 @@
     },
     "/id/Bevestiging/{id}": {
       "get": {
-        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "operationId": "BevestigingGET",
         "parameters": [
           {
@@ -5554,7 +5554,7 @@
     },
     "/id/IO-Kaart/{id}": {
       "get": {
-        "summary": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bv. een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
+        "summary": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bijvoorbeeld een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
         "operationId": "IO-KaartGET",
         "parameters": [
           {
@@ -14108,12 +14108,12 @@
       },
       "Hulppost.naampad": {
         "title": "Hulppost.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Hulppost.naam": {
         "title": "Hulppost.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Hulppost.notitie": {
@@ -14134,12 +14134,12 @@
       },
       "Hulppost.bestekpostnummer": {
         "title": "Hulppost.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Hulppost.datumOprichtingObject": {
         "title": "Hulppost.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14151,7 +14151,7 @@
       "Hulppost": {
         "title": "Hulppost",
         "type": "object",
-        "description": "De verzameling van hulpgerelateerde technieken en objecten op een bepaalde plaats,bv.een nis in een tunnel.",
+        "description": "De verzameling van hulpgerelateerde technieken en objecten op een bepaalde plaats,bijvoorbeeld een nis in een tunnel.",
         "properties": {
           "@id": {
             "type": "string",
@@ -14160,7 +14160,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Hulppost)",
-            "pattern": "^Hulppost$"
+            "pattern": "^Hulppost$",
+            "default": "Hulppost"
           },
           "naampad": {
             "$ref": "#/components/schemas/Hulppost.naampad"
@@ -14187,7 +14188,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Hulppost.bestekpostnummer"
             },
@@ -14227,12 +14228,12 @@
       },
       "HulppostGroep.naampad": {
         "title": "HulppostGroep.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "HulppostGroep.naam": {
         "title": "HulppostGroep.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "HulppostGroep.notitie": {
@@ -14253,12 +14254,12 @@
       },
       "HulppostGroep.bestekpostnummer": {
         "title": "HulppostGroep.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "HulppostGroep.datumOprichtingObject": {
         "title": "HulppostGroep.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14279,7 +14280,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse HulppostGroep)",
-            "pattern": "^HulppostGroep$"
+            "pattern": "^HulppostGroep$",
+            "default": "HulppostGroep"
           },
           "naampad": {
             "$ref": "#/components/schemas/HulppostGroep.naampad"
@@ -14306,7 +14308,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/HulppostGroep.bestekpostnummer"
             },
@@ -14346,12 +14348,12 @@
       },
       "BrandblusserGroep.naampad": {
         "title": "BrandblusserGroep.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "BrandblusserGroep.naam": {
         "title": "BrandblusserGroep.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "BrandblusserGroep.notitie": {
@@ -14372,12 +14374,12 @@
       },
       "BrandblusserGroep.bestekpostnummer": {
         "title": "BrandblusserGroep.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "BrandblusserGroep.datumOprichtingObject": {
         "title": "BrandblusserGroep.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14398,7 +14400,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse BrandblusserGroep)",
-            "pattern": "^BrandblusserGroep$"
+            "pattern": "^BrandblusserGroep$",
+            "default": "BrandblusserGroep"
           },
           "naampad": {
             "$ref": "#/components/schemas/BrandblusserGroep.naampad"
@@ -14425,7 +14428,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/BrandblusserGroep.bestekpostnummer"
             },
@@ -14475,7 +14478,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Sturing)",
-            "pattern": "^Sturing$"
+            "pattern": "^Sturing$",
+            "default": "Sturing"
           }
         },
         "required": [
@@ -14494,7 +14498,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Voedt)",
-            "pattern": "^Voedt$"
+            "pattern": "^Voedt$",
+            "default": "Voedt"
           },
           "aansluitspanning": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVolt"
@@ -14521,7 +14526,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse HoortBij)",
-            "pattern": "^HoortBij$"
+            "pattern": "^HoortBij$",
+            "default": "HoortBij"
           }
         },
         "required": [
@@ -14531,7 +14537,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -14540,7 +14546,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bevestiging)",
-            "pattern": "^Bevestiging$"
+            "pattern": "^Bevestiging$",
+            "default": "Bevestiging"
           }
         },
         "required": [
@@ -14559,7 +14566,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse VoedtAangestuurd)",
-            "pattern": "^VoedtAangestuurd$"
+            "pattern": "^VoedtAangestuurd$",
+            "default": "VoedtAangestuurd"
           }
         },
         "required": [
@@ -14589,12 +14597,12 @@
       },
       "Pictogram.bestekpostnummer": {
         "title": "Pictogram.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Pictogram.datumOprichtingObject": {
         "title": "Pictogram.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14615,7 +14623,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Pictogram)",
-            "pattern": "^Pictogram$"
+            "pattern": "^Pictogram$",
+            "default": "Pictogram"
           },
           "opschrift": {
             "$ref": "#/components/schemas/Pictogram.opschrift"
@@ -14645,7 +14654,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Pictogram.bestekpostnummer"
             },
@@ -14706,12 +14715,12 @@
       },
       "Contactpunt.naampad": {
         "title": "Contactpunt.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Contactpunt.naam": {
         "title": "Contactpunt.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Contactpunt.notitie": {
@@ -14732,12 +14741,12 @@
       },
       "Contactpunt.bestekpostnummer": {
         "title": "Contactpunt.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Contactpunt.datumOprichtingObject": {
         "title": "Contactpunt.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14758,7 +14767,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Contactpunt)",
-            "pattern": "^Contactpunt$"
+            "pattern": "^Contactpunt$",
+            "default": "Contactpunt"
           },
           "typeContactpunt": {
             "$ref": "#/components/schemas/ContactpuntType"
@@ -14806,7 +14816,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Contactpunt.bestekpostnummer"
             },
@@ -14853,12 +14863,12 @@
       },
       "InwendigVerlichtPictogram.naampad": {
         "title": "InwendigVerlichtPictogram.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "InwendigVerlichtPictogram.naam": {
         "title": "InwendigVerlichtPictogram.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "InwendigVerlichtPictogram.notitie": {
@@ -14879,12 +14889,12 @@
       },
       "InwendigVerlichtPictogram.bestekpostnummer": {
         "title": "InwendigVerlichtPictogram.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "InwendigVerlichtPictogram.datumOprichtingObject": {
         "title": "InwendigVerlichtPictogram.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -14905,7 +14915,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse InwendigVerlichtPictogram)",
-            "pattern": "^InwendigVerlichtPictogram$"
+            "pattern": "^InwendigVerlichtPictogram$",
+            "default": "InwendigVerlichtPictogram"
           },
           "afmeting": {
             "$ref": "#/components/schemas/AfmetingBxlxhInMillimeter"
@@ -14944,7 +14955,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/InwendigVerlichtPictogram.bestekpostnummer"
             },
@@ -14993,7 +15004,7 @@
       },
       "Stroomkring.naam": {
         "title": "Stroomkring.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Stroomkring.notitie": {
@@ -15014,12 +15025,12 @@
       },
       "Stroomkring.bestekpostnummer": {
         "title": "Stroomkring.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Stroomkring.datumOprichtingObject": {
         "title": "Stroomkring.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15040,7 +15051,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Stroomkring)",
-            "pattern": "^Stroomkring$"
+            "pattern": "^Stroomkring$",
+            "default": "Stroomkring"
           },
           "stroomkringnummer": {
             "$ref": "#/components/schemas/Stroomkring.stroomkringnummer"
@@ -15067,7 +15079,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Stroomkring.bestekpostnummer"
             },
@@ -15123,12 +15135,12 @@
       },
       "Stopcontact.bestekpostnummer": {
         "title": "Stopcontact.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Stopcontact.datumOprichtingObject": {
         "title": "Stopcontact.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15149,7 +15161,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Stopcontact)",
-            "pattern": "^Stopcontact$"
+            "pattern": "^Stopcontact$",
+            "default": "Stopcontact"
           },
           "spanning": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVolt"
@@ -15179,7 +15192,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Stopcontact.bestekpostnummer"
             },
@@ -15240,7 +15253,7 @@
       },
       "IO-Kaart.naam": {
         "title": "IO-Kaart.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "IO-Kaart.notitie": {
@@ -15261,12 +15274,12 @@
       },
       "IO-Kaart.bestekpostnummer": {
         "title": "IO-Kaart.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "IO-Kaart.datumOprichtingObject": {
         "title": "IO-Kaart.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15278,7 +15291,7 @@
       "IO-Kaart": {
         "title": "IO-Kaart",
         "type": "object",
-        "description": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bv. een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
+        "description": "Een kaart of module die gebruikt wordt voor de ingang of uitgang van een verwerkingseenheid (bijvoorbeeld een PLC). Op de IO-kaart worden perifere toestellen en sensoren aangesloten.",
         "properties": {
           "@id": {
             "type": "string",
@@ -15287,7 +15300,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse IO-Kaart)",
-            "pattern": "^IO-Kaart$"
+            "pattern": "^IO-Kaart$",
+            "default": "IO-Kaart"
           },
           "poortadres": {
             "$ref": "#/components/schemas/IO-Kaart.poortadres"
@@ -15346,7 +15360,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/IO-Kaart.bestekpostnummer"
             },
@@ -15420,7 +15434,7 @@
       },
       "PLC.naam": {
         "title": "PLC.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "PLC.notitie": {
@@ -15441,12 +15455,12 @@
       },
       "PLC.bestekpostnummer": {
         "title": "PLC.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "PLC.datumOprichtingObject": {
         "title": "PLC.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15457,7 +15471,7 @@
       },
       "PLC.naampad": {
         "title": "PLC.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "PLC": {
@@ -15472,7 +15486,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse PLC)",
-            "pattern": "^PLC$"
+            "pattern": "^PLC$",
+            "default": "PLC"
           },
           "merk": {
             "$ref": "#/components/schemas/PLCMerk"
@@ -15523,7 +15538,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/PLC.bestekpostnummer"
             },
@@ -15586,7 +15601,7 @@
       },
       "Montagekast.naam": {
         "title": "Montagekast.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Montagekast.notitie": {
@@ -15607,12 +15622,12 @@
       },
       "Montagekast.bestekpostnummer": {
         "title": "Montagekast.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Montagekast.datumOprichtingObject": {
         "title": "Montagekast.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15633,7 +15648,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Montagekast)",
-            "pattern": "^Montagekast$"
+            "pattern": "^Montagekast$",
+            "default": "Montagekast"
           },
           "opstelhoogte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
@@ -15670,7 +15686,7 @@
           },
           "risicoanalyse": {
             "type": "array",
-            "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bv. EnergiemeterDNB. Lijst van Bestandsbijlage items.",
+            "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bijvoorbeeld EnergiemeterDNB. Lijst van Bestandsbijlage items.",
             "items": {
               "$ref": "#/components/schemas/Bestandsbijlage"
             },
@@ -15701,7 +15717,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Montagekast.bestekpostnummer"
             },
@@ -15758,7 +15774,7 @@
       },
       "IntercomToestel.dNSNaam": {
         "title": "IntercomToestel.dNSNaam",
-        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bv. 120c8-ar1.belfa.be.",
+        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bijvoorbeeld 120c8-ar1.belfa.be.",
         "type": "string"
       },
       "IntercomToestel.oproepnummer": {
@@ -15778,12 +15794,12 @@
       },
       "IntercomToestel.naampad": {
         "title": "IntercomToestel.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "IntercomToestel.naam": {
         "title": "IntercomToestel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "IntercomToestel.notitie": {
@@ -15804,12 +15820,12 @@
       },
       "IntercomToestel.bestekpostnummer": {
         "title": "IntercomToestel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "IntercomToestel.datumOprichtingObject": {
         "title": "IntercomToestel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15830,7 +15846,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse IntercomToestel)",
-            "pattern": "^IntercomToestel$"
+            "pattern": "^IntercomToestel$",
+            "default": "IntercomToestel"
           },
           "iP-Adres": {
             "$ref": "#/components/schemas/IPv4-Adres"
@@ -15890,7 +15907,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/IntercomToestel.bestekpostnummer"
             },
@@ -15952,7 +15969,7 @@
       },
       "Hulppostkast.naam": {
         "title": "Hulppostkast.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Hulppostkast.notitie": {
@@ -15973,12 +15990,12 @@
       },
       "Hulppostkast.bestekpostnummer": {
         "title": "Hulppostkast.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Hulppostkast.datumOprichtingObject": {
         "title": "Hulppostkast.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -15999,7 +16016,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Hulppostkast)",
-            "pattern": "^Hulppostkast$"
+            "pattern": "^Hulppostkast$",
+            "default": "Hulppostkast"
           },
           "type": {
             "$ref": "#/components/schemas/HulppostkastType"
@@ -16033,7 +16051,7 @@
           },
           "risicoanalyse": {
             "type": "array",
-            "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bv. EnergiemeterDNB. Lijst van Bestandsbijlage items.",
+            "description": "Een bestandsbijlage met de risicoanalyse voor werken in en rond een behuizing. De risicoanalyse heeft in eerste instantie betrekking op werken in en rond een behuizing met elektrische installaties. Voor behuizingen met installaties van de distributienetbeheerder wordt de risicoanalyse bestemd voor die beheerder, bewaard in het gelijknamig attribuut van het onderdeel van die beheerder, bijvoorbeeld EnergiemeterDNB. Lijst van Bestandsbijlage items.",
             "items": {
               "$ref": "#/components/schemas/Bestandsbijlage"
             },
@@ -16064,7 +16082,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Hulppostkast.bestekpostnummer"
             },
@@ -16125,7 +16143,7 @@
       },
       "Hydrant.naam": {
         "title": "Hydrant.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Hydrant.notitie": {
@@ -16146,12 +16164,12 @@
       },
       "Hydrant.bestekpostnummer": {
         "title": "Hydrant.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Hydrant.datumOprichtingObject": {
         "title": "Hydrant.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16162,7 +16180,7 @@
       },
       "Hydrant.naampad": {
         "title": "Hydrant.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Hydrant": {
@@ -16177,7 +16195,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Hydrant)",
-            "pattern": "^Hydrant$"
+            "pattern": "^Hydrant$",
+            "default": "Hydrant"
           },
           "koppeling": {
             "$ref": "#/components/schemas/HydrantKoppeling"
@@ -16218,7 +16237,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Hydrant.bestekpostnummer"
             },
@@ -16277,12 +16296,12 @@
       },
       "Brandblusser.naampad": {
         "title": "Brandblusser.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Brandblusser.naam": {
         "title": "Brandblusser.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Brandblusser.notitie": {
@@ -16303,12 +16322,12 @@
       },
       "Brandblusser.bestekpostnummer": {
         "title": "Brandblusser.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Brandblusser.datumOprichtingObject": {
         "title": "Brandblusser.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16329,7 +16348,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Brandblusser)",
-            "pattern": "^Brandblusser$"
+            "pattern": "^Brandblusser$",
+            "default": "Brandblusser"
           },
           "type": {
             "$ref": "#/components/schemas/BrandblusserType"
@@ -16371,7 +16391,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Brandblusser.bestekpostnummer"
             },
@@ -16432,12 +16452,12 @@
       },
       "Aanstraalverlichting.bestekpostnummer": {
         "title": "Aanstraalverlichting.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Aanstraalverlichting.datumOprichtingObject": {
         "title": "Aanstraalverlichting.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16458,7 +16478,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Aanstraalverlichting)",
-            "pattern": "^Aanstraalverlichting$"
+            "pattern": "^Aanstraalverlichting$",
+            "default": "Aanstraalverlichting"
           },
           "type": {
             "$ref": "#/components/schemas/BinnenverlichtingstoestelSoortLamp"
@@ -16482,7 +16503,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Aanstraalverlichting.bestekpostnummer"
             },
@@ -16527,7 +16548,7 @@
       },
       "Brandhaspel.naam": {
         "title": "Brandhaspel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Brandhaspel.notitie": {
@@ -16548,12 +16569,12 @@
       },
       "Brandhaspel.bestekpostnummer": {
         "title": "Brandhaspel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Brandhaspel.datumOprichtingObject": {
         "title": "Brandhaspel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16564,7 +16585,7 @@
       },
       "Brandhaspel.naampad": {
         "title": "Brandhaspel.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Brandhaspel": {
@@ -16579,7 +16600,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Brandhaspel)",
-            "pattern": "^Brandhaspel$"
+            "pattern": "^Brandhaspel$",
+            "default": "Brandhaspel"
           },
           "slanglengte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
@@ -16624,7 +16646,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Brandhaspel.bestekpostnummer"
             },
@@ -16679,12 +16701,12 @@
       },
       "Deur.naampad": {
         "title": "Deur.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Deur.naam": {
         "title": "Deur.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Deur.notitie": {
@@ -16705,12 +16727,12 @@
       },
       "Deur.bestekpostnummer": {
         "title": "Deur.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Deur.datumOprichtingObject": {
         "title": "Deur.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16731,7 +16753,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Deur)",
-            "pattern": "^Deur$"
+            "pattern": "^Deur$",
+            "default": "Deur"
           },
           "ophangconstructie": {
             "$ref": "#/components/schemas/Bestandsbijlage"
@@ -16799,7 +16822,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Deur.bestekpostnummer"
             },
@@ -16851,12 +16874,12 @@
       },
       "Verwarmingslint.naampad": {
         "title": "Verwarmingslint.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Verwarmingslint.naam": {
         "title": "Verwarmingslint.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Verwarmingslint.notitie": {
@@ -16877,12 +16900,12 @@
       },
       "Verwarmingslint.bestekpostnummer": {
         "title": "Verwarmingslint.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Verwarmingslint.datumOprichtingObject": {
         "title": "Verwarmingslint.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -16903,7 +16926,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Verwarmingslint)",
-            "pattern": "^Verwarmingslint$"
+            "pattern": "^Verwarmingslint$",
+            "default": "Verwarmingslint"
           },
           "vermogen": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
@@ -16933,7 +16957,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Verwarmingslint.bestekpostnummer"
             },
@@ -16990,12 +17014,12 @@
       },
       "Verwarmingselement.bestekpostnummer": {
         "title": "Verwarmingselement.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Verwarmingselement.datumOprichtingObject": {
         "title": "Verwarmingselement.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -17016,7 +17040,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Verwarmingselement)",
-            "pattern": "^Verwarmingselement$"
+            "pattern": "^Verwarmingselement$",
+            "default": "Verwarmingselement"
           },
           "vermogen": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
@@ -17046,7 +17071,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Verwarmingselement.bestekpostnummer"
             },
@@ -17087,7 +17112,7 @@
       },
       "IPv4-Adres.waarde": {
         "title": "IPv4-Adres.waarde",
-        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bv. 91.198.174.232",
+        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232",
         "type": "string"
       },
       "IPv4-Adres": {
@@ -17102,7 +17127,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse IPv4-Adres)",
-            "pattern": "^IPv4-Adres$"
+            "pattern": "^IPv4-Adres$",
+            "default": "IPv4-Adres"
           },
           "waarde": {
             "$ref": "#/components/schemas/IPv4-Adres.waarde"
@@ -17121,7 +17147,7 @@
       },
       "KwantitatieveWaardeInAantalJaar.standaardEenheid": {
         "title": "KwantitatieveWaardeInAantalJaar.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in jaar. \"a\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in jaar. Eenheid \"a\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17147,7 +17173,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInAantalJaar)",
-            "pattern": "^KwantitatieveWaardeInAantalJaar$"
+            "pattern": "^KwantitatieveWaardeInAantalJaar$",
+            "default": "KwantitatieveWaardeInAantalJaar"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInAantalJaar.waarde"
@@ -17191,7 +17218,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bestandsbijlage)",
-            "pattern": "^Bestandsbijlage$"
+            "pattern": "^Bestandsbijlage$",
+            "default": "Bestandsbijlage"
           },
           "uri": {
             "$ref": "#/components/schemas/Bestandsbijlage.uri"
@@ -17230,7 +17258,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AfmetingBxlxhInMillimeter)",
-            "pattern": "^AfmetingBxlxhInMillimeter$"
+            "pattern": "^AfmetingBxlxhInMillimeter$",
+            "default": "AfmetingBxlxhInMillimeter"
           },
           "breedte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter"
@@ -17256,7 +17285,7 @@
       },
       "Adres.huisnummer": {
         "title": "Adres.huisnummer",
-        "description": "Een nummer dat door de gemeente aan bv. een huis wordt toegekend.",
+        "description": "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend.",
         "type": "string"
       },
       "Adres.bus": {
@@ -17281,7 +17310,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Adres)",
-            "pattern": "^Adres$"
+            "pattern": "^Adres$",
+            "default": "Adres"
           },
           "straatnaam": {
             "$ref": "#/components/schemas/Adres.straatnaam"
@@ -17334,7 +17364,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Identificator)",
-            "pattern": "^Identificator$"
+            "pattern": "^Identificator$",
+            "default": "Identificator"
           },
           "identificator": {
             "$ref": "#/components/schemas/Identificator.identificator"
@@ -17357,7 +17388,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17383,7 +17414,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMaand)",
-            "pattern": "^KwantitatieveWaardeInMaand$"
+            "pattern": "^KwantitatieveWaardeInMaand$",
+            "default": "KwantitatieveWaardeInMaand"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMaand.waarde"
@@ -17427,7 +17459,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AssetVersie)",
-            "pattern": "^AssetVersie$"
+            "pattern": "^AssetVersie$",
+            "default": "AssetVersie"
           },
           "versienummer": {
             "$ref": "#/components/schemas/AssetVersie.versienummer"
@@ -17463,7 +17496,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Tekstblok)",
-            "pattern": "^Tekstblok$"
+            "pattern": "^Tekstblok$",
+            "default": "Tekstblok"
           },
           "waarde": {
             "$ref": "#/components/schemas/Tekstblok.waarde"
@@ -17486,7 +17520,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AfmetingBxhInMeter)",
-            "pattern": "^AfmetingBxhInMeter$"
+            "pattern": "^AfmetingBxhInMeter$",
+            "default": "AfmetingBxhInMeter"
           },
           "breedte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
@@ -17503,7 +17538,7 @@
       },
       "KwantitatieveWaardeInMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. \"m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. Eenheid \"m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17535,7 +17570,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMeter)",
-            "pattern": "^KwantitatieveWaardeInMeter$"
+            "pattern": "^KwantitatieveWaardeInMeter$",
+            "default": "KwantitatieveWaardeInMeter"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter.standaardEenheid"
@@ -17558,7 +17594,7 @@
       },
       "KwantitatieveWaardeInMillimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMillimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. \"mm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. Eenheid \"mm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17584,7 +17620,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMillimeter)",
-            "pattern": "^KwantitatieveWaardeInMillimeter$"
+            "pattern": "^KwantitatieveWaardeInMillimeter$",
+            "default": "KwantitatieveWaardeInMillimeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter.waarde"
@@ -17607,7 +17644,7 @@
       },
       "KwantitatieveWaardeInWatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInWatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. \"W\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. Eenheid \"W\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17633,7 +17670,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInWatt)",
-            "pattern": "^KwantitatieveWaardeInWatt$"
+            "pattern": "^KwantitatieveWaardeInWatt$",
+            "default": "KwantitatieveWaardeInWatt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt.waarde"
@@ -17656,7 +17694,7 @@
       },
       "KwantitatieveWaardeInAmpèRe.standaardEenheid": {
         "title": "KwantitatieveWaardeInAmpèRe.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. \"A\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. Eenheid \"A\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17682,7 +17720,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInAmpèRe)",
-            "pattern": "^KwantitatieveWaardeInAmpèRe$"
+            "pattern": "^KwantitatieveWaardeInAmpèRe$",
+            "default": "KwantitatieveWaardeInAmpèRe"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe.waarde"
@@ -17705,7 +17744,7 @@
       },
       "KwantitatieveWaardeInSeconde.standaardEenheid": {
         "title": "KwantitatieveWaardeInSeconde.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in seconde. \"s\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in seconde. Eenheid \"s\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17731,7 +17770,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInSeconde)",
-            "pattern": "^KwantitatieveWaardeInSeconde$"
+            "pattern": "^KwantitatieveWaardeInSeconde$",
+            "default": "KwantitatieveWaardeInSeconde"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInSeconde.waarde"
@@ -17748,7 +17788,7 @@
       },
       "KwantitatieveWaardeInKubiekeMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInKubiekeMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter. \"m3\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter. Eenheid \"m3\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17780,7 +17820,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInKubiekeMeter)",
-            "pattern": "^KwantitatieveWaardeInKubiekeMeter$"
+            "pattern": "^KwantitatieveWaardeInKubiekeMeter$",
+            "default": "KwantitatieveWaardeInKubiekeMeter"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInKubiekeMeter.standaardEenheid"
@@ -17803,7 +17844,7 @@
       },
       "KwantitatieveWaardeInInch.standaardEenheid": {
         "title": "KwantitatieveWaardeInInch.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem). \"[in_i]\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem). Eenheid \"[in_i]\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17829,7 +17870,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInInch)",
-            "pattern": "^KwantitatieveWaardeInInch$"
+            "pattern": "^KwantitatieveWaardeInInch$",
+            "default": "KwantitatieveWaardeInInch"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInInch.waarde"
@@ -17852,7 +17894,7 @@
       },
       "KwantitatieveWaardeInCentimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInCentimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. \"cm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. Eenheid \"cm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17878,7 +17920,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInCentimeter)",
-            "pattern": "^KwantitatieveWaardeInCentimeter$"
+            "pattern": "^KwantitatieveWaardeInCentimeter$",
+            "default": "KwantitatieveWaardeInCentimeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInCentimeter.waarde"
@@ -17901,7 +17944,7 @@
       },
       "KwantitatieveWaardeInVolt.standaardEenheid": {
         "title": "KwantitatieveWaardeInVolt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. \"V\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. Eenheid \"V\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17927,7 +17970,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInVolt)",
-            "pattern": "^KwantitatieveWaardeInVolt$"
+            "pattern": "^KwantitatieveWaardeInVolt$",
+            "default": "KwantitatieveWaardeInVolt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVolt.waarde"
@@ -17950,7 +17994,7 @@
       },
       "KwantitatieveWaardeInUur.standaardEenheid": {
         "title": "KwantitatieveWaardeInUur.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in uur. \"h\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in uur. Eenheid \"h\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -17976,7 +18020,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInUur)",
-            "pattern": "^KwantitatieveWaardeInUur$"
+            "pattern": "^KwantitatieveWaardeInUur$",
+            "default": "KwantitatieveWaardeInUur"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInUur.waarde"
@@ -17993,7 +18038,7 @@
       },
       "KwantitatieveWaardeInKubiekeMeterPerSeconde.standaardEenheid": {
         "title": "KwantitatieveWaardeInKubiekeMeterPerSeconde.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde. \"m3/s\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde. Eenheid \"m3/s\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -18025,7 +18070,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInKubiekeMeterPerSeconde)",
-            "pattern": "^KwantitatieveWaardeInKubiekeMeterPerSeconde$"
+            "pattern": "^KwantitatieveWaardeInKubiekeMeterPerSeconde$",
+            "default": "KwantitatieveWaardeInKubiekeMeterPerSeconde"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInKubiekeMeterPerSeconde.standaardEenheid"
@@ -18048,7 +18094,7 @@
       },
       "KwantitatieveWaardeInMinuten.standaardEenheid": {
         "title": "KwantitatieveWaardeInMinuten.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in minuten. \"min\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in minuten. Eenheid \"min\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -18074,7 +18120,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMinuten)",
-            "pattern": "^KwantitatieveWaardeInMinuten$"
+            "pattern": "^KwantitatieveWaardeInMinuten$",
+            "default": "KwantitatieveWaardeInMinuten"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMinuten.waarde"

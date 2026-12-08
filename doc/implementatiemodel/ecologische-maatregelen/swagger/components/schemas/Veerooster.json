@@ -10,10 +10,41 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Veerooster)",
-      "pattern": "^Veerooster$"
+      "pattern": "^Veerooster$",
+      "default": "Veerooster"
     },
     "breedte": {
       "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
+    },
+    "sluitAanOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel. Lijst van ComplexeGeleiding items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Ecoraster"
+          },
+          {
+            "$ref": "#/components/schemas/Veerooster"
+          },
+          {
+            "$ref": "#/components/schemas/Terugkeer"
+          },
+          {
+            "$ref": "#/components/schemas/EcoPoort"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Ecoraster": "#/components/schemas/Ecoraster",
+            "Veerooster": "#/components/schemas/Veerooster",
+            "Terugkeer": "#/components/schemas/Terugkeer",
+            "EcoPoort": "#/components/schemas/EcoPoort"
+          }
+        }
+      },
+      "minItems": 1
     },
     "asset-Id": {
       "$ref": "#/components/schemas/Identificator"
@@ -34,7 +65,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Veerooster.bestekpostnummer"
       },

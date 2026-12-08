@@ -10,12 +10,13 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Aswegerput)",
-      "pattern": "^Aswegerput$"
+      "pattern": "^Aswegerput$",
+      "default": "Aswegerput"
     },
     "afmetingGrondvlak": {
       "$ref": "#/components/schemas/AfmetingBxlInCentimeter"
     },
-    "asset-Id": {
+    "assetId": {
       "$ref": "#/components/schemas/Identificator"
     },
     "notitie": {
@@ -23,7 +24,7 @@
     },
     "standaardbestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. . Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Aswegerput.standaardbestekpostnummer"
       },
@@ -34,7 +35,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Aswegerput.bestekpostnummer"
       },
@@ -49,10 +50,10 @@
     "isActief": {
       "$ref": "#/components/schemas/Aswegerput.isActief"
     },
-    "aIM-Toestand": {
+    "aIMToestand": {
       "$ref": "#/components/schemas/AIMToestand"
     },
-    "asset-Versie": {
+    "assetVersie": {
       "$ref": "#/components/schemas/AssetVersie"
     },
     "maaiveldpeil": {
@@ -69,7 +70,7 @@
     },
     "technischeFiche": {
       "type": "array",
-      "description": "De technische fiche van de put. . Lijst van Bestandsbijlage items.",
+      "description": "De technische fiche van de put. Lijst van Bestandsbijlage items.",
       "items": {
         "$ref": "#/components/schemas/Bestandsbijlage"
       },
@@ -79,7 +80,7 @@
   "required": [
     "@type",
     "afmetingGrondvlak",
-    "asset-Id",
+    "assetId",
     "notitie",
     "standaardbestekpostnummer",
     "typeURI",
@@ -87,8 +88,8 @@
     "theoretischeLevensduur",
     "datumOprichtingObject",
     "isActief",
-    "aIM-Toestand",
-    "asset-Versie",
+    "aIMToestand",
+    "assetVersie",
     "maaiveldpeil",
     "toestandPut",
     "adres",

@@ -3689,7 +3689,7 @@
     },
     "/id/Bevestiging/{id}": {
       "get": {
-        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "operationId": "BevestigingGET",
         "parameters": [
           {
@@ -5491,6 +5491,306 @@
         }
       }
     },
+    "/id/Spanningsomvormer/{id}": {
+      "get": {
+        "summary": "Een apparaat dat de invoerspanning kan omvormen om een andere uitvoerspanning te bekomen. Typisch is dit type apparaat ook in staat om de frequentie van de elektriciteit te veranderen. Het kan dus gelijkspanning omvormen naar wisselspanning (alternator of wisselrichter), wisselspanning naar wisselspanning van een andere frequentie, of wisselspanning naar gelijkspanning (gelijkrichter).",
+        "operationId": "SpanningsomvormerGET",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Identificator van een Spanningsomvormer object.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Spanningsomvormer object gevonden.",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Spanningsomvormer"
+                }
+              }
+            },
+            "links": {
+              "Spanningsomvormer.merk": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.merk/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `MerknamenSpanningsomvormers` op te halen."
+              },
+              "Spanningsomvormer.modelnaam": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.modelnaam/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ModelnamenSpanningsomvormers` op te halen."
+              },
+              "Spanningsomvormer.ingangsspanning": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsspanning/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
+              },
+              "Spanningsomvormer.technischeFiche": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.technischeFiche/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Bestandsbijlage` op te halen."
+              },
+              "Spanningsomvormer.ingangsstroom": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsstroom/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
+              },
+              "Spanningsomvormer.uitgangsspanning": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsspanning/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
+              },
+              "Spanningsomvormer.ingangsfrequentie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.ingangsfrequentie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
+              },
+              "Spanningsomvormer.uitgangsstroom": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsstroom/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
+              },
+              "Spanningsomvormer.uitgangsfrequentie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.uitgangsfrequentie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
+              },
+              "Spanningsomvormer.vermogen": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.vermogen/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInKilowatt` op te halen."
+              },
+              "Spanningsomvormer.asset-Id": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.asset-Id/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
+              },
+              "Spanningsomvormer.theoretischeLevensduur": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.theoretischeLevensduur/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInMaand` op te halen."
+              },
+              "Spanningsomvormer.aIM-Toestand": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.aIM-Toestand/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AIMToestand` op te halen."
+              },
+              "Spanningsomvormer.asset-Versie": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "id": "$response.body#/Spanningsomvormer.asset-Versie/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid data supplied.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid authorization.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "403": {
+            "description": "Authentication failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "412": {
+            "description": "Pre-condition failed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "500": {
+            "description": "Unexpected Server Error.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "502": {
+            "description": "Bad Gateway.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          },
+          "504": {
+            "description": "Gateway Timeout.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problemdetail"
+                }
+              }
+            },
+            "links": {
+              "Problemdetail.type": {
+                "operationId": "SpanningsomvormerGET",
+                "parameters": {
+                  "type": "$response.body#/type"
+                },
+                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
+              }
+            }
+          }
+        }
+      }
+    },
     "/id/BatterijModelnaam/{id}": {
       "get": {
         "summary": "De modelnaam van de batterij.",
@@ -6693,7 +6993,7 @@
     },
     "/id/UPS/{id}": {
       "get": {
-        "summary": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren",
+        "summary": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren.",
         "operationId": "UPSGET",
         "parameters": [
           {
@@ -6960,306 +7260,6 @@
             "links": {
               "Problemdetail.type": {
                 "operationId": "UPSGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          }
-        }
-      }
-    },
-    "/id/Spanningsomvormer/{id}": {
-      "get": {
-        "summary": "Een apparaat dat de invoerspanning kan omvormen om een andere uitvoerspanning te bekomen. Typisch is dit type apparaat ook in staat om de frequentie van de elektriciteit te veranderen. Het kan dus gelijkspanning omvormen naar wisselspanning (alternator of wisselrichter), wisselspanning naar wisselspanning van een andere frequentie, of wisselspanning naar gelijkspanning (gelijkrichter).",
-        "operationId": "SpanningsomvormerGET",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "description": "Identificator van een Spanningsomvormer object.",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Spanningsomvormer object gevonden.",
-            "content": {
-              "application/ld+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Spanningsomvormer"
-                }
-              }
-            },
-            "links": {
-              "Spanningsomvormer.merk": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.merk/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `MerknamenSpanningsomvormers` op te halen."
-              },
-              "Spanningsomvormer.modelnaam": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.modelnaam/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ModelnamenSpanningsomvormers` op te halen."
-              },
-              "Spanningsomvormer.ingangsspanning": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsspanning/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
-              },
-              "Spanningsomvormer.technischeFiche": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.technischeFiche/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Bestandsbijlage` op te halen."
-              },
-              "Spanningsomvormer.ingangsstroom": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsstroom/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
-              },
-              "Spanningsomvormer.uitgangsspanning": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsspanning/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInVolt` op te halen."
-              },
-              "Spanningsomvormer.ingangsfrequentie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.ingangsfrequentie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
-              },
-              "Spanningsomvormer.uitgangsstroom": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsstroom/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInAmpèRe` op te halen."
-              },
-              "Spanningsomvormer.uitgangsfrequentie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.uitgangsfrequentie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInHerz` op te halen."
-              },
-              "Spanningsomvormer.vermogen": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.vermogen/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInKilowatt` op te halen."
-              },
-              "Spanningsomvormer.asset-Id": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.asset-Id/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Identificator` op te halen."
-              },
-              "Spanningsomvormer.theoretischeLevensduur": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.theoretischeLevensduur/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `KwantitatieveWaardeInMaand` op te halen."
-              },
-              "Spanningsomvormer.aIM-Toestand": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.aIM-Toestand/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AIMToestand` op te halen."
-              },
-              "Spanningsomvormer.asset-Versie": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "id": "$response.body#/Spanningsomvormer.asset-Versie/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
-              }
-            }
-          },
-          "400": {
-            "description": "Invalid data supplied.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "401": {
-            "description": "Invalid authorization.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "403": {
-            "description": "Authentication failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "404": {
-            "description": "Resource not found.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "412": {
-            "description": "Pre-condition failed.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "500": {
-            "description": "Unexpected Server Error.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "502": {
-            "description": "Bad Gateway.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "503": {
-            "description": "Service unavailable.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
-                "parameters": {
-                  "type": "$response.body#/type"
-                },
-                "description": "De waarde van het attribuut `type` kan gebruikt worden om het gerefereerde object van het type `Problemdetail` op te halen."
-              }
-            }
-          },
-          "504": {
-            "description": "Gateway Timeout.",
-            "content": {
-              "application/problem+json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Problemdetail"
-                }
-              }
-            },
-            "links": {
-              "Problemdetail.type": {
-                "operationId": "SpanningsomvormerGET",
                 "parameters": {
                   "type": "$response.body#/type"
                 },
@@ -9209,7 +9209,7 @@
     },
     "/id/Netwerkpoort/{id}": {
       "get": {
-        "summary": "De ingang van het toestel samen met component die erop zit,bv. SFP of XFP.",
+        "summary": "De ingang van het toestel samen met component die erop zit, bijvoorbeeld SFP of XFP.",
         "operationId": "NetwerkpoortGET",
         "parameters": [
           {
@@ -19153,7 +19153,7 @@
     },
     "/id/AfsluitingType/{id}": {
       "get": {
-        "summary": "Het type van een afsluiting",
+        "summary": "Het type van een afsluiting.",
         "operationId": "AfsluitingTypeGET",
         "parameters": [
           {
@@ -23492,7 +23492,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Toegangsprocedure)",
-            "pattern": "^Toegangsprocedure$"
+            "pattern": "^Toegangsprocedure$",
+            "default": "Toegangsprocedure"
           },
           "id": {
             "$ref": "#/components/schemas/Identificator"
@@ -23584,7 +23585,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Sturing)",
-            "pattern": "^Sturing$"
+            "pattern": "^Sturing$",
+            "default": "Sturing"
           }
         },
         "required": [
@@ -23603,7 +23605,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Voedt)",
-            "pattern": "^Voedt$"
+            "pattern": "^Voedt$",
+            "default": "Voedt"
           },
           "aansluitspanning": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVolt"
@@ -23630,7 +23633,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse HeeftToegangsprocedure)",
-            "pattern": "^HeeftToegangsprocedure$"
+            "pattern": "^HeeftToegangsprocedure$",
+            "default": "HeeftToegangsprocedure"
           }
         },
         "required": [
@@ -23640,7 +23644,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -23649,7 +23653,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bevestiging)",
-            "pattern": "^Bevestiging$"
+            "pattern": "^Bevestiging$",
+            "default": "Bevestiging"
           }
         },
         "required": [
@@ -23674,12 +23679,12 @@
       },
       "Afsluiting.bestekpostnummer": {
         "title": "Afsluiting.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Afsluiting.datumOprichtingObject": {
         "title": "Afsluiting.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -23700,7 +23705,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Afsluiting)",
-            "pattern": "^Afsluiting$"
+            "pattern": "^Afsluiting$",
+            "default": "Afsluiting"
           },
           "type": {
             "$ref": "#/components/schemas/AfsluitingType"
@@ -23739,7 +23745,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Afsluiting.bestekpostnummer"
             },
@@ -23803,12 +23809,12 @@
       },
       "Contactpunt.naampad": {
         "title": "Contactpunt.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Contactpunt.naam": {
         "title": "Contactpunt.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Contactpunt.notitie": {
@@ -23829,12 +23835,12 @@
       },
       "Contactpunt.bestekpostnummer": {
         "title": "Contactpunt.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Contactpunt.datumOprichtingObject": {
         "title": "Contactpunt.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -23855,7 +23861,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Contactpunt)",
-            "pattern": "^Contactpunt$"
+            "pattern": "^Contactpunt$",
+            "default": "Contactpunt"
           },
           "typeContactpunt": {
             "$ref": "#/components/schemas/ContactpuntType"
@@ -23903,7 +23910,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Contactpunt.bestekpostnummer"
             },
@@ -23950,12 +23957,12 @@
       },
       "Binnenverlichtingstoestel.naampad": {
         "title": "Binnenverlichtingstoestel.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Binnenverlichtingstoestel.naam": {
         "title": "Binnenverlichtingstoestel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Binnenverlichtingstoestel.notitie": {
@@ -23976,12 +23983,12 @@
       },
       "Binnenverlichtingstoestel.bestekpostnummer": {
         "title": "Binnenverlichtingstoestel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Binnenverlichtingstoestel.datumOprichtingObject": {
         "title": "Binnenverlichtingstoestel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24002,7 +24009,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Binnenverlichtingstoestel)",
-            "pattern": "^Binnenverlichtingstoestel$"
+            "pattern": "^Binnenverlichtingstoestel$",
+            "default": "Binnenverlichtingstoestel"
           },
           "soortLamp": {
             "$ref": "#/components/schemas/BinnenverlichtingstoestelSoortLamp"
@@ -24035,7 +24043,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Binnenverlichtingstoestel.bestekpostnummer"
             },
@@ -24082,7 +24090,7 @@
       },
       "Stroomkring.naam": {
         "title": "Stroomkring.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Stroomkring.notitie": {
@@ -24103,12 +24111,12 @@
       },
       "Stroomkring.bestekpostnummer": {
         "title": "Stroomkring.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Stroomkring.datumOprichtingObject": {
         "title": "Stroomkring.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24129,10 +24137,19 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Stroomkring)",
-            "pattern": "^Stroomkring$"
+            "pattern": "^Stroomkring$",
+            "default": "Stroomkring"
           },
           "stroomkringnummer": {
             "$ref": "#/components/schemas/Stroomkring.stroomkringnummer"
+          },
+          "voedt": {
+            "type": "array",
+            "description": "Deze relatie wordt enkel gelegd naar onderdelen die permanent onder spanning staan in normaal bedrijf. Aan deze relatie wordt steeds een richting toegekend van de voedinggever naar de ontvanger. Lijst van Stroomkring items.",
+            "items": {
+              "$ref": "#/components/schemas/Stroomkring"
+            },
+            "minItems": 1
           },
           "naam": {
             "$ref": "#/components/schemas/Stroomkring.naam"
@@ -24156,7 +24173,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Stroomkring.bestekpostnummer"
             },
@@ -24194,162 +24211,6 @@
           "asset-Versie"
         ]
       },
-      "UPS.serienummer": {
-        "title": "UPS.serienummer",
-        "description": "Unieke identificatiecode van het toestel, toegekend door de fabrikant.",
-        "type": "string"
-      },
-      "UPS.naam": {
-        "title": "UPS.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
-        "type": "string"
-      },
-      "UPS.notitie": {
-        "title": "UPS.notitie",
-        "description": "Extra notitie voor het object.",
-        "type": "string"
-      },
-      "UPS.standaardbestekpostnummer": {
-        "title": "UPS.standaardbestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
-        "type": "string"
-      },
-      "UPS.typeURI": {
-        "title": "UPS.typeURI",
-        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
-        "type": "string",
-        "format": "uri"
-      },
-      "UPS.bestekpostnummer": {
-        "title": "UPS.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
-        "type": "string"
-      },
-      "UPS.datumOprichtingObject": {
-        "title": "UPS.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
-        "type": "string",
-        "format": "date"
-      },
-      "UPS.isActief": {
-        "title": "UPS.isActief",
-        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
-        "type": "boolean"
-      },
-      "UPS.naampad": {
-        "title": "UPS.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
-        "type": "string"
-      },
-      "UPS": {
-        "title": "UPS",
-        "type": "object",
-        "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren",
-        "properties": {
-          "@id": {
-            "type": "string",
-            "format": "uri"
-          },
-          "@type": {
-            "type": "string",
-            "description": "Object type (klasse UPS)",
-            "pattern": "^UPS$"
-          },
-          "maxPiekvermogen": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
-          },
-          "autonomie": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInKWh"
-          },
-          "merk": {
-            "$ref": "#/components/schemas/UPSMerk"
-          },
-          "modelnaam": {
-            "$ref": "#/components/schemas/UPSModelnaam"
-          },
-          "serienummer": {
-            "$ref": "#/components/schemas/UPS.serienummer"
-          },
-          "maximaalContinuVermogen": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
-          },
-          "uitgangsstroom": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe"
-          },
-          "uitgangsfrequentie": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInHerz"
-          },
-          "naam": {
-            "$ref": "#/components/schemas/UPS.naam"
-          },
-          "asset-Id": {
-            "$ref": "#/components/schemas/Identificator"
-          },
-          "notitie": {
-            "$ref": "#/components/schemas/UPS.notitie"
-          },
-          "standaardbestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/UPS.standaardbestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "typeURI": {
-            "$ref": "#/components/schemas/UPS.typeURI"
-          },
-          "bestekpostnummer": {
-            "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
-            "items": {
-              "$ref": "#/components/schemas/UPS.bestekpostnummer"
-            },
-            "minItems": 1
-          },
-          "theoretischeLevensduur": {
-            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
-          },
-          "datumOprichtingObject": {
-            "$ref": "#/components/schemas/UPS.datumOprichtingObject"
-          },
-          "isActief": {
-            "$ref": "#/components/schemas/UPS.isActief"
-          },
-          "aIM-Toestand": {
-            "$ref": "#/components/schemas/AIMToestand"
-          },
-          "asset-Versie": {
-            "$ref": "#/components/schemas/AssetVersie"
-          },
-          "naampad": {
-            "$ref": "#/components/schemas/UPS.naampad"
-          }
-        },
-        "required": [
-          "@type",
-          "maxPiekvermogen",
-          "autonomie",
-          "merk",
-          "modelnaam",
-          "serienummer",
-          "maximaalContinuVermogen",
-          "uitgangsstroom",
-          "uitgangsfrequentie",
-          "naam",
-          "asset-Id",
-          "notitie",
-          "standaardbestekpostnummer",
-          "typeURI",
-          "bestekpostnummer",
-          "theoretischeLevensduur",
-          "datumOprichtingObject",
-          "isActief",
-          "aIM-Toestand",
-          "asset-Versie",
-          "naampad"
-        ]
-      },
       "Spanningsomvormer.componentnummer": {
         "title": "Spanningsomvormer.componentnummer",
         "description": "Het componentnummer van het elektrische toestel, zoals weergegeven op het schema van het lokale laagspanningsbord. Wordt ook wel onderdeelcode (ODC) genoemd.",
@@ -24362,7 +24223,7 @@
       },
       "Spanningsomvormer.naam": {
         "title": "Spanningsomvormer.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Spanningsomvormer.notitie": {
@@ -24383,12 +24244,12 @@
       },
       "Spanningsomvormer.bestekpostnummer": {
         "title": "Spanningsomvormer.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Spanningsomvormer.datumOprichtingObject": {
         "title": "Spanningsomvormer.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24409,7 +24270,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Spanningsomvormer)",
-            "pattern": "^Spanningsomvormer$"
+            "pattern": "^Spanningsomvormer$",
+            "default": "Spanningsomvormer"
           },
           "merk": {
             "$ref": "#/components/schemas/MerknamenSpanningsomvormers"
@@ -24474,7 +24336,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Spanningsomvormer.bestekpostnummer"
             },
@@ -24523,6 +24385,163 @@
           "asset-Versie"
         ]
       },
+      "UPS.serienummer": {
+        "title": "UPS.serienummer",
+        "description": "Unieke identificatiecode van het toestel, toegekend door de fabrikant.",
+        "type": "string"
+      },
+      "UPS.naam": {
+        "title": "UPS.naam",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "type": "string"
+      },
+      "UPS.notitie": {
+        "title": "UPS.notitie",
+        "description": "Extra notitie voor het object.",
+        "type": "string"
+      },
+      "UPS.standaardbestekpostnummer": {
+        "title": "UPS.standaardbestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G.",
+        "type": "string"
+      },
+      "UPS.typeURI": {
+        "title": "UPS.typeURI",
+        "description": "De URI van het object volgens https://www.w3.org/2001/XMLSchema#anyURI .",
+        "type": "string",
+        "format": "uri"
+      },
+      "UPS.bestekpostnummer": {
+        "title": "UPS.bestekpostnummer",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "type": "string"
+      },
+      "UPS.datumOprichtingObject": {
+        "title": "UPS.datumOprichtingObject",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
+        "type": "string",
+        "format": "date"
+      },
+      "UPS.isActief": {
+        "title": "UPS.isActief",
+        "description": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem.",
+        "type": "boolean"
+      },
+      "UPS.naampad": {
+        "title": "UPS.naampad",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "type": "string"
+      },
+      "UPS": {
+        "title": "UPS",
+        "type": "object",
+        "description": "Toestel (Uninterruptible Power Supply = niet onderbreekbare voeding) voor het leveren van elektrische energie van een vastgelegde kwaliteit, onafhankelijk van de beschikbaarheid van een betrouwbare netspanning. Indien het openbare net niet langer bruikbaar is om als energiebron te fungeren, wordt de energievoorziening overgenomen door de accubatterij. Deze zal gedurende een bepaalde tijd, afhankelijk van de capaciteit, de stroomvoorziening verzorgen. De UPS dient om de (minimale) voeding ononderbroken te verzekeren.",
+        "properties": {
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "@type": {
+            "type": "string",
+            "description": "Object type (klasse UPS)",
+            "pattern": "^UPS$",
+            "default": "UPS"
+          },
+          "maxPiekvermogen": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
+          },
+          "autonomie": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInKWh"
+          },
+          "merk": {
+            "$ref": "#/components/schemas/UPSMerk"
+          },
+          "modelnaam": {
+            "$ref": "#/components/schemas/UPSModelnaam"
+          },
+          "serienummer": {
+            "$ref": "#/components/schemas/UPS.serienummer"
+          },
+          "maximaalContinuVermogen": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
+          },
+          "uitgangsstroom": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe"
+          },
+          "uitgangsfrequentie": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInHerz"
+          },
+          "naam": {
+            "$ref": "#/components/schemas/UPS.naam"
+          },
+          "asset-Id": {
+            "$ref": "#/components/schemas/Identificator"
+          },
+          "notitie": {
+            "$ref": "#/components/schemas/UPS.notitie"
+          },
+          "standaardbestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/UPS.standaardbestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "typeURI": {
+            "$ref": "#/components/schemas/UPS.typeURI"
+          },
+          "bestekpostnummer": {
+            "type": "array",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "items": {
+              "$ref": "#/components/schemas/UPS.bestekpostnummer"
+            },
+            "minItems": 1
+          },
+          "theoretischeLevensduur": {
+            "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+          },
+          "datumOprichtingObject": {
+            "$ref": "#/components/schemas/UPS.datumOprichtingObject"
+          },
+          "isActief": {
+            "$ref": "#/components/schemas/UPS.isActief"
+          },
+          "aIM-Toestand": {
+            "$ref": "#/components/schemas/AIMToestand"
+          },
+          "asset-Versie": {
+            "$ref": "#/components/schemas/AssetVersie"
+          },
+          "naampad": {
+            "$ref": "#/components/schemas/UPS.naampad"
+          }
+        },
+        "required": [
+          "@type",
+          "maxPiekvermogen",
+          "autonomie",
+          "merk",
+          "modelnaam",
+          "serienummer",
+          "maximaalContinuVermogen",
+          "uitgangsstroom",
+          "uitgangsfrequentie",
+          "naam",
+          "asset-Id",
+          "notitie",
+          "standaardbestekpostnummer",
+          "typeURI",
+          "bestekpostnummer",
+          "theoretischeLevensduur",
+          "datumOprichtingObject",
+          "isActief",
+          "aIM-Toestand",
+          "asset-Versie",
+          "naampad"
+        ]
+      },
       "Batterij.fabricatiedatum": {
         "title": "Batterij.fabricatiedatum",
         "description": "De datum waarop de batterij geproduceerd is.",
@@ -24536,7 +24555,7 @@
       },
       "Batterij.naam": {
         "title": "Batterij.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Batterij.notitie": {
@@ -24557,12 +24576,12 @@
       },
       "Batterij.bestekpostnummer": {
         "title": "Batterij.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Batterij.datumOprichtingObject": {
         "title": "Batterij.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24573,7 +24592,7 @@
       },
       "Batterij.naampad": {
         "title": "Batterij.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Batterij": {
@@ -24588,7 +24607,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Batterij)",
-            "pattern": "^Batterij$"
+            "pattern": "^Batterij$",
+            "default": "Batterij"
           },
           "merk": {
             "$ref": "#/components/schemas/BatterijMerk"
@@ -24636,7 +24656,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Batterij.bestekpostnummer"
             },
@@ -24693,12 +24713,12 @@
       },
       "Rack.naampad": {
         "title": "Rack.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Rack.naam": {
         "title": "Rack.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Rack.notitie": {
@@ -24719,12 +24739,12 @@
       },
       "Rack.bestekpostnummer": {
         "title": "Rack.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Rack.datumOprichtingObject": {
         "title": "Rack.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24745,7 +24765,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Rack)",
-            "pattern": "^Rack$"
+            "pattern": "^Rack$",
+            "default": "Rack"
           },
           "modelnaam": {
             "$ref": "#/components/schemas/RackModelnaam"
@@ -24790,7 +24811,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Rack.bestekpostnummer"
             },
@@ -24857,7 +24878,7 @@
       },
       "Netwerkpoort.naam": {
         "title": "Netwerkpoort.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Netwerkpoort.notitie": {
@@ -24878,12 +24899,12 @@
       },
       "Netwerkpoort.bestekpostnummer": {
         "title": "Netwerkpoort.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Netwerkpoort.datumOprichtingObject": {
         "title": "Netwerkpoort.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -24895,7 +24916,7 @@
       "Netwerkpoort": {
         "title": "Netwerkpoort",
         "type": "object",
-        "description": "De ingang van het toestel samen met component die erop zit,bv. SFP of XFP.",
+        "description": "De ingang van het toestel samen met component die erop zit, bijvoorbeeld SFP of XFP.",
         "properties": {
           "@id": {
             "type": "string",
@@ -24904,7 +24925,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Netwerkpoort)",
-            "pattern": "^Netwerkpoort$"
+            "pattern": "^Netwerkpoort$",
+            "default": "Netwerkpoort"
           },
           "config": {
             "$ref": "#/components/schemas/NetwerkpoortConfiguratie"
@@ -24955,7 +24977,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Netwerkpoort.bestekpostnummer"
             },
@@ -25003,7 +25025,7 @@
       },
       "ToegangscontrollerUitbreidingsmodule.naam": {
         "title": "ToegangscontrollerUitbreidingsmodule.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "ToegangscontrollerUitbreidingsmodule.notitie": {
@@ -25024,12 +25046,12 @@
       },
       "ToegangscontrollerUitbreidingsmodule.bestekpostnummer": {
         "title": "ToegangscontrollerUitbreidingsmodule.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "ToegangscontrollerUitbreidingsmodule.datumOprichtingObject": {
         "title": "ToegangscontrollerUitbreidingsmodule.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25050,7 +25072,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse ToegangscontrollerUitbreidingsmodule)",
-            "pattern": "^ToegangscontrollerUitbreidingsmodule$"
+            "pattern": "^ToegangscontrollerUitbreidingsmodule$",
+            "default": "ToegangscontrollerUitbreidingsmodule"
           },
           "merk": {
             "$ref": "#/components/schemas/TGCUitbreidingsmoduleMerk"
@@ -25083,7 +25106,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/ToegangscontrollerUitbreidingsmodule.bestekpostnummer"
             },
@@ -25130,7 +25153,7 @@
       },
       "Magneetgrendel.naam": {
         "title": "Magneetgrendel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Magneetgrendel.notitie": {
@@ -25151,12 +25174,12 @@
       },
       "Magneetgrendel.bestekpostnummer": {
         "title": "Magneetgrendel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Magneetgrendel.datumOprichtingObject": {
         "title": "Magneetgrendel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25177,7 +25200,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Magneetgrendel)",
-            "pattern": "^Magneetgrendel$"
+            "pattern": "^Magneetgrendel$",
+            "default": "Magneetgrendel"
           },
           "merk": {
             "$ref": "#/components/schemas/MerknamenMagneetgrendels"
@@ -25216,7 +25240,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Magneetgrendel.bestekpostnummer"
             },
@@ -25280,7 +25304,7 @@
       },
       "Toegangscontroller.naam": {
         "title": "Toegangscontroller.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Toegangscontroller.notitie": {
@@ -25301,12 +25325,12 @@
       },
       "Toegangscontroller.bestekpostnummer": {
         "title": "Toegangscontroller.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Toegangscontroller.datumOprichtingObject": {
         "title": "Toegangscontroller.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25317,7 +25341,7 @@
       },
       "Toegangscontroller.naampad": {
         "title": "Toegangscontroller.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Toegangscontroller": {
@@ -25332,7 +25356,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Toegangscontroller)",
-            "pattern": "^Toegangscontroller$"
+            "pattern": "^Toegangscontroller$",
+            "default": "Toegangscontroller"
           },
           "merk": {
             "$ref": "#/components/schemas/ToegangscontrollerMerk"
@@ -25377,7 +25402,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Toegangscontroller.bestekpostnummer"
             },
@@ -25427,7 +25452,7 @@
       },
       "Zelfsluiter.naam": {
         "title": "Zelfsluiter.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Zelfsluiter.notitie": {
@@ -25448,12 +25473,12 @@
       },
       "Zelfsluiter.bestekpostnummer": {
         "title": "Zelfsluiter.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Zelfsluiter.datumOprichtingObject": {
         "title": "Zelfsluiter.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25474,7 +25499,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Zelfsluiter)",
-            "pattern": "^Zelfsluiter$"
+            "pattern": "^Zelfsluiter$",
+            "default": "Zelfsluiter"
           },
           "sluitkracht": {
             "$ref": "#/components/schemas/ZelfsluiterSluitkracht"
@@ -25504,7 +25530,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Zelfsluiter.bestekpostnummer"
             },
@@ -25545,12 +25571,12 @@
       },
       "Toegangspoort.naampad": {
         "title": "Toegangspoort.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Toegangspoort.naam": {
         "title": "Toegangspoort.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Toegangspoort.notitie": {
@@ -25571,12 +25597,12 @@
       },
       "Toegangspoort.bestekpostnummer": {
         "title": "Toegangspoort.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Toegangspoort.datumOprichtingObject": {
         "title": "Toegangspoort.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25597,7 +25623,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Toegangspoort)",
-            "pattern": "^Toegangspoort$"
+            "pattern": "^Toegangspoort$",
+            "default": "Toegangspoort"
           },
           "type": {
             "$ref": "#/components/schemas/ToegangspoortType"
@@ -25639,7 +25666,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Toegangspoort.bestekpostnummer"
             },
@@ -25704,7 +25731,7 @@
       },
       "Slot.naam": {
         "title": "Slot.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Slot.notitie": {
@@ -25725,12 +25752,12 @@
       },
       "Slot.bestekpostnummer": {
         "title": "Slot.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Slot.datumOprichtingObject": {
         "title": "Slot.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25751,7 +25778,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Slot)",
-            "pattern": "^Slot$"
+            "pattern": "^Slot$",
+            "default": "Slot"
           },
           "faalmodus": {
             "$ref": "#/components/schemas/AlgemeenFaalmodusType"
@@ -25811,7 +25839,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Slot.bestekpostnummer"
             },
@@ -25867,7 +25895,7 @@
       },
       "Slotcilinder.naam": {
         "title": "Slotcilinder.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Slotcilinder.notitie": {
@@ -25888,12 +25916,12 @@
       },
       "Slotcilinder.bestekpostnummer": {
         "title": "Slotcilinder.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Slotcilinder.datumOprichtingObject": {
         "title": "Slotcilinder.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -25914,7 +25942,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Slotcilinder)",
-            "pattern": "^Slotcilinder$"
+            "pattern": "^Slotcilinder$",
+            "default": "Slotcilinder"
           },
           "merk": {
             "$ref": "#/components/schemas/MerknamenSlotcilinders"
@@ -25956,7 +25985,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Slotcilinder.bestekpostnummer"
             },
@@ -26006,7 +26035,7 @@
       },
       "IntercomToestel.dNSNaam": {
         "title": "IntercomToestel.dNSNaam",
-        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bv. 120c8-ar1.belfa.be.",
+        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bijvoorbeeld 120c8-ar1.belfa.be.",
         "type": "string"
       },
       "IntercomToestel.oproepnummer": {
@@ -26026,12 +26055,12 @@
       },
       "IntercomToestel.naampad": {
         "title": "IntercomToestel.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "IntercomToestel.naam": {
         "title": "IntercomToestel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "IntercomToestel.notitie": {
@@ -26052,12 +26081,12 @@
       },
       "IntercomToestel.bestekpostnummer": {
         "title": "IntercomToestel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "IntercomToestel.datumOprichtingObject": {
         "title": "IntercomToestel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26078,7 +26107,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse IntercomToestel)",
-            "pattern": "^IntercomToestel$"
+            "pattern": "^IntercomToestel$",
+            "default": "IntercomToestel"
           },
           "iP-Adres": {
             "$ref": "#/components/schemas/IPv4-Adres"
@@ -26138,7 +26168,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/IntercomToestel.bestekpostnummer"
             },
@@ -26194,12 +26224,12 @@
       },
       "Deur.naampad": {
         "title": "Deur.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Deur.naam": {
         "title": "Deur.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Deur.notitie": {
@@ -26220,12 +26250,12 @@
       },
       "Deur.bestekpostnummer": {
         "title": "Deur.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Deur.datumOprichtingObject": {
         "title": "Deur.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26246,7 +26276,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Deur)",
-            "pattern": "^Deur$"
+            "pattern": "^Deur$",
+            "default": "Deur"
           },
           "ophangconstructie": {
             "$ref": "#/components/schemas/Bestandsbijlage"
@@ -26314,7 +26345,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Deur.bestekpostnummer"
             },
@@ -26407,12 +26438,12 @@
       },
       "Badgelezer.naampad": {
         "title": "Badgelezer.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Badgelezer.naam": {
         "title": "Badgelezer.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Badgelezer.notitie": {
@@ -26433,12 +26464,12 @@
       },
       "Badgelezer.bestekpostnummer": {
         "title": "Badgelezer.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Badgelezer.datumOprichtingObject": {
         "title": "Badgelezer.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26459,7 +26490,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Badgelezer)",
-            "pattern": "^Badgelezer$"
+            "pattern": "^Badgelezer$",
+            "default": "Badgelezer"
           },
           "heeftCodeklavier": {
             "$ref": "#/components/schemas/Badgelezer.heeftCodeklavier"
@@ -26531,7 +26563,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Badgelezer.bestekpostnummer"
             },
@@ -26601,12 +26633,12 @@
       },
       "ZuilToegangscontrole.naampad": {
         "title": "ZuilToegangscontrole.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "ZuilToegangscontrole.naam": {
         "title": "ZuilToegangscontrole.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "ZuilToegangscontrole.notitie": {
@@ -26627,12 +26659,12 @@
       },
       "ZuilToegangscontrole.bestekpostnummer": {
         "title": "ZuilToegangscontrole.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "ZuilToegangscontrole.datumOprichtingObject": {
         "title": "ZuilToegangscontrole.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26653,7 +26685,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse ZuilToegangscontrole)",
-            "pattern": "^ZuilToegangscontrole$"
+            "pattern": "^ZuilToegangscontrole$",
+            "default": "ZuilToegangscontrole"
           },
           "merk": {
             "$ref": "#/components/schemas/MerknamenZuilenToegangscontrole"
@@ -26701,7 +26734,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/ZuilToegangscontrole.bestekpostnummer"
             },
@@ -26754,7 +26787,7 @@
       },
       "Lockermanagementmodule.naam": {
         "title": "Lockermanagementmodule.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Lockermanagementmodule.notitie": {
@@ -26775,12 +26808,12 @@
       },
       "Lockermanagementmodule.bestekpostnummer": {
         "title": "Lockermanagementmodule.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Lockermanagementmodule.datumOprichtingObject": {
         "title": "Lockermanagementmodule.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26801,7 +26834,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Lockermanagementmodule)",
-            "pattern": "^Lockermanagementmodule$"
+            "pattern": "^Lockermanagementmodule$",
+            "default": "Lockermanagementmodule"
           },
           "merk": {
             "$ref": "#/components/schemas/LockermanagementmoduleMerk"
@@ -26834,7 +26868,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Lockermanagementmodule.bestekpostnummer"
             },
@@ -26886,12 +26920,12 @@
       },
       "Toegangscontrole.naampad": {
         "title": "Toegangscontrole.naampad",
-        "description": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
+        "description": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra). Dient consistent te zijn met de naam.",
         "type": "string"
       },
       "Toegangscontrole.naam": {
         "title": "Toegangscontrole.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Toegangscontrole.notitie": {
@@ -26912,12 +26946,12 @@
       },
       "Toegangscontrole.bestekpostnummer": {
         "title": "Toegangscontrole.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Toegangscontrole.datumOprichtingObject": {
         "title": "Toegangscontrole.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -26938,7 +26972,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Toegangscontrole)",
-            "pattern": "^Toegangscontrole$"
+            "pattern": "^Toegangscontrole$",
+            "default": "Toegangscontrole"
           },
           "heeftBadgelezer": {
             "$ref": "#/components/schemas/Toegangscontrole.heeftBadgelezer"
@@ -26974,7 +27009,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Toegangscontrole.bestekpostnummer"
             },
@@ -27017,17 +27052,17 @@
       },
       "ANPRCamera.heeftFlits": {
         "title": "ANPRCamera.heeftFlits",
-        "description": "Geeft aan of de camera een externe infrarood flits heeft. Klasse uit gebruik sinds versie 2.9.0-RC3",
+        "description": "Geeft aan of de camera een externe infrarood flits heeft. Klasse uit gebruik sinds versie 2.9.0-RC3.",
         "type": "boolean"
       },
       "ANPRCamera.dNSNaam": {
         "title": "ANPRCamera.dNSNaam",
-        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bv. 120c8-ar1.belfa.be. Klasse uit gebruik sinds versie 2.9.0-RC3",
+        "description": "De DNSNaam (ook \"volledige domein naam\" genoemd ) is een unieke naam binnen het Domain Name System (DNS), het naamgevingssysteem waarmee computers, webservers, diensten en toepassing op een unieke manier kunnen worden geïdentificeerd. Deze bevat zowel de hostname en de top level domein naam bijvoorbeeld 120c8-ar1.belfa.be. Klasse uit gebruik sinds versie 2.9.0-RC3",
         "type": "string"
       },
       "ANPRCamera.naam": {
         "title": "ANPRCamera.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "ANPRCamera.notitie": {
@@ -27048,12 +27083,12 @@
       },
       "ANPRCamera.bestekpostnummer": {
         "title": "ANPRCamera.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "ANPRCamera.datumOprichtingObject": {
         "title": "ANPRCamera.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -27074,7 +27109,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse ANPRCamera)",
-            "pattern": "^ANPRCamera$"
+            "pattern": "^ANPRCamera$",
+            "default": "ANPRCamera"
           },
           "modelnaam": {
             "$ref": "#/components/schemas/ANPRModelnaam"
@@ -27122,7 +27158,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/ANPRCamera.bestekpostnummer"
             },
@@ -27169,7 +27205,7 @@
       },
       "IPv4-Adres.waarde": {
         "title": "IPv4-Adres.waarde",
-        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bv. 91.198.174.232",
+        "description": "De string die het IPv4 adres representeert. Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232",
         "type": "string"
       },
       "IPv4-Adres": {
@@ -27184,7 +27220,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse IPv4-Adres)",
-            "pattern": "^IPv4-Adres$"
+            "pattern": "^IPv4-Adres$",
+            "default": "IPv4-Adres"
           },
           "waarde": {
             "$ref": "#/components/schemas/IPv4-Adres.waarde"
@@ -27202,7 +27239,7 @@
       },
       "Adres.huisnummer": {
         "title": "Adres.huisnummer",
-        "description": "Een nummer dat door de gemeente aan bv. een huis wordt toegekend.",
+        "description": "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend.",
         "type": "string"
       },
       "Adres.bus": {
@@ -27227,7 +27264,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Adres)",
-            "pattern": "^Adres$"
+            "pattern": "^Adres$",
+            "default": "Adres"
           },
           "straatnaam": {
             "$ref": "#/components/schemas/Adres.straatnaam"
@@ -27287,7 +27325,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bestandsbijlage)",
-            "pattern": "^Bestandsbijlage$"
+            "pattern": "^Bestandsbijlage$",
+            "default": "Bestandsbijlage"
           },
           "uri": {
             "$ref": "#/components/schemas/Bestandsbijlage.uri"
@@ -27336,7 +27375,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Identificator)",
-            "pattern": "^Identificator$"
+            "pattern": "^Identificator$",
+            "default": "Identificator"
           },
           "identificator": {
             "$ref": "#/components/schemas/Identificator.identificator"
@@ -27363,7 +27403,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Toegangstijden)",
-            "pattern": "^Toegangstijden$"
+            "pattern": "^Toegangstijden$",
+            "default": "Toegangstijden"
           },
           "toegangstijden": {
             "$ref": "#/components/schemas/ToegangsprocedureToegangstijden"
@@ -27380,7 +27421,7 @@
       },
       "BijlageToegangsprocedure.websiteURL": {
         "title": "BijlageToegangsprocedure.websiteURL",
-        "description": "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden http://xmlns.com/foaf/0.1/page",
+        "description": "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden. Zie http://xmlns.com/foaf/0.1/page.",
         "type": "string",
         "format": "uri"
       },
@@ -27396,7 +27437,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse BijlageToegangsprocedure)",
-            "pattern": "^BijlageToegangsprocedure$"
+            "pattern": "^BijlageToegangsprocedure$",
+            "default": "BijlageToegangsprocedure"
           },
           "bijlageType": {
             "$ref": "#/components/schemas/BijlagetypeToegangsprocedure"
@@ -27432,7 +27474,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27458,7 +27500,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMaand)",
-            "pattern": "^KwantitatieveWaardeInMaand$"
+            "pattern": "^KwantitatieveWaardeInMaand$",
+            "default": "KwantitatieveWaardeInMaand"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMaand.waarde"
@@ -27502,7 +27545,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AssetVersie)",
-            "pattern": "^AssetVersie$"
+            "pattern": "^AssetVersie$",
+            "default": "AssetVersie"
           },
           "versienummer": {
             "$ref": "#/components/schemas/AssetVersie.versienummer"
@@ -27538,7 +27582,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Tekstblok)",
-            "pattern": "^Tekstblok$"
+            "pattern": "^Tekstblok$",
+            "default": "Tekstblok"
           },
           "waarde": {
             "$ref": "#/components/schemas/Tekstblok.waarde"
@@ -27561,7 +27606,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AfmetingBxhInMillimeter)",
-            "pattern": "^AfmetingBxhInMillimeter$"
+            "pattern": "^AfmetingBxhInMillimeter$",
+            "default": "AfmetingBxhInMillimeter"
           },
           "breedte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter"
@@ -27584,7 +27630,7 @@
       },
       "KwantitatieveWaardeInMillimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMillimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. \"mm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter. Eenheid \"mm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27610,7 +27656,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMillimeter)",
-            "pattern": "^KwantitatieveWaardeInMillimeter$"
+            "pattern": "^KwantitatieveWaardeInMillimeter$",
+            "default": "KwantitatieveWaardeInMillimeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter.waarde"
@@ -27637,7 +27684,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AfmetingBxhInMeter)",
-            "pattern": "^AfmetingBxhInMeter$"
+            "pattern": "^AfmetingBxhInMeter$",
+            "default": "AfmetingBxhInMeter"
           },
           "breedte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
@@ -27654,7 +27702,7 @@
       },
       "KwantitatieveWaardeInMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. \"m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. Eenheid \"m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27686,7 +27734,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMeter)",
-            "pattern": "^KwantitatieveWaardeInMeter$"
+            "pattern": "^KwantitatieveWaardeInMeter$",
+            "default": "KwantitatieveWaardeInMeter"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter.standaardEenheid"
@@ -27709,7 +27758,7 @@
       },
       "KwantitatieveWaardeInWatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInWatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. \"W\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. Eenheid \"W\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27735,7 +27784,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInWatt)",
-            "pattern": "^KwantitatieveWaardeInWatt$"
+            "pattern": "^KwantitatieveWaardeInWatt$",
+            "default": "KwantitatieveWaardeInWatt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt.waarde"
@@ -27758,7 +27808,7 @@
       },
       "KwantitatieveWaardeInAmpèRe.standaardEenheid": {
         "title": "KwantitatieveWaardeInAmpèRe.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. \"A\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere. Eenheid \"A\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27784,7 +27834,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInAmpèRe)",
-            "pattern": "^KwantitatieveWaardeInAmpèRe$"
+            "pattern": "^KwantitatieveWaardeInAmpèRe$",
+            "default": "KwantitatieveWaardeInAmpèRe"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInAmpèRe.waarde"
@@ -27807,7 +27858,7 @@
       },
       "KwantitatieveWaardeInSeconde.standaardEenheid": {
         "title": "KwantitatieveWaardeInSeconde.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in seconde. \"s\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in seconde. Eenheid \"s\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27833,7 +27884,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInSeconde)",
-            "pattern": "^KwantitatieveWaardeInSeconde$"
+            "pattern": "^KwantitatieveWaardeInSeconde$",
+            "default": "KwantitatieveWaardeInSeconde"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInSeconde.waarde"
@@ -27856,7 +27908,7 @@
       },
       "KwantitatieveWaardeInAmpereUur.standaardEenheid": {
         "title": "KwantitatieveWaardeInAmpereUur.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur. \"Ah\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur. Eenheid \"Ah\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27882,7 +27934,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInAmpereUur)",
-            "pattern": "^KwantitatieveWaardeInAmpereUur$"
+            "pattern": "^KwantitatieveWaardeInAmpereUur$",
+            "default": "KwantitatieveWaardeInAmpereUur"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInAmpereUur.waarde"
@@ -27905,7 +27958,7 @@
       },
       "KwantitatieveWaardeInCentimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInCentimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. \"cm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. Eenheid \"cm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27931,7 +27984,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInCentimeter)",
-            "pattern": "^KwantitatieveWaardeInCentimeter$"
+            "pattern": "^KwantitatieveWaardeInCentimeter$",
+            "default": "KwantitatieveWaardeInCentimeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInCentimeter.waarde"
@@ -27954,7 +28008,7 @@
       },
       "KwantitatieveWaardeInVolt.standaardEenheid": {
         "title": "KwantitatieveWaardeInVolt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. \"V\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Volt. Eenheid \"V\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -27980,7 +28034,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInVolt)",
-            "pattern": "^KwantitatieveWaardeInVolt$"
+            "pattern": "^KwantitatieveWaardeInVolt$",
+            "default": "KwantitatieveWaardeInVolt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVolt.waarde"
@@ -28003,7 +28058,7 @@
       },
       "KwantitatieveWaardeInUur.standaardEenheid": {
         "title": "KwantitatieveWaardeInUur.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in uur. \"h\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in uur. Eenheid \"h\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -28029,7 +28084,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInUur)",
-            "pattern": "^KwantitatieveWaardeInUur$"
+            "pattern": "^KwantitatieveWaardeInUur$",
+            "default": "KwantitatieveWaardeInUur"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInUur.waarde"
@@ -28052,7 +28108,7 @@
       },
       "KwantitatieveWaardeInKWh.standaardEenheid": {
         "title": "KwantitatieveWaardeInKWh.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur. \"kWh\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur. Eenheid \"kWh\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -28078,7 +28134,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInKWh)",
-            "pattern": "^KwantitatieveWaardeInKWh$"
+            "pattern": "^KwantitatieveWaardeInKWh$",
+            "default": "KwantitatieveWaardeInKWh"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInKWh.waarde"
@@ -28101,7 +28158,7 @@
       },
       "KwantitatieveWaardeInHerz.standaardEenheid": {
         "title": "KwantitatieveWaardeInHerz.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in hertz. \"s\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in hertz. Eenheid \"s\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -28127,7 +28184,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInHerz)",
-            "pattern": "^KwantitatieveWaardeInHerz$"
+            "pattern": "^KwantitatieveWaardeInHerz$",
+            "default": "KwantitatieveWaardeInHerz"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInHerz.waarde"
@@ -28144,7 +28202,7 @@
       },
       "KwantitatieveWaardeInKiloNewtonPerMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInKiloNewtonPerMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton per meter. \"kN/m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton per meter. Eenheid \"kN/m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -28176,7 +28234,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInKiloNewtonPerMeter)",
-            "pattern": "^KwantitatieveWaardeInKiloNewtonPerMeter$"
+            "pattern": "^KwantitatieveWaardeInKiloNewtonPerMeter$",
+            "default": "KwantitatieveWaardeInKiloNewtonPerMeter"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInKiloNewtonPerMeter.standaardEenheid"
@@ -28199,7 +28258,7 @@
       },
       "KwantitatieveWaardeInKilowatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInKilowatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt. \"kW\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt. Eenheid \"kW\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -28225,7 +28284,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInKilowatt)",
-            "pattern": "^KwantitatieveWaardeInKilowatt$"
+            "pattern": "^KwantitatieveWaardeInKilowatt$",
+            "default": "KwantitatieveWaardeInKilowatt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInKilowatt.waarde"
@@ -28252,7 +28312,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse ZelfsluiterSluitkracht)",
-            "pattern": "^ZelfsluiterSluitkracht$"
+            "pattern": "^ZelfsluiterSluitkracht$",
+            "default": "ZelfsluiterSluitkracht"
           },
           "bovengrens": {
             "$ref": "#/components/schemas/ZelfsluiterSluitkrachtnorm"
@@ -28283,7 +28344,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse MaatVanDeSlotcilinder)",
-            "pattern": "^MaatVanDeSlotcilinder$"
+            "pattern": "^MaatVanDeSlotcilinder$",
+            "default": "MaatVanDeSlotcilinder"
           },
           "maatBinnenzijde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter"

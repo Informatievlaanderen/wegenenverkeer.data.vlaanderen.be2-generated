@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Antenne)",
-      "pattern": "^Antenne$"
+      "pattern": "^Antenne$",
+      "default": "Antenne"
     },
     "merk": {
       "$ref": "#/components/schemas/AntenneMerk"
@@ -32,6 +33,14 @@
     },
     "uitvoeringstype": {
       "$ref": "#/components/schemas/AntenneUitvoeringstype"
+    },
+    "sturing": {
+      "type": "array",
+      "description": "Deze relatie geeft aan of er een of andere vorm van dataverkeer is tussen 2 onderdelen. Een wegverlichtingstoestel dat aan staat wordt ook als sturing beschouwd, in dit geval is het een lang ononderbroken elektrisch aan-signaal. Deze relatie heeft geen richting. Lijst van Antenne items.",
+      "items": {
+        "$ref": "#/components/schemas/Antenne"
+      },
+      "minItems": 1
     },
     "naam": {
       "$ref": "#/components/schemas/Antenne.naam"
@@ -55,7 +64,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Antenne.bestekpostnummer"
       },

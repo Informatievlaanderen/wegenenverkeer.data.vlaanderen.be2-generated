@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Aansluitopening)",
-      "pattern": "^Aansluitopening$"
+      "pattern": "^Aansluitopening$",
+      "default": "Aansluitopening"
     },
     "breedte": {
       "$ref": "#/components/schemas/KwantitatieveWaardeInMillimeter"
@@ -29,6 +30,56 @@
       "description": "De technische fiche van een linkend element. Lijst van Bestandsbijlage items.",
       "items": {
         "$ref": "#/components/schemas/Bestandsbijlage"
+      },
+      "minItems": 1
+    },
+    "sluitAanOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel. Lijst van LinkendElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Wervel"
+          },
+          {
+            "$ref": "#/components/schemas/Aansluitopening"
+          },
+          {
+            "$ref": "#/components/schemas/Afsluitkraan"
+          },
+          {
+            "$ref": "#/components/schemas/Aansluitmof"
+          },
+          {
+            "$ref": "#/components/schemas/Afsluiter"
+          },
+          {
+            "$ref": "#/components/schemas/Hulpstuk"
+          },
+          {
+            "$ref": "#/components/schemas/Overstort"
+          },
+          {
+            "$ref": "#/components/schemas/Terugslagklep"
+          },
+          {
+            "$ref": "#/components/schemas/Pomp"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Wervel": "#/components/schemas/Wervel",
+            "Aansluitopening": "#/components/schemas/Aansluitopening",
+            "Afsluitkraan": "#/components/schemas/Afsluitkraan",
+            "Aansluitmof": "#/components/schemas/Aansluitmof",
+            "Afsluiter": "#/components/schemas/Afsluiter",
+            "Hulpstuk": "#/components/schemas/Hulpstuk",
+            "Overstort": "#/components/schemas/Overstort",
+            "Terugslagklep": "#/components/schemas/Terugslagklep",
+            "Pomp": "#/components/schemas/Pomp"
+          }
+        }
       },
       "minItems": 1
     },
@@ -51,7 +102,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Aansluitopening.bestekpostnummer"
       },

@@ -2,449 +2,449 @@
 
 #||# -------------------------------------
 
-2026-11-30T08:08:18.757Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing)
+2026-12-08T15:21:11.806Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing)
 
-2026-11-30T08:08:18.759Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt)
+2026-12-08T15:21:11.808Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt)
 
-2026-11-30T08:08:18.759Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing)
+2026-12-08T15:21:11.808Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing)
 
-2026-11-30T08:08:18.759Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp)
+2026-12-08T15:21:11.808Z info: [ConnectorConverterHandler]: Ignoring hidden connector (OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp)
 
-2026-11-30T08:08:18.762Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.762Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.810Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:Sturing has name "Sturing". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:Voedt has name "Voedt". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.763Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:(Brandleiding -> Persleiding) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:(Brandleiding -> Persleiding) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:(Drukverhogingsgroep -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:(Drukverhogingsgroep -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:OntluchterBrandleiding:(OntluchterBrandleiding -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:OntluchterBrandleiding:(OntluchterBrandleiding -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:Bevestiging has name "Bevestiging". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:(Brandhaspel -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:(Brandhaspel -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:(Hydrant -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:(Hydrant -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding:(StuurklepBrandleiding -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding:(StuurklepBrandleiding -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:(VulpuntBrandweer -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer:(VulpuntBrandweer -> Brandvoorziening) is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.764Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.811Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:SluitAanOp has name "SluitAanOp". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:Omhult is not an association with a source role. Ignoring this connector.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:Omhult is not an association with a source role. Ignoring this connector.
 
-2026-11-30T08:08:18.765Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:Omhult has name "Omhult". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
+2026-12-08T15:21:11.812Z info: Connector OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:Omhult has name "Omhult". but no destination role. Ignoring therefore this connector. If required to be present add a role or cardinality.
 
-2026-11-30T08:08:18.766Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+2026-12-08T15:21:11.813Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-11-30T08:08:18.771Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:KlMateriaalBevestigingsbeugel has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:KlMateriaalBevestigingsbeugel has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.771Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.772Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.772Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.772Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.772Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.817Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Brandvoorziening has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.773Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.818Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.774Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.775Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.819Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.776Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Sturing has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Sturing has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.820Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Voedt has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Voedt has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestiging has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.777Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:SluitAanOp has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:SluitAanOp has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Omhult has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Omhult has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlPersleidingMateriaal has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlPersleidingMateriaal has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.778Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlSDRKlasse has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlSDRKlasse has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlRioleringVorm has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.821Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlRioleringVorm has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:BevestigingGC has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.779Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOKaartModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOKaartModelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIORichting has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIORichting has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOBitSnelheid has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOBitSnelheid has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOKaartMerk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOKaartMerk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOSignaaltype has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlIOSignaaltype has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBrandhaspelModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.822Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBrandhaspelModelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBrandhaspelMerk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBrandhaspelMerk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.780Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:OntluchterBrandleiding has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:OntluchterBrandleiding has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.823Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.781Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:VulpuntBrandweer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlHydrantKoppeling has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlHydrantKoppeling has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBevestigingsbeugelType has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlBevestigingsbeugelType has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlVerwarmingselementModelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlVerwarmingselementModelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlVerwarmingselementMerk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.824Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:KlVerwarmingselementMerk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.782Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.825Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.784Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject:componentnummer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:ElektrischComponentennummerObject:componentnummer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.784Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject:serienummer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.826Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:SerienummerObject:serienummer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.785Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:toestandBuis has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:toestandBuis has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.785Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:isManToegankelijk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:isManToegankelijk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.785Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:vorm has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:vorm has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.785Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:diepteOpwaarts has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.827Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:diepteOpwaarts has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.786Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:bokOpwaarts has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:bokOpwaarts has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.786Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:diepteAfwaarts has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:diepteAfwaarts has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.786Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:bokAfwaarts has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:bokAfwaarts has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.786Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:lengte has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.828Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:lengte has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.786Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:helling has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:helling has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.787Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:breedteBinnenzijde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:breedteBinnenzijde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.787Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:isOpgevuld has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:Buis:isOpgevuld has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.787Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:technischeFiche has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Abstracten:LinkendElement:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.787Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.829Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.788Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.788Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.788Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.788Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.830Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.788Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.789Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.789Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.789Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.789Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.831Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.790Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.790Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.790Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.790Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.790Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.791Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.832Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.791Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.833Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.791Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.833Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.791Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.833Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.791Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.833Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.792Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.833Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.792Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.834Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.792Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.834Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.793Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.793Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.793Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.794Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.835Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.794Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.794Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.795Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.795Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.836Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.795Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.796Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.796Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Voedt:aansluitspanning has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.837Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Voedt:aansluitspanning has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.796Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding:materiaal has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding:materiaal has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.797Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding:sdrKlasse has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Persleiding:sdrKlasse has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.797Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:type has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.838Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:type has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.797Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:isVerzegeld has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:isVerzegeld has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.798Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:heeftVeiligheidsstrip has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:heeftVeiligheidsstrip has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.798Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:materiaalBevestigingsbeugel has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.839Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Bevestigingsbeugel:materiaalBevestigingsbeugel has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.798Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:stroomkringnummer has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Stroomkring:stroomkringnummer has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.798Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:poortadres has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:poortadres has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.799Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:firmwareversie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:firmwareversie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.799Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:merk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:merk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.799Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:richting has already a value for label-nl in language nl, but will be overwritten.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:richting has already a value for label-nl in language nl, but will be overwritten.
 
-2026-11-30T08:08:18.799Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:richting has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.840Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:richting has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.799Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:signaalType has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:signaalType has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:bitsnelheid has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:bitsnelheid has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:technischeFiche has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:IOKaart:modelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:koppeling has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:koppeling has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:diameter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.841Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:diameter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.800Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:heeftEigenAfsluitkraan has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.842Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:heeftEigenAfsluitkraan has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.801Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:heeftIsolatie has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.842Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Hydrant:heeftIsolatie has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.801Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding:heeftLeegloopklep has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.842Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:StuurklepBrandleiding:heeftLeegloopklep has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.801Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:slangLengte has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.842Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:slangLengte has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.801Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:keuringsdatum has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.843Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:keuringsdatum has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.802Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:maximaalVolumedebiet has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.843Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:maximaalVolumedebiet has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.802Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:merk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.843Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:merk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.802Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.843Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:modelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.803Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:buitendiameter has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.843Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandhaspel:buitendiameter has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.803Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:leidingdruk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.844Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:leidingdruk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.803Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:isGeisoleerd has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.844Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Brandleiding:isGeisoleerd has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.803Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:inkomendeDruk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.844Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:inkomendeDruk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.804Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:uitgaandeDruk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.844Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:uitgaandeDruk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.804Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:vermogen has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.844Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Drukverhogingsgroep:vermogen has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:vermogen has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.845Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingslint:vermogen has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:vermogen has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.845Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:vermogen has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.815Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:merk has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.845Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:merk has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.816Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:modelnaam has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.853Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Brandleiding:OSLO-Onderdeel:Verwarmingselement:modelnaam has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.816Z warn: [ConverterHandler]: Entity with path SluitAanOp (target) has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.854Z warn: [ConverterHandler]: Entity with path SluitAanOp (target) has an empty value for tag usageNote-nl.
 
-2026-11-30T08:08:18.817Z warn: [ConverterHandler]: Entity with path SluitAanOp (source) has an empty value for tag usageNote-nl.
+2026-12-08T15:21:11.854Z warn: [ConverterHandler]: Entity with path SluitAanOp (source) has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
 

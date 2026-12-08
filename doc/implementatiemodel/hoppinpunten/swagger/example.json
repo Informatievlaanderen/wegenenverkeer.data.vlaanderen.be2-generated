@@ -414,7 +414,7 @@
     },
     "/id/Bevestiging/{id}": {
       "get": {
-        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "summary": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "operationId": "BevestigingGET",
         "parameters": [
           {
@@ -2701,7 +2701,7 @@
       "Bevestiging": {
         "title": "Bevestiging",
         "type": "object",
-        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals bv. een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bv. een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
+        "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting.",
         "properties": {
           "@id": {
             "type": "string",
@@ -2710,7 +2710,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bevestiging)",
-            "pattern": "^Bevestiging$"
+            "pattern": "^Bevestiging$",
+            "default": "Bevestiging"
           }
         },
         "required": [
@@ -2729,7 +2730,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse LigtOp)",
-            "pattern": "^LigtOp$"
+            "pattern": "^LigtOp$",
+            "default": "LigtOp"
           }
         },
         "required": [
@@ -2738,7 +2740,7 @@
       },
       "Zonnepaneel.naam": {
         "title": "Zonnepaneel.naam",
-        "description": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
+        "description": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt. Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is.",
         "type": "string"
       },
       "Zonnepaneel.notitie": {
@@ -2759,12 +2761,12 @@
       },
       "Zonnepaneel.bestekpostnummer": {
         "title": "Zonnepaneel.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "Zonnepaneel.datumOprichtingObject": {
         "title": "Zonnepaneel.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2785,7 +2787,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Zonnepaneel)",
-            "pattern": "^Zonnepaneel$"
+            "pattern": "^Zonnepaneel$",
+            "default": "Zonnepaneel"
           },
           "vermogen": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt"
@@ -2826,7 +2829,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/Zonnepaneel.bestekpostnummer"
             },
@@ -2895,12 +2898,12 @@
       },
       "AnalogeHoppinzuil.bestekpostnummer": {
         "title": "AnalogeHoppinzuil.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "AnalogeHoppinzuil.datumOprichtingObject": {
         "title": "AnalogeHoppinzuil.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -2921,7 +2924,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AnalogeHoppinzuil)",
-            "pattern": "^AnalogeHoppinzuil$"
+            "pattern": "^AnalogeHoppinzuil$",
+            "default": "AnalogeHoppinzuil"
           },
           "macrokaart": {
             "$ref": "#/components/schemas/Bestandsbijlage"
@@ -2965,7 +2969,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/AnalogeHoppinzuil.bestekpostnummer"
             },
@@ -3035,12 +3039,12 @@
       },
       "DigitaleHoppinzuil.bestekpostnummer": {
         "title": "DigitaleHoppinzuil.bestekpostnummer",
-        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
+        "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek.",
         "type": "string"
       },
       "DigitaleHoppinzuil.datumOprichtingObject": {
         "title": "DigitaleHoppinzuil.datumOprichtingObject",
-        "description": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg.",
+        "description": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg.",
         "type": "string",
         "format": "date"
       },
@@ -3061,7 +3065,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse DigitaleHoppinzuil)",
-            "pattern": "^DigitaleHoppinzuil$"
+            "pattern": "^DigitaleHoppinzuil$",
+            "default": "DigitaleHoppinzuil"
           },
           "schermHoogte": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInCentimeter"
@@ -3099,7 +3104,7 @@
           },
           "bestekpostnummer": {
             "type": "array",
-            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+            "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
             "items": {
               "$ref": "#/components/schemas/DigitaleHoppinzuil.bestekpostnummer"
             },
@@ -3141,7 +3146,7 @@
       },
       "KwantitatieveWaardeInMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. \"m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. Eenheid \"m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3173,7 +3178,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMeter)",
-            "pattern": "^KwantitatieveWaardeInMeter$"
+            "pattern": "^KwantitatieveWaardeInMeter$",
+            "default": "KwantitatieveWaardeInMeter"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeter.standaardEenheid"
@@ -3196,7 +3202,7 @@
       },
       "KwantitatieveWaardeInVierkanteMeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInVierkanteMeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter. \"m2\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter. Eenheid \"m2\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3222,7 +3228,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInVierkanteMeter)",
-            "pattern": "^KwantitatieveWaardeInVierkanteMeter$"
+            "pattern": "^KwantitatieveWaardeInVierkanteMeter$",
+            "default": "KwantitatieveWaardeInVierkanteMeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInVierkanteMeter.waarde"
@@ -3239,7 +3246,7 @@
       },
       "KwantitatieveWaardeInMeterTAW.standaardEenheid": {
         "title": "KwantitatieveWaardeInMeterTAW.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. \"m\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in meter. Eenheid \"m\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3271,7 +3278,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMeterTAW)",
-            "pattern": "^KwantitatieveWaardeInMeterTAW$"
+            "pattern": "^KwantitatieveWaardeInMeterTAW$",
+            "default": "KwantitatieveWaardeInMeterTAW"
           },
           "standaardEenheid": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMeterTAW.standaardEenheid"
@@ -3294,7 +3302,7 @@
       },
       "KwantitatieveWaardeInCentimeter.standaardEenheid": {
         "title": "KwantitatieveWaardeInCentimeter.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. \"cm\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter. Eenheid \"cm\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3320,7 +3328,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInCentimeter)",
-            "pattern": "^KwantitatieveWaardeInCentimeter$"
+            "pattern": "^KwantitatieveWaardeInCentimeter$",
+            "default": "KwantitatieveWaardeInCentimeter"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInCentimeter.waarde"
@@ -3357,7 +3366,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Identificator)",
-            "pattern": "^Identificator$"
+            "pattern": "^Identificator$",
+            "default": "Identificator"
           },
           "identificator": {
             "$ref": "#/components/schemas/Identificator.identificator"
@@ -3380,7 +3390,7 @@
       },
       "KwantitatieveWaardeInMaand.standaardEenheid": {
         "title": "KwantitatieveWaardeInMaand.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. \"mo\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in maand. Eenheid \"mo\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3406,7 +3416,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInMaand)",
-            "pattern": "^KwantitatieveWaardeInMaand$"
+            "pattern": "^KwantitatieveWaardeInMaand$",
+            "default": "KwantitatieveWaardeInMaand"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInMaand.waarde"
@@ -3450,7 +3461,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse AssetVersie)",
-            "pattern": "^AssetVersie$"
+            "pattern": "^AssetVersie$",
+            "default": "AssetVersie"
           },
           "versienummer": {
             "$ref": "#/components/schemas/AssetVersie.versienummer"
@@ -3498,7 +3510,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Bestandsbijlage)",
-            "pattern": "^Bestandsbijlage$"
+            "pattern": "^Bestandsbijlage$",
+            "default": "Bestandsbijlage"
           },
           "uri": {
             "$ref": "#/components/schemas/Bestandsbijlage.uri"
@@ -3542,7 +3555,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse Tekstblok)",
-            "pattern": "^Tekstblok$"
+            "pattern": "^Tekstblok$",
+            "default": "Tekstblok"
           },
           "waarde": {
             "$ref": "#/components/schemas/Tekstblok.waarde"
@@ -3561,7 +3575,7 @@
       },
       "KwantitatieveWaardeInWatt.standaardEenheid": {
         "title": "KwantitatieveWaardeInWatt.standaardEenheid",
-        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. \"W\"^^cdt:ucumunit",
+        "description": "De standaard eenheid bij dit datatype is uitgedrukt in Watt. Eenheid \"W\"^^cdt:ucumunit.",
         "type": "object",
         "properties": {
           "@value": {
@@ -3587,7 +3601,8 @@
           "@type": {
             "type": "string",
             "description": "Object type (klasse KwantitatieveWaardeInWatt)",
-            "pattern": "^KwantitatieveWaardeInWatt$"
+            "pattern": "^KwantitatieveWaardeInWatt$",
+            "default": "KwantitatieveWaardeInWatt"
           },
           "waarde": {
             "$ref": "#/components/schemas/KwantitatieveWaardeInWatt.waarde"

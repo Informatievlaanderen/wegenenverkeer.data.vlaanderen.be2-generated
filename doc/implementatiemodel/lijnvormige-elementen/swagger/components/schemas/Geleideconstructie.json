@@ -10,7 +10,8 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse Geleideconstructie)",
-      "pattern": "^Geleideconstructie$"
+      "pattern": "^Geleideconstructie$",
+      "default": "Geleideconstructie"
     },
     "isVerwijderbaar": {
       "$ref": "#/components/schemas/Geleideconstructie.isVerwijderbaar"
@@ -20,6 +21,28 @@
     },
     "totaleLengte": {
       "$ref": "#/components/schemas/KwantitatieveWaardeInMeter"
+    },
+    "sluitAanOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan hoe 2 onderdelen in horizontale zin elkaar opvolgen. Dit wordt gebruikt om een topologisch netwerk op te bouwen. Enkel in gebruik bij afschermende constructies en riolering/waterlopen. Deze relatie heeft steeds een richting van het opwaartse naar het afwaartse onderdeel. Lijst van AansluitendeConstructie items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Overgangsconstructie"
+          },
+          {
+            "$ref": "#/components/schemas/Geleideconstructie"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Overgangsconstructie": "#/components/schemas/Overgangsconstructie",
+            "Geleideconstructie": "#/components/schemas/Geleideconstructie"
+          }
+        }
+      },
+      "minItems": 1
     },
     "testrapport": {
       "type": "array",
@@ -101,7 +124,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/Geleideconstructie.bestekpostnummer"
       },

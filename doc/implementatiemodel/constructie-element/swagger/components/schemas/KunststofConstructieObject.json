@@ -10,10 +10,111 @@
     "@type": {
       "type": "string",
       "description": "Object type (klasse KunststofConstructieObject)",
-      "pattern": "^KunststofConstructieObject$"
+      "pattern": "^KunststofConstructieObject$",
+      "default": "KunststofConstructieObject"
     },
     "volume": {
       "$ref": "#/components/schemas/KwantitatieveWaardeInKubiekeMeter"
+    },
+    "ligtOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van ConstructieElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/StalenProfiel"
+          },
+          {
+            "$ref": "#/components/schemas/ConstructiefObject"
+          },
+          {
+            "$ref": "#/components/schemas/BetonnenConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Breedplaat"
+          },
+          {
+            "$ref": "#/components/schemas/KunststofConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Druklaag"
+          },
+          {
+            "$ref": "#/components/schemas/StalenConstructie-Object"
+          },
+          {
+            "$ref": "#/components/schemas/HoutenConstructieprofiel"
+          },
+          {
+            "$ref": "#/components/schemas/Metselwerk"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "StalenProfiel": "#/components/schemas/StalenProfiel",
+            "ConstructiefObject": "#/components/schemas/ConstructiefObject",
+            "BetonnenConstructieObject": "#/components/schemas/BetonnenConstructieObject",
+            "Breedplaat": "#/components/schemas/Breedplaat",
+            "KunststofConstructieObject": "#/components/schemas/KunststofConstructieObject",
+            "Druklaag": "#/components/schemas/Druklaag",
+            "StalenConstructie-Object": "#/components/schemas/StalenConstructie-Object",
+            "HoutenConstructieprofiel": "#/components/schemas/HoutenConstructieprofiel",
+            "Metselwerk": "#/components/schemas/Metselwerk"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "bevestiging": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van ConstructieElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/StalenProfiel"
+          },
+          {
+            "$ref": "#/components/schemas/ConstructiefObject"
+          },
+          {
+            "$ref": "#/components/schemas/BetonnenConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Breedplaat"
+          },
+          {
+            "$ref": "#/components/schemas/KunststofConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Druklaag"
+          },
+          {
+            "$ref": "#/components/schemas/StalenConstructie-Object"
+          },
+          {
+            "$ref": "#/components/schemas/HoutenConstructieprofiel"
+          },
+          {
+            "$ref": "#/components/schemas/Metselwerk"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "StalenProfiel": "#/components/schemas/StalenProfiel",
+            "ConstructiefObject": "#/components/schemas/ConstructiefObject",
+            "BetonnenConstructieObject": "#/components/schemas/BetonnenConstructieObject",
+            "Breedplaat": "#/components/schemas/Breedplaat",
+            "KunststofConstructieObject": "#/components/schemas/KunststofConstructieObject",
+            "Druklaag": "#/components/schemas/Druklaag",
+            "StalenConstructie-Object": "#/components/schemas/StalenConstructie-Object",
+            "HoutenConstructieprofiel": "#/components/schemas/HoutenConstructieprofiel",
+            "Metselwerk": "#/components/schemas/Metselwerk"
+          }
+        }
+      },
+      "minItems": 1
     },
     "naam": {
       "$ref": "#/components/schemas/KunststofConstructieObject.naam"
@@ -37,7 +138,7 @@
     },
     "bestekpostnummer": {
       "type": "array",
-      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
       "items": {
         "$ref": "#/components/schemas/KunststofConstructieObject.bestekpostnummer"
       },
