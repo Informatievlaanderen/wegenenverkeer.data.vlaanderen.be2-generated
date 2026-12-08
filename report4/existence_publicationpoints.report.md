@@ -5,7 +5,6 @@
 Directory check
 
 index.html check
-error: missing '/tmp/generated/ns/implementatieelement/index.html'
 error: missing '/tmp/generated/ns/onderdeel/index.html'
 error: missing '/tmp/generated/ns/installatie/index.html'
 error: missing '/tmp/generated/ns/levenscyclus/index.html'
