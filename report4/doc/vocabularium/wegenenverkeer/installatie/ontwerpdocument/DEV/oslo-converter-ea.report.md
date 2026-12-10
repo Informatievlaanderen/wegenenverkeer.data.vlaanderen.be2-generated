@@ -1,2268 +1,3008 @@
-#||# oslo-converter-ea for diagram OSLO-Installatie
+#||# oslo-converter-ea for diagram OSLO-Implementatieelement
+
+
 
 #||# -------------------------------------
 
-2026-12-10T15:57:51.052Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-10T15:57:51.056Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL:OSLO²_Vocabularium). Using fallback URI (http://todo.com/) instead.
 
-2026-12-10T15:57:51.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Weguitrusting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:27.974Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-10T15:57:51.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:27.976Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL:OSLO²_Vocabularium). Using fallback URI (http://todo.com/) instead.
 
-2026-12-10T15:57:51.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BlindePut has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Put has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:InspectieputRiolering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Put has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.128Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlFunctieRioleringsstelsel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Onderbord has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:RetroreflecterendVerkeersbord has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GecombineerdePut has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GroepDwarseMarkeringEnFiguratie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecotunnel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GroepMarkering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureAandachtspunt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecokoker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Verkeersbordopstelling has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTypeBadge has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Signalisatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Verkeersteken has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecoduct has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecovallei has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlWegbermType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMinMaxHoogteSchermelement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Rioleringsstelsel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wegberm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:TerreinDeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecoduiker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:IVSBGroep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:WaterdoorvoerendeDuiker has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Waterweg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:WaterloopRelatie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlWaterloopCategorie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aanvaarbescherming has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeWand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlZijdenType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gewelf has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementSluisStuw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeBalk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementSluisStuw has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementAanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementSluisStuw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementAanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeVakwerkElement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeBrugligger has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hanger has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeWindverband has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeHorizontalePlaat has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Randafwerking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:DetaiplanObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTypeSleutel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HorizontaleConstructieplaat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementSluisStuw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementAanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ExterneNaspanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VakwerkElement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementAanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeHanger has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolom has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementSluisStuw has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElementAanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Windverband has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugligger has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBijlageType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPrimaireVormCombiwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:WaterremmendeFunctie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AxiaalDraagvermogenWand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AxiaalDraagvermogen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Paalmatras has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kabel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlSecundaireVormCombiwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeExterneNaspanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Funderingswand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:OmhullendeInrichting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:WaterremmendeFunctie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AxiaalDraagvermogenWand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Leiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AxiaalDraagvermogen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:StalenFunderingsprofiel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlElectricityAppurtenanceType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:Funderingspaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Grondverbetering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecommunicationsAppurtenanceType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MVPaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:Funderingspaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlElectricitySubthema has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructieElement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:WaterremmendeFunctie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalTussenschotBerlinerwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:SecansTangenspalenwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.137Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kabel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:WaterremmendeFunctie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Berlinerwand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.144Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.145Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlPipeContainerType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gording has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.145Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecomCableMateriaalType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:BalkGK has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gewichtsmuur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.145Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecommunicationsSubthema has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Lmuur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.146Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Soilmixwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.147Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:StalenCaisson has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.147Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VernageldeWand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Grondkeringen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.147Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kesp has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:BalkGK has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koppelbalk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.147Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:BalkGK has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeBerlinerwandTussenschot has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.148Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlCorrosiebelastingscategorie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Verdeelbalk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:BalkGK has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Dukdalf has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.148Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlVormLeuning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokersectie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.148Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcContactinfo has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokercomplex has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.148Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlKrimpvoegvulling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.148Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureToegangstijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorigheidSluisStuw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:DetaiplanObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.149Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonomgevingsklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omroepzone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlBrandwerendeMaatregelen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.149Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlKokerTypeFundering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Telefooncentrale has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.149Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlAfwerkingstypeLeuning has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.149Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMateriaalEnAfwerking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalLeuning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlBouwmethode has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.150Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeOndergrond has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlGebruikersType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.150Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeMateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Oplegrij has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.150Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcBurgerlijkeKlasseBrug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugballast has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.150Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlSchoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeBevestigingLadder has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderlandhoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.151Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlDuurzaamheidsklasseHout has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlGraadVanStatischeBepaaldheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hefportiek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.151Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pyloon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalRandafwerking has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.151Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlWalsmethode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hameistijl has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.151Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingZijdeInMm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeBrugdeel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pijler has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonsterkteklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlOntwerpbelasting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlUitvoeringRandafwerking has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeRandafwerking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VoorzieningNegatieveReactie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeVerbinding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Landhoofd has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trekker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:TechnischDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeDoorsnede has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeTrekker has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlVastTegengewichtMateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balans has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlGebruiksdomein has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hameipoort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balansarm has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInCm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlRegelbaarTegengewichtMateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeBeweegbaarBrugdeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Boog has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Tegengewichtkist has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgWeekdagen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcOpeningsurenSpecificatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlGraadVanBeweegbaarheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Heftoren has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeLandhoofd has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInMm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderpijler has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalDragendeStructuurBrugdeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcOntwerpSchip has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlKerendeKarakterSluis has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:OntwerpwaterstandStreefpeil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omloopriool has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VasteWaterbouwkundigeConstructie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlProfielVastAanslag has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlVWCTypeNivelleringssysteem has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPlaatsingsmethodeTWC has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToeslagmiddelBeton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalLoopvloer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurnis has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgProvincie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:UitsparingSluisdeur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurkamer has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgGemeente has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:UitsparingSluisdeur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurkas has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:UitsparingSluisdeur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlKwaliteitsklasseHout has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:OntwerpwaterstandStreefpeil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlDraagstructuurBWCTWC has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Geleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanvaarbeschermingGeleidewerk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgFaalmodusType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlVWCDroogzetbaarheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bodembescherming has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aanslagbalk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkvloer has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlConstructiestaalsoort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuwhoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Constructiehoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPositieKolk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurloop has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlSterkteklasseHout has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeGeleidewerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DraagstructuurBWCTWC has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcCameraBeeldverwerking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Breekbalk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcTypeBWC has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vloernis has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Fuik has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonmilieuklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluishoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureBijlageType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Constructiehoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeConcept has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalBWCTWC has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteKleurRAL has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalToegangsluik has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeTWC has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlDroogzetbaarheidOmloopriool has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlWijzeGeleiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wrijfbalk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorighedenBrug has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorigheidSluisStuw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:DetaiplanObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Drempel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcDVWtoelaatbareSchipsafemetingen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hulppost has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeGebouwgebruik has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpere has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Luchtkwaliteitsensor has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Slagboom has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInSeconde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HulppostGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ventilatiekanaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gebouwuitrusting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:SlagboomGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Fietstelinstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gebouw has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Behuizing has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Lokaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInOhm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Behuizing has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kokerruimte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeOpslagplaats has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlAardingsInstallatieType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aardingsinstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlAardingAardingsnet has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlAardingAardingsstelsel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Tandheugelmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpereUur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bufferinstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.163Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloAmpere has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelveerhuis has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVoltAmpere has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:TechnischDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Cilindermechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelbewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVolt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Spindelmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegahertz has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MechanischeCilinder has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.164Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Cilindermechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stangenmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInJaar has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Tandkransmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balgmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInProcent has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Bewegingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HijsEnHefwerktuig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.165Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BiFlashInstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInGigabyte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:EMAfbakening has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:EMAfbakening has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInUur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bochtafbakeningsinstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:EMAfbakening has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlTypeMechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Rolgeleiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Oplegmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.166Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCelsius has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Grendelmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Onderrolwagen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKelvin has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:StaalsoortObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMilliAmpere has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Taatsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.167Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Centreermechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bovenrolwagen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:StaalsoortObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkWh has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Glijgeleiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Halsbeugelmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInHerz has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Geleidingsmechanisme has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HoogtebegrenzerInstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.168Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelkoker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kabelgeleiding has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegajoule has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:MeetstationAbstract has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.223Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMeteoFotoBeschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.223Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlLokaalTerreinType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.223Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMeteoFoto has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.223Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.224Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.169Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegaPascal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.224Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.224Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.224Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInmAh has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.224Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.225Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.225Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlZpadType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkVARh has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.225Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPadNetwerkprotectie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.225Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Overbrenging has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.225Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInEuro has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koppeling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPompGroepMerk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInRPM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kokerruimte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:PutRelatie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.170Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.226Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompstation has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPompGroepModelnaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMateriaalVentilatiekanaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.227Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kokerruimte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlPompKamerFunctie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogram has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlKlRadioheruitzendInstallatieModelnaam has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.228Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlRadioheruitzendInstallatieMerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ASTRIDInstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.171Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Flitspaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Flitsgroep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.229Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vluchtgeleiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vluchtroute has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vluchtdeurindicatie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMinuut has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vluchtganginrichting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.230Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:CalamiteitendoorsteekGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BrandblusserGroep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.173Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AbstracteAanvullendeGeometrie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokerafsluiting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ventilatiecluster has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.231Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokerventilatie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:assetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BinnenverlichtingGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BasisverlichtingTunnel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.232Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VersterkingsverlichtingTunnel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:contactgegevens has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlBinnenverlichtingGroepVerlichtGebied has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Tunnelverlichting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:heeftAansluitkastGeintegreerd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:WegverlichtingGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.233Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.234Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.234Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:IpAdresObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.234Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMIVEenheidType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:agentId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.234Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:CameraGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.234Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.235Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DIZV has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:contactinfo has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.235Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.235Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Z30Groep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.236Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:naam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.236Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.236Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.236Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aswegersite has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.237Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.237Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Asweger has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.237Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:assetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.237Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlMIVMeetpuntGebied has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.238Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DynBordGroep has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.238Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeSleutel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.238Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trajectcontrole has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.238Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.239Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Weegsensorgroep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeBadge has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.239Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.239Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:KlAlgRijstrookcode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.240Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:CoordinatiesysteemVRI has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:naam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.240Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VRIBuiteninstallatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.240Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.240Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PTGroep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wilddetectiezone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zoutbijlaadplaats has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.241Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:aandachtspunt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AanhorigheidKoker has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:toegangstijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.242Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:bijlage has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.243Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:ConstructiefObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.243Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:DetaiplanObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.253Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:hellingAchterzijde has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:assetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.253Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlHelling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:hellingVoorzijde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlHelling has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:bronAssetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:basisbreedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:hoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:doelAssetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:gronddichtheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gronddam:kruinbreedte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.254Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BlindePut:materiaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlPutMateriaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:InspectieputRiolering:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlPutType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GroepDwarseMarkeringEnFiguratie:tussenruimte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GroepDwarseMarkeringEnFiguratie:totaleOppervlakte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.255Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordConcept:betekenis has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordConcept:verkeersbordCode has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlVerkeersbordCode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordConcept:afbeelding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordConcept:verkeersbordCategorie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlVerkeersbordCategorie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.256Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:DtcExterneReferentie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GroepMarkering:totaleGroepOppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecokoker:type has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlEcoEcokokerType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlPositieSoort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:DtcExterneReferentie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsCable:subthema has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.257Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlOperationeleStatus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Verkeersbordopstelling:isBotsvriendelijk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsCable:materiaalType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordVerkeersteken:isBeginZone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VerkeersbordVerkeersteken:isEindeZone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:totaleLengte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:kleur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.258Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:overzichtsafbeelding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlBeschermbuisKleur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:rekennota has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:horizontaalRuimtebeslag has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:containerType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:totaleOppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:netwerkType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.259Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlNetwerkType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GeluidwerendeConstructie:minMaxSchermhoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecoduct:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlEcoEcoductType has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ActivityComplex:netwerk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMinMaxHoogteSchermelement:minSchermhoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMinMaxHoogteSchermelement:maxSchermhoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlNetwerkType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:isMiddenhoofdAanwezig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:tonnenmaat has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:subthema has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.260Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:nominaleSpanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:waterdiepte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:operationeleSpanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:vrijeHoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Appurtenance:opstelhoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:toelaatbareSchipsafmetingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:ontwerpSchip has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:heeftStopstreep has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityAppurtenance:subthema has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:isOnderhevigAanGetijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:verval has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityAppurtenance:appurtenanceType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.261Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Geleidewerk:typeGeleidewerken has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Geleidewerk:wijzeGeleiding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Geleidewerk:isAfmeringMogelijk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsAppurtenance:appurtenanceType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bodembescherming:dikte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bodembescherming:isWaterdoorlatend has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden:toegangstijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bodembescherming:heeftVoegen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkvloer:isConstructief has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkvloer:isDrainerend has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden:opmerking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkvloer:detailPlanDrainageOpeningen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.262Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkvloer:bodemPeilKolkvloer has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuwhoofd:heeftAanslagprofiel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuwhoofd:profielVastAanslag has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurloop:vastAanslagmateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:KlVastAanslagmateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DraagstructuurBWCTWC:type has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:straatnaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Breekbalk:isDemonteerbaar has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcTypeBWC:typeConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.263Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcTypeBWC:typeConcept has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:huisnummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Vloernis:vastAanslagmateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:KlVastAanslagmateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolkwand:heeftDraineervoorziening has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:bus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Rioleringsstelsel:functie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Rioleringsstelsel:systeemtype has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlRioleringStelsel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:postcode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlRioleringStelsel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wegberm:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ecoduiker:typeLooprichel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:provincie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.264Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlEcoLooprichelType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:AanzichtVerkeersbordopstelling:foto has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:gemeente has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aanvaarbescherming:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balk:typeBalk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtduurzaamheidsklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wand:zijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wand:isDragend has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wand:typeWand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtkwaliteitsklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hanger:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Randafwerking:lopendeMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtsterkteklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Randafwerking:uitvoering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Randafwerking:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.265Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Randafwerking:materiaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:isResistentTegenMarieneBoorders has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HorizontaleConstructieplaat:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ExterneNaspanning:totaleNaspanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:fscCertificaat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ExterneNaspanning:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VakwerkElement:typeVakwerkElement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolom:hellingshoek has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolom:zijden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Windverband:type has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugligger:detailplanBrugligger has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugligger:type has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugligger:typeDoorsnede has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.266Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugligger:aantalCellen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand:totaleLengteCombiwand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand:technischeFicheCombiwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling:krimpvoegvulling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand:primaireVorm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand:secundaireVorm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Combiwand:rekennotaCombiwand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcContactinfo:opmerkingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Funderingswand:totaleLengteFunderingswand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:uren has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:StalenFunderingsprofiel:aanzetpeilSlot has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:StalenFunderingsprofiel:inbrengmethode has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:minuten has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlInbrengmethode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.267Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:StalenFunderingsprofiel:isSlotAanwezig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MVPaal:volumeCementgrout has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:seconden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MVPaal:technischeFicheMVPaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:aansluitingBestaandeConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAansluitingDamwandBestaandeConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:isWaterdicht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:profiellengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:totaleHorizontaleLengteDamwand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:oppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.268Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:slotvulling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlSlotvullingDamwand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:ontwerpMaaiveldAchterDeKering has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:totaleLengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek:hellingshoek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:ontwerpMaaiveldVoorDeKering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:ontwerpwaterpeilAchterDeKering has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek:schoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:ontwerpwaterpeilVoorDeKering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg:minimium has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Damwand:planzicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.269Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:SecansTangenspalenwand:heeftInsnijdendePalen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg:maximum has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:SecansTangenspalenwand:rekennota has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:SecansTangenspalenwand:hOhAfstandPalen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag:corrosieklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Berlinerwand:totaleLengteWand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag:beschermlaag has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Berlinerwand:tussenafstandProfielen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond:aanzetpeil has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlDraagConstrBeschermlaag has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond:maximaalUitgravingspeil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond:rekennota has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond:grondkerendeHoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.270Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:GewapendeGrond:detailplan has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen:rechthoekig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gewichtsmuur:isUitgevoerdAlsBlokkenmuur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gewichtsmuur:technischeFicheGewichtsmuur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen:rond has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Lmuur:totaleBreedteVoet has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Lmuur:technischeFicheLmuur has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingZijdeInMm:zijde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VernageldeWand:hellingshoek has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VernageldeWand:hOhAfstandGrondankers has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VernageldeWand:rekennota has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VernageldeWand:detailplan has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.271Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kesp:heeftRuimschouw has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kesp:heeftTrekput has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kesp:heeftKraanrail has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:document has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koppelbalk:heeftKraanrail has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeBerlinerwandTussenschot:materiaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeBerlinerwandTussenschot:aanzetpeil has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:nota has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Verdeelbalk:heeftKraanrail has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.272Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokersectie:bouwmethode has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:norm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokersectie:typeOndergrond has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokersectie:gebruikersOnderSectie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kokersectie:gebruikersOpSectie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:elasticiteitsmodulus has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:professioneelGebruik has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:treksterkte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.273Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAlgMateriaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:naam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:vorm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInCm:diameter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Leuning:materiaalUitvoering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:gebruikersInDeKoker has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:lengte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:identificator has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:typeFundering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:breedte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:datumOndertekening has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:oppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:document has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:ontwerpbelastingConstructie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.274Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:brandwerendeMaatregelen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Koker:maximaleVrijeHoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMateriaalEnAfwerking:afwerkingstypeLeuning has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMateriaalEnAfwerking:materiaalLeuning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Oplegrij:aantalOpleggingenOpRij has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcBurgerlijkeKlasseBrug:voorwaarden has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInMm:diameter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcBurgerlijkeKlasseBrug:totaleLast has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.275Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcBurgerlijkeKlasseBrug:astype has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderlandhoofd:inOfOpDeRandVanDeWaterweg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderlandhoofd:funderingsAanzetOnderDeBodemVanDeWaterweg has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderlandhoofd:typeVerbinding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hefportiek:isGevuldMetTegengewicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hefportiek:toegankelijkheid has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:voornaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.276Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hameistijl:toegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:achternaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:graadVanBeweegbaarheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:typeBrugdeel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:typeBeweegbaarBrugdeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:telefoonnnummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:graadVanStatischeBepaaldheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:totaleLengteBrugdeel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:adres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:aantalOverspanningen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:individueleAfstandOverspanningen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.277Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:emailadres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:totaleBreedteBrugdeel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:totaleOppervlakteBrugdeel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:fax has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:materiaalDragendeStructuur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:totaleSpankracht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:heeftEmailVoorkeur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brugdeel:heeftVoorzieningNegatieveReactie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.278Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pijler:inOfOpDeRandVanDeWaterweg has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:heeftFaxVoorkeur has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pijler:funderingsaanzetOnderDeBodemVanDeWaterweg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pijler:typeVerbinding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Landhoofd:inOfOpDeRandVanDeWaterweg has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Landhoofd:funderingsAanzetOnderDeBodemVanDeWaterweg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Landhoofd:typeLandhoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Landhoofd:typeVerbinding has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trekker:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.279Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trekker:heeftVerendElement has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Balans:isGevuldMetTegengewicht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Hameipoort:toegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Tegengewichtkist:toegankelijkheid has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betondekking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:burgerlijkeKlasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:dwarseIndelingOpBrug has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonmilieuklassen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:totaleLengteBrug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonomgevingsklassen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:totaleBreedteBrug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:ontwerpbelastingConstructie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonsterkteklasse has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Brug:totaleOppervlakteBrug has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.280Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Heftoren:isGevuldMetTegengewicht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:gebruiksdomein has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Heftoren:toegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderpijler:funderingsaanzetOnderDeBodemVanDeWaterweg has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:grootsteKorrelafmetingDmax has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderpijler:inOfOpDeRandVanDeWaterweg has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kelderpijler:typeVerbinding has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcOntwerpSchip:lengte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetBeperktAlkaligehalte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.281Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcOntwerpSchip:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetHogeBestandheidTegenSulfaten has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcOntwerpSchip:diepgang has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcOntwerpSchip:gewicht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetHogeAanvangssterkte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetLageHydratatiewarmte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw:isRegelbaarheidAanwezig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw:maximaalStuwPeil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isColloidaalbeton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw:waterdiepte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Stuw:verval has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:technischeFicheSpecificatiesBeton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolk:droogzetbaarheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolk:breedteKolk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:toeslagmiddelen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.282Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolk:positieKolk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kolk:nuttigeKolklengte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetPolypropyleenvezels has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:aantalElementen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:overspanning has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:gewichtZwaarsteElement has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:oplegbreedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:maximaalTeKerenWaterpeilverschil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.283Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:plaatsingsmethode has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:organisatie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:bestaatUitVarierendeElementen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:TijdelijkeWaterkerendeConstructie:materiaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omloopriool:natteSectie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:afdeling has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omloopriool:stroomsnelheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:adres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omloopriool:droogzetbaarheid has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Omloopriool:heeftOntluchtingskanaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VasteWaterbouwkundigeConstructie:heeftPompput has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:telefoonnnummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.284Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VasteWaterbouwkundigeConstructie:heeftWoelkamer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VasteWaterbouwkundigeConstructie:typeNivelleringssysteem has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:isMangatAanwezig has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange:ondergrens has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:afmetingenMangat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:isNivelleerOfSpuivoorzieningAanwezig has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange:bovengrens has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:basisAfmeting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:typeBeweegbareconstructie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument:typeDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:isHoogtebeperkingAanwezig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:kruinpeil has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.285Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlTechnischDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:heeftHijsogen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:niveauHoogtebeperking has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument:bijlage has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:gewicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:heeftOpboutbareHijsogen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:productidentificatiecode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:heeftDraaischelpen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:heeftOpboutbareDraaischelpen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:heeftPompput has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:producent has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.286Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BeweegbareWaterkerendeConstructie:materiaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurnis:afmetingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:linkTechnischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurkamer:afmetingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Deurkas:afmetingen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:keuringsverslag has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:kerendeKarakter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluis:sluiscategorie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties:staalsoort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlSluisCategorie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Sluishoofd:typeHoofd has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:KlHoofdtype has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties:walsmethode has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wrijfbalk:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Drempel:typeDrempel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlCameraBeeldverwerkingstype has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.287Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlTypeDrempel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Drempel:vastAanslagmateriaal has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:KlVastAanslagmateriaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcCameraBeeldverwerking:configBestand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcDVWtoelaatbareSchipsafemetingen:maximaleLengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcDVWtoelaatbareSchipsafemetingen:maximaleBreedte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcDVWtoelaatbareSchipsafemetingen:maximaleDiepgang has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcDVWtoelaatbareSchipsafemetingen:maximaleHoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ventilatiekanaal:materiaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Ventilatiekanaal:oppervlakte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gebouw:grondplan has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.288Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Gebouw:gebruik has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Lokaal:grondplan has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aardingsinstallatie:aardingsnet has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aardingsinstallatie:aardingsstelsel has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aardingsinstallatie:aardingsweerstand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInOhm has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aardingsinstallatie:aardingsinstallatietype has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcAardingsstelsel:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bufferinstallatie:karakteristiekeToelaatbareBelasting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelveerhuis:gewicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogram has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelveerhuis:diameter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.289Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Kabelveerhuis:lengte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:heeftHijsogen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:heeftStandmeting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:proefdruk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:nominaleDruk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:maximaleWerkdruk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:heeftTegenstang has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:HydraulischeCilinder:nominaleKracht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.290Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening:aantalActieveReflectoren has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInOhm:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening:nominaalVermogen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening:nominaleSpanning has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDRotondeafbakening:tussenafstand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:kleurReflectorAflopend has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlKleurReflector has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:kleurReflectorOplopend has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlKleurReflector has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.291Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpereUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:aantalActieveReflectoren has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:tussenafstand has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:LEDWegdekreflectorBebakening:heeftVoedingOpZonneEnergie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bochtafbakeningsinstallatie:materiaalBehuizing has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAlgMateriaal has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVoltAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bochtafbakeningsinstallatie:aantalBorden has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Onderrolwagen:gewicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Onderrolwagen:heeftSchraper has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Onderrolwagen:heeftTrekoog has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.292Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Taatsmechanisme:isRegelbaar has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Taatsmechanisme:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bovenrolwagen:gewicht has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegahertz:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bovenrolwagen:heeftDeksel has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Bovenrolwagen:heeftHijsogen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Halsbeugelmechanisme:isRegelbaar has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Halsbeugelmechanisme:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:beoordelingLokaleTerrein has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:technischeFiche has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInJaar:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.293Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:masterOfBridgeSensor has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:nabijheidVanWaterlopen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:nabijheidVanHindernissen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInProcent:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Meteostation:sitePhysicsRapport has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMeteoFoto:fotobestand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DtcMeteoFoto:beschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pad:netwerkprotectie has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInGigabyte:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zpad:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zpad:WANCapaciteit has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.294Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zpad:netwerkklant has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zpad:omschrijving has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Link:geleidingsgroepTnummer has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Link:ring has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Link:mediumtype has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlNetwerklinkMediumtype has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VLAN:defaultGateway has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VLAN:ipMask has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCelsius:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VLAN:ipSubnet has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.295Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:VLAN:vlanId has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:volume has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:diepte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKelvin:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:reinigingsInterval has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMilliAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:breedte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:isLuchtdichtAfgesloten has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:isExplosieveilig has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:lengte has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.296Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Pompkamer:functie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:heeftIdentificatieplaat has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkWh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:modelnaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:kanTurbineren has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:merk has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:soort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlPompSoort has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:opvoerhoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInHerz:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:PompGroep:pompcapaciteit has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.297Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:DrogePompkelder:isOndergronds has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:bevatBreakIn has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:bevatASTRID has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegajoule:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:merk has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:certificaat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:modelnaam has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:sadDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:RadioheruitzendInstallatie:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ASTRIDInstallatie:certificaat has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegaPascal:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ASTRIDInstallatie:technischeFiche has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.298Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInmAh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Flitspaal:externeReferentie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:DtcExterneReferentie has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Flitsgroep:isRoodLicht has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkVARh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:BinnenverlichtingGroep:verlichtGebied has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInEuro:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVModule:type has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:logischeGroepVerkeerscentrum has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.299Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:datumHerslijpen has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInRPM:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:uitslijprichting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlMIVLusUitslijprichting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:isBedekt has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:bemetenGebied has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.300Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAansluitingMIVMeetpunt has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:servicePrioriteit has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlServicePrioriteit has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlMIVWegdek has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:isGekoppeld has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:MIVMeetpunt:aantalWindingen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aswegersite:typeMarkering has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogram:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAswegersiteTypeMarkering has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aswegersite:weegvermogenBereik has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aswegersite:afmetingAswegerZone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAfmetingAswegerzone has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.301Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Aswegersite:kwaliteitscertificaat has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trajectcontrole:nTP has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trajectcontrole:snelheidsregime has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAlgSnelheidsregime has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Trajectcontrole:rijrichting has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlAlgRijrichting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Wilddetectiezone:afmeting has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMinuut:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ZonnepanelenInstallatie:totaalAantalZonnepanelen has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.302Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:ZonnepanelenInstallatie:linkDashboard has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Installatie:Zoutbijlaadplaats:opstellingsplan has an empty value for tag usageNote-nl.
+2026-12-10T16:39:28.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
 
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.303Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
-
-2026-12-10T15:57:51.304Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
+
+
+
+#||# oslo-converter-ea for diagram OSLO-Implementatieelement
+
+
+
+#||# -------------------------------------
+
+
+
+2026-12-10T16:39:36.971Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+
+
+
+2026-12-10T16:39:36.973Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL:OSLO²_Vocabularium). Using fallback URI (http://todo.com/) instead.
+
+
+
+2026-12-10T16:39:37.111Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.113Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAIMToestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.114Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.114Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.114Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.115Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureAandachtspunt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.115Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTypeBadge has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.116Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.116Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.116Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.116Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DirectioneleRelatie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.116Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.117Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.117Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.117Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.117Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.117Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NietDirectioneleRelatie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.118Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTypeSleutel has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.119Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBijlageType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:NaampadObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kabel has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:OmhullendeInrichting has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Leiding has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.120Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlElectricityAppurtenanceType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.121Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecommunicationsAppurtenanceType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.121Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlElectricitySubthema has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.121Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMNaamObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.122Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:Kabel has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.122Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.122Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlPipeContainerType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.122Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecomCableMateriaalType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.123Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlTelecommunicationsSubthema has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.123Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.123Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.124Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.124Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.124Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.124Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlCorrosiebelastingscategorie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.124Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.125Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcContactinfo has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.125Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlKrimpvoegvulling has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.125Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureToegangstijden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.125Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonomgevingsklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.126Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.127Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.127Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlSchoorhoek has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.127Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlDuurzaamheidsklasseHout has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.127Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.128Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlWalsmethode has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.128Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingZijdeInMm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.128Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonsterkteklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.128Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegankelijkheid has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.129Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgMimeType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlGebruiksdomein has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInCm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.130Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgWeekdagen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcOpeningsurenSpecificatie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInMm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.131Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.132Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToeslagmiddelBeton has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgProvincie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgGemeente has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlKwaliteitsklasseHout has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.133Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlAlgFaalmodusType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlConstructiestaalsoort has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.134Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlSterkteklasseHout has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcCameraBeeldverwerking has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.135Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlBetonmilieuklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KlToegangsprocedureBijlageType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteKleurRAL has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.136Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.137Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.137Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpere has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.137Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInSeconde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.137Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.138Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.138Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.138Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.138Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInOhm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.138Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.139Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.139Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.139Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpereUur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.139Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloAmpere has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.139Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVoltAmpere has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.140Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.140Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVolt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.140Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegahertz has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.140Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.141Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInJaar has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.141Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.141Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInProcent has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.141Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.142Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInGigabyte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.142Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInUur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.142Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.150Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.151Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCelsius has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.152Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKelvin has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMilliAmpere has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.153Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkWh has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.154Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInHerz has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegajoule has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.155Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.156Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegaPascal has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInmAh has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkVARh has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.157Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInEuro has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInRPM has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.158Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogram has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.159Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.160Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMinuut has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.161Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.162Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Abstracten:AbstracteAanvullendeGeometrie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.172Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMDBStatus:isActief has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:assetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:omschrijving has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.174Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:contactgegevens has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:heeftAansluitkastGeintegreerd has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.175Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Derdenobject:typeURI has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:agentId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:contactinfo has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.176Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Agent:naam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMToestand:toestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:assetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeSleutel has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeBadge has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.177Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:naam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:omschrijving has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:typeURI has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.178Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:aandachtspunt has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:toegangstijden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Toegangsprocedure:bijlage has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:assetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.179Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:bronAssetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:doelAssetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:RelatieObject:typeURI has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:assetId has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.180Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:notitie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:standaardBestekPostNummer has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:typeURI has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.181Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:theoretischeLevensduur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMObject:datumOprichtingObject has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.182Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:AIMVersie:assetVersie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsCable:subthema has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsCable:materiaalType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:kleur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlBeschermbuisKleur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.183Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:containerType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Pipe:netwerkType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlNetwerkType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ActivityComplex:netwerk has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlNetwerkType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:subthema has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.184Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:nominaleSpanning has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityCable:operationeleSpanning has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:Appurtenance:opstelhoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityAppurtenance:subthema has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.185Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:ElectricityAppurtenance:appurtenanceType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:TelecommunicationsAppurtenance:appurtenanceType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden:toegangstijden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureToegangstijden:opmerking has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator:identificator has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.186Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcIdentificator:toegekendDoor has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:straatnaam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:huisnummer has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.187Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:bus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:postcode has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:provincie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAdres:gemeente has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtduurzaamheidsklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.188Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtkwaliteitsklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:houtsterkteklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:isResistentTegenMarieneBoorders has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcHoutspecificaties:fscCertificaat has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:versienummer has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.189Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:timestamp has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAssetVersie:context has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling:technischeFiche has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.190Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKrimpvoegvulling:krimpvoegvulling has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.191Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcContactinfo:opmerkingen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:uren has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:minuten has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.192Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTijdsduur:seconden has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:uri has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:bestandsnaam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:omschrijving has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:mimeType has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.193Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcDocument:opmaakdatum has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek:hellingshoek has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuHellingsSchoorhoek:schoorhoek has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg:minimium has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBereikInKg:maximum has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag:corrosieklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.194Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBeschermendeLaag:beschermlaag has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlDraagConstrBeschermlaag has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInM:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen:rechthoekig has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtuDwarsafmetingen:rond has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.195Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingZijdeInMm:zijde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInCm:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:type has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:document has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.196Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcToegangsprocedureBijlage:nota has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:norm has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:elasticiteitsmodulus has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:treksterkte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.197Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKunststofspecificaties:naam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInCm:diameter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:identificator has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:datumOndertekening has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.198Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcKwaliteitscertifcaat:document has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.199Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInMm:hoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingDiameterInMm:diameter has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxhInM:hoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:voornaam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.200Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:achternaam has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:telefoonnnummer has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:adres has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:emailadres has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.201Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:fax has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:heeftEmailVoorkeur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcNatuurlijkPersoon:heeftFaxVoorkeur has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.202Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInM:hoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betondekking has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonmilieuklassen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonomgevingsklassen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:betonsterkteklasse has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.203Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:gebruiksdomein has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:grootsteKorrelafmetingDmax has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetBeperktAlkaligehalte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetHogeBestandheidTegenSulfaten has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.204Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetHogeAanvangssterkte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetLageHydratatiewarmte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isColloidaalbeton has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:technischeFicheSpecificatiesBeton has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:toeslagmiddelen has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcBetonspecificaties:isCementMetPolypropyleenvezels has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.205Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInCm:hoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:organisatie has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:afdeling has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:adres has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcRechtspersoon:telefoonnnummer has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange:ondergrens has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcFrequentierange:bovengrens has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument:typeDocument has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.206Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlTechnischDocument has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcTechnischDocument:bijlage has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:productidentificatiecode has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:producent has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:linkTechnischeFiche has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcProductidentificatiecode:keuringsverslag has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties:staalsoort has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.207Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcConstructiestaalspecificaties:walsmethode has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Onderdeel:KlCameraBeeldverwerkingstype has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcCameraBeeldverwerking:configBestand has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlInMm:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:breedte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:lengte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:hoogte has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.208Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpere:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.209Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInSeconde:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.210Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInOhm:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.211Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInAmpereUur:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloAmpere:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVoltAmpere:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.212Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloVolt:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegahertz:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.213Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInJaar:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInProcent:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.214Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInGigabyte:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInUur:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.215Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInCelsius:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKelvin:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMilliAmpere:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.216Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewton:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkWh:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.217Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInHerz:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegajoule:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.218Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMegaPascal:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInmAh:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInkVARh:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.219Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInEuro:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInRPM:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.220Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKilogram:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.221Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInMinuut:waarde has an empty value for tag usageNote-nl.
+
+
+
+2026-12-10T16:39:37.222Z warn: [ConverterHandler]: Entity with path OTL:OSLO²_Vocabularium:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
+
+
+
+#||# -------------------------------------
+
+
 

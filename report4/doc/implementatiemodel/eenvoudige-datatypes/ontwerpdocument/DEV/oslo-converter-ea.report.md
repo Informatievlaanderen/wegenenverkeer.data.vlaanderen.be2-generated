@@ -2,235 +2,235 @@
 
 #||# -------------------------------------
 
-2026-12-08T20:58:36.561Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+2026-12-10T16:37:00.283Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-08T20:58:36.568Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteKleurRAL has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.289Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteKleurRAL has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.568Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.290Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteIPv4Adres has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.569Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.290Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteTekstblok has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.569Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.290Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInWatt has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.569Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.290Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.570Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpere has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.291Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpere has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.570Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInSeconde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.291Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInSeconde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.570Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.291Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.570Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.291Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInInch has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.571Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.571Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.571Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInOhm has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInOhm has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.571Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.571Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpereUur has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpereUur has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloAmpere has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloAmpere has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVoltAmpere has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.292Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVoltAmpere has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterTAW has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.572Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVolt has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVolt has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegahertz has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegahertz has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInJaar has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInJaar has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInProcent has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInProcent has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.293Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVolt has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInGigabyte has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInGigabyte has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInUur has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInUur has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.573Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCelsius has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCelsius has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKelvin has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.294Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKelvin has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMilliAmpere has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMilliAmpere has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewton has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkWh has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkWh has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.574Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMaand has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInHerz has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInHerz has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegajoule has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.295Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegajoule has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegaPascal has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegaPascal has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInmAh has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInmAh has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkVARh has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkVARh has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.575Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInEuro has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInEuro has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInRPM has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInRPM has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.296Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogram has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogram has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInPromille has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.576Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.577Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInBar has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.577Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.577Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMinuut has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.297Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMinuut has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.577Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.298Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloWatt has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.579Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.302Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:DteTekstblok:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.580Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.303Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInWatt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.580Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.303Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerKubiekeMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.581Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpere:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.303Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.584Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInSeconde:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.304Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.584Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.304Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.585Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.304Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInInch:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.585Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.304Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.585Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.305Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.585Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInOhm:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.305Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInOhm:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.586Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.305Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.586Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.305Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInLiterPerMinuut:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.586Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.305Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVoltAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.586Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpereUur:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInAmpereUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloAmpere:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVoltAmpere:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVoltAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterTAW:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVolt:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegahertz:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.306Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegahertz:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.587Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.588Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInJaar:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInJaar:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.588Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.588Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInProcent:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInProcent:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.588Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVolt:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInGigabyte:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.307Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInGigabyte:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInUur:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.308Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInUur:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.308Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMicrogramPerKilogram:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.308Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCelsius:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInCelsius:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.589Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerVierkanteMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKelvin:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKelvin:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMilliAmpere:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMilliAmpere:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewton:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewton:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogramPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkWh:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.309Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkWh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.590Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMaand:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.591Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInHerz:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInHerz:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.591Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.591Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegajoule:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegajoule:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.591Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.591Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.310Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloNewtonPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.592Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegaPascal:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.311Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMegaPascal:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.592Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInmAh:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.311Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInmAh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.592Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkVARh:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.311Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInkVARh:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.592Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInEuro:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.311Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInEuro:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.592Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInRPM:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.311Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInRPM:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.312Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKubiekeCentimeterPerMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.312Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInVierkanteMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.312Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMeterPerSeconde:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogram:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.312Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKilogram:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.312Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInPromille:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.593Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.313Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.594Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.313Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInBar:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.594Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.313Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.594Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMinuut:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.313Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInMinuut:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T20:58:36.594Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:37:00.313Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Eenvoudige-datatypes:OSLO-Implementatieelement:KwantWrdInKiloWatt:waarde has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
 

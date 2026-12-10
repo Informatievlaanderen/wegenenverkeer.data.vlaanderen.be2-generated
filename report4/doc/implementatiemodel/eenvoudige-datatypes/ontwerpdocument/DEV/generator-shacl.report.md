@@ -2,5 +2,5 @@
 
 #||# -------------------------------------  
 
-2026-12-08T21:03:22.197Z info: [ClassShapeBaseHandler]: "No shape generated for [urn:oslo-toolchain:d31a90289c0d19325e2ed0c4ba7dae5191b8ff0d4e21152303e41997a5223a4e](all-eenvoudige-datatypes.jsonld#L6187)" with filtered assigned URI "http://www.w3.org/2000/01/rdf-schema#Literal".
+2026-12-10T16:42:11.952Z info: [ClassShapeBaseHandler]: "No shape generated for [urn:oslo-toolchain:d31a90289c0d19325e2ed0c4ba7dae5191b8ff0d4e21152303e41997a5223a4e](all-eenvoudige-datatypes.jsonld#L6187)" with filtered assigned URI "http://www.w3.org/2000/01/rdf-schema#Literal".
 

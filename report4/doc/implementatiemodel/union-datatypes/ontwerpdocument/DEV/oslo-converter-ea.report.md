@@ -2,121 +2,121 @@
 
 #||# -------------------------------------
 
-2026-12-08T21:00:12.113Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
+2026-12-10T16:38:35.323Z warn: [PackageConverterHandler]: No value found for tag "baseURI" in package (OTL). Using fallback URI (http://todo.com/) instead.
 
-2026-12-08T21:00:12.119Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.328Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.120Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KlSchoorhoek has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.328Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KlSchoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.120Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.328Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.120Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingZijdeInMm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingZijdeInMm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.121Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.121Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInCm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInCm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.121Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.121Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInMm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInMm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.121Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.329Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMeter has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInTon has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.330Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.122Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlBVLaagtype has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlBVLaagtype has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlWvLichtmastBevsToestel has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlWvLichtmastBevsToestel has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlLichtmastMasthoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:KlLichtmastMasthoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.123Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.331Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.124Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek:hellingshoek has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.332Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek:hellingshoek has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.125Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek:schoorhoek has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.333Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuHellingsSchoorhoek:schoorhoek has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.125Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen:rechthoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.333Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen:rechthoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.125Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen:rond has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.333Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtuDwarsafmetingen:rond has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.125Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingZijdeInMm:zijde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.333Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingZijdeInMm:zijde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.125Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm:breedte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.333Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm:lengte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlInCm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInCm:diameter has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInCm:diameter has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm:breedte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm:hoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxhInMm:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInMm:diameter has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingDiameterInMm:diameter has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.126Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:breedte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:breedte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:lengte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.334Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:lengte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:hoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.335Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:DtcAfmetingBxlxhInMm:hoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.335Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.335Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInCentimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.335Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInMillimeter:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.127Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.335Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInTon:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.128Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Implementatieelement:KwantWrdInDecimaleGraden:waarde has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.128Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak:rechthoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak:rechthoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.128Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak:rond has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingGrondvlak:rond has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.128Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:driehoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:driehoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.128Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:rond has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:rond has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:vierhoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.336Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:vierhoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:zeshoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:zeshoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:achthoekig has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuAfmetingVerkeersbord:achthoekig has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag:gewicht has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag:gewicht has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag:laagtype has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtcProfileerlaag:laagtype has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.129Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes:laagtype has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes:laagtype has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.130Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes:profileerlaag has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuBVLaagtypes:profileerlaag has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.130Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode:standaardMethode has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.337Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode:standaardMethode has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.130Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode:afwijkendeMethode has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.338Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuWvLichtmastBevsToestelMethode:afwijkendeMethode has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.130Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte:standaardHoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.338Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte:standaardHoogte has an empty value for tag usageNote-nl.
 
-2026-12-08T21:00:12.130Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte:afwijkendeHoogte has an empty value for tag usageNote-nl.
+2026-12-10T16:38:35.338Z warn: [ConverterHandler]: Entity with path OSLO²_implementatiemodel_Union-datatypes:OSLO-Onderdeel:DtuLichtmastMasthoogte:afwijkendeHoogte has an empty value for tag usageNote-nl.
 
 #||# -------------------------------------
 
