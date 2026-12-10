@@ -11,6 +11,4 @@ index.html check
 Directory check
 
 index.html check
-error: missing '/tmp/generated/doc/applicatieprofiel/signalisatievlaanderen/index.html'
-error: missing '/tmp/generated/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/index.html'
 
