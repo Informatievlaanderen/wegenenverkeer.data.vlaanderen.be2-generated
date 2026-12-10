@@ -1,6 +1,0 @@
-#||#  oslo-generator-swagger for language nl  
-
-#||#  -------------------------------------  
-
-2026-12-10T16:42:53.678Z warn: [SwaggerGenerationService]: Schema already exists for the label (Productfamilies) and will be overwritten.
-
