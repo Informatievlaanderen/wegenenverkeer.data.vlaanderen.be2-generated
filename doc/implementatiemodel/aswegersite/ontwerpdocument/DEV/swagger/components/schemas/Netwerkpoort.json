@@ -1,0 +1,118 @@
+{
+  "title": "Netwerkpoort",
+  "type": "object",
+  "description": "De ingang van het toestel samen met component die erop zit, bijvoorbeeld SFP of XFP.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Netwerkpoort)",
+      "pattern": "^Netwerkpoort$",
+      "default": "Netwerkpoort"
+    },
+    "config": {
+      "$ref": "#/components/schemas/NetwerkpoortConfiguratie"
+    },
+    "merk": {
+      "$ref": "#/components/schemas/NetwerkelementMerk"
+    },
+    "model": {
+      "$ref": "#/components/schemas/NetwerkpoortType"
+    },
+    "serienummer": {
+      "$ref": "#/components/schemas/Netwerkpoort.serienummer"
+    },
+    "technologie": {
+      "$ref": "#/components/schemas/NetwerkTechnologie"
+    },
+    "golflengte": {
+      "$ref": "#/components/schemas/NetwerkpoortGolflengte"
+    },
+    "nNILANCapaciteit": {
+      "$ref": "#/components/schemas/Netwerkpoort.nNILANCapaciteit"
+    },
+    "code": {
+      "$ref": "#/components/schemas/Netwerkpoort.code"
+    },
+    "beschrijvingFabrikant": {
+      "$ref": "#/components/schemas/Netwerkpoort.beschrijvingFabrikant"
+    },
+    "sturing": {
+      "type": "array",
+      "description": "Deze relatie geeft aan of er een of andere vorm van dataverkeer is tussen 2 onderdelen. Een wegverlichtingstoestel dat aan staat wordt ook als sturing beschouwd, in dit geval is het een lang ononderbroken elektrisch aan-signaal. Deze relatie heeft geen richting. Lijst van Netwerkpoort items.",
+      "items": {
+        "$ref": "#/components/schemas/Netwerkpoort"
+      },
+      "minItems": 1
+    },
+    "naam": {
+      "$ref": "#/components/schemas/Netwerkpoort.naam"
+    },
+    "assetId": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Netwerkpoort.notitie"
+    },
+    "standaardbestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Netwerkpoort.standaardbestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Netwerkpoort.typeURI"
+    },
+    "bestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Netwerkpoort.bestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "theoretischeLevensduur": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Netwerkpoort.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Netwerkpoort.isActief"
+    },
+    "aIMToestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "assetVersie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "config",
+    "merk",
+    "model",
+    "serienummer",
+    "technologie",
+    "golflengte",
+    "nNILANCapaciteit",
+    "code",
+    "beschrijvingFabrikant",
+    "naam",
+    "assetId",
+    "notitie",
+    "standaardbestekpostnummer",
+    "typeURI",
+    "bestekpostnummer",
+    "theoretischeLevensduur",
+    "datumOprichtingObject",
+    "isActief",
+    "aIMToestand",
+    "assetVersie"
+  ]
+}

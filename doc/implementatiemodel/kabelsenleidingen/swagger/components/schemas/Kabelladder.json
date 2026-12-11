@@ -1,0 +1,130 @@
+{
+  "title": "Kabelladder",
+  "type": "object",
+  "description": "Een inrichting die ervoor zorgt dat een kabel beschermd is tegen beschadiging en/of op een gecontroleerde plaats blijft hangen of liggen. De kabelladder is een gerasterde constructie die doet denken aan een ladder, die toelaat om de kabels langs alle kanten te zien. Slechts langs één kant is de toegang tot de kabels fysiek onbelet.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Kabelladder)",
+      "pattern": "^Kabelladder$",
+      "default": "Kabelladder"
+    },
+    "draagvermogen": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInKilogramPerLopendeMeter"
+    },
+    "omhult": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat het ene onderdeel het andere omhult. Dit vereist geen gesloten omhulling: de omhulling kan een open zijde hebben of bestaan uit open ruimtes. Deze relatie heeft een richting en gaat van het omhullende onderdeel naar het onderdeel dat omhuld wordt. Lijst van Kabelgeleiding items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Kabelkoker"
+          },
+          {
+            "$ref": "#/components/schemas/Kabelgoot"
+          },
+          {
+            "$ref": "#/components/schemas/Kabelladder"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Kabelkoker": "#/components/schemas/Kabelkoker",
+            "Kabelgoot": "#/components/schemas/Kabelgoot",
+            "Kabelladder": "#/components/schemas/Kabelladder"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "bevestiging": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van Kabelgeleiding items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/Kabelkoker"
+          },
+          {
+            "$ref": "#/components/schemas/Kabelgoot"
+          },
+          {
+            "$ref": "#/components/schemas/Kabelladder"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "Kabelkoker": "#/components/schemas/Kabelkoker",
+            "Kabelgoot": "#/components/schemas/Kabelgoot",
+            "Kabelladder": "#/components/schemas/Kabelladder"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "naam": {
+      "$ref": "#/components/schemas/Kabelladder.naam"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Kabelladder.notitie"
+    },
+    "standaardbestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Kabelladder.standaardbestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Kabelladder.typeURI"
+    },
+    "bestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Kabelladder.bestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "theoretischeLevensduur": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Kabelladder.datumOprichtingObject"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Kabelladder.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    }
+  },
+  "required": [
+    "@type",
+    "draagvermogen",
+    "naam",
+    "asset-Id",
+    "notitie",
+    "standaardbestekpostnummer",
+    "typeURI",
+    "bestekpostnummer",
+    "theoretischeLevensduur",
+    "datumOprichtingObject",
+    "asset-Versie",
+    "isActief",
+    "aIM-Toestand"
+  ]
+}

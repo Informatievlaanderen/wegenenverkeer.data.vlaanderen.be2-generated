@@ -1,0 +1,190 @@
+{
+  "title": "Brugligger",
+  "type": "object",
+  "description": "Ondersteunende balkstructuur van een brug onder,boven of aansluitend op het brugdek.",
+  "properties": {
+    "@id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "@type": {
+      "type": "string",
+      "description": "Object type (klasse Brugligger)",
+      "pattern": "^Brugligger$",
+      "default": "Brugligger"
+    },
+    "detailplanBrugligger": {
+      "$ref": "#/components/schemas/Bestandsbijlage"
+    },
+    "type": {
+      "$ref": "#/components/schemas/TypeBrugligger"
+    },
+    "typeDoorsnede": {
+      "$ref": "#/components/schemas/TypeDoorsnede"
+    },
+    "aantalCellen": {
+      "$ref": "#/components/schemas/Brugligger.aantalCellen"
+    },
+    "ligtOp": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat 2 onderdelen direct fysiek op elkaar liggen. Deze relatie heeft een richting en gaat van het bovenste naar het onderste onderdeel. Lijst van ConstructieElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/StalenProfiel"
+          },
+          {
+            "$ref": "#/components/schemas/ConstructiefObject"
+          },
+          {
+            "$ref": "#/components/schemas/BetonnenConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Breedplaat"
+          },
+          {
+            "$ref": "#/components/schemas/KunststofConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Druklaag"
+          },
+          {
+            "$ref": "#/components/schemas/StalenConstructie-Object"
+          },
+          {
+            "$ref": "#/components/schemas/HoutenConstructieprofiel"
+          },
+          {
+            "$ref": "#/components/schemas/Metselwerk"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "StalenProfiel": "#/components/schemas/StalenProfiel",
+            "ConstructiefObject": "#/components/schemas/ConstructiefObject",
+            "BetonnenConstructieObject": "#/components/schemas/BetonnenConstructieObject",
+            "Breedplaat": "#/components/schemas/Breedplaat",
+            "KunststofConstructieObject": "#/components/schemas/KunststofConstructieObject",
+            "Druklaag": "#/components/schemas/Druklaag",
+            "StalenConstructie-Object": "#/components/schemas/StalenConstructie-Object",
+            "HoutenConstructieprofiel": "#/components/schemas/HoutenConstructieprofiel",
+            "Metselwerk": "#/components/schemas/Metselwerk"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "bevestiging": {
+      "type": "array",
+      "description": "Deze relatie geeft aan dat twee onderdelen direct fysiek op elkaar bevestigd zijn. Dit kan zowel aan de buitenkant als aan de binnenkant zijn zoals een camera aan een paal of een laagspanningsbord in een kast. Daarnaast omvat deze relatie ook situaties waarin onderdelen niet direct, maar wel structureel of functioneel met elkaar verbonden zijn op een manier die bevestiging impliceert, bijvoorbeeld een trap die eindigt net onder een voetgangersbrug zonder fysieke bevestiging. Deze relatie heeft geen richting. Lijst van ConstructieElement items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/StalenProfiel"
+          },
+          {
+            "$ref": "#/components/schemas/ConstructiefObject"
+          },
+          {
+            "$ref": "#/components/schemas/BetonnenConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Breedplaat"
+          },
+          {
+            "$ref": "#/components/schemas/KunststofConstructieObject"
+          },
+          {
+            "$ref": "#/components/schemas/Druklaag"
+          },
+          {
+            "$ref": "#/components/schemas/StalenConstructie-Object"
+          },
+          {
+            "$ref": "#/components/schemas/HoutenConstructieprofiel"
+          },
+          {
+            "$ref": "#/components/schemas/Metselwerk"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "StalenProfiel": "#/components/schemas/StalenProfiel",
+            "ConstructiefObject": "#/components/schemas/ConstructiefObject",
+            "BetonnenConstructieObject": "#/components/schemas/BetonnenConstructieObject",
+            "Breedplaat": "#/components/schemas/Breedplaat",
+            "KunststofConstructieObject": "#/components/schemas/KunststofConstructieObject",
+            "Druklaag": "#/components/schemas/Druklaag",
+            "StalenConstructie-Object": "#/components/schemas/StalenConstructie-Object",
+            "HoutenConstructieprofiel": "#/components/schemas/HoutenConstructieprofiel",
+            "Metselwerk": "#/components/schemas/Metselwerk"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "naam": {
+      "$ref": "#/components/schemas/Brugligger.naam"
+    },
+    "asset-Id": {
+      "$ref": "#/components/schemas/Identificator"
+    },
+    "notitie": {
+      "$ref": "#/components/schemas/Brugligger.notitie"
+    },
+    "standaardbestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het standaardbestek waar het object mee verband houdt. De notatie van het postnummer moet overeenkomen met de notatie die gebruikt is in de catalogi van standaardbestekken, bijvoorbeeld postnummer 0701.20404G. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Brugligger.standaardbestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "typeURI": {
+      "$ref": "#/components/schemas/Brugligger.typeURI"
+    },
+    "bestekpostnummer": {
+      "type": "array",
+      "description": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt. Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek. Lijst van String items.",
+      "items": {
+        "$ref": "#/components/schemas/Brugligger.bestekpostnummer"
+      },
+      "minItems": 1
+    },
+    "theoretischeLevensduur": {
+      "$ref": "#/components/schemas/KwantitatieveWaardeInMaand"
+    },
+    "datumOprichtingObject": {
+      "$ref": "#/components/schemas/Brugligger.datumOprichtingObject"
+    },
+    "isActief": {
+      "$ref": "#/components/schemas/Brugligger.isActief"
+    },
+    "aIM-Toestand": {
+      "$ref": "#/components/schemas/AIMToestand"
+    },
+    "asset-Versie": {
+      "$ref": "#/components/schemas/AssetVersie"
+    }
+  },
+  "required": [
+    "@type",
+    "detailplanBrugligger",
+    "type",
+    "typeDoorsnede",
+    "aantalCellen",
+    "naam",
+    "asset-Id",
+    "notitie",
+    "standaardbestekpostnummer",
+    "typeURI",
+    "bestekpostnummer",
+    "theoretischeLevensduur",
+    "datumOprichtingObject",
+    "isActief",
+    "aIM-Toestand",
+    "asset-Versie"
+  ]
+}
