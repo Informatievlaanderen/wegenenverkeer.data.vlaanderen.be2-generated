@@ -2,151 +2,253 @@
 
 #||# -------------------------------------  
 
-2026-12-11T10:06:41.269Z info: [JsonLdValidationService]: Loaded 63 URI prefixes into whitelist
+2026-12-11T12:32:49.060Z info: [JsonLdValidationService]: Loaded 63 URI prefixes into whitelist
 
-2026-12-11T10:06:43.850Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een plaat die dient ter constructie en die horizontaal wordt gebruikt. Deze omvat geen platen die met fundering te maken hebben (vb.: funderingsplaat,funderingszool,...).' for subject: [[urn:oslo-toolchain:7d368d386d5391aa476e6030358afcbf6c2db03954709ca88ebe7c58f120fe70](all-wegenenverkeer-installatie.jsonld#L24875)](all-wegenenverkeer-installatie.jsonld#L977), replace with 'bijvoorbeeld'
+2026-12-11T12:32:51.215Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Gebogen structuur die de lasten van een constructie overbrengt naar de steunpunten (zoals pijlers, landhoofden, muren, etc.)' for subject: [[urn:oslo-toolchain:902048d056c98de08605b15866522cedc8d1659eb84ded85a7dfd91ef77a124b](all-wegenenverkeer-installatie.jsonld#L24849)](all-wegenenverkeer-installatie.jsonld#L1016)
 
-2026-12-11T10:06:43.851Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het type hanger' for subject: [urn:oslo-toolchain:f5229236ea93ab19f61a1cfd32213a7d07e6c2b5eaef1bce576f31b25016c7c5](all-wegenenverkeer-installatie.jsonld#L1073)
+2026-12-11T12:32:51.215Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Een verticaal constructiedeel,vrijstaand of omsluitend die een afscheiding vormt,bv. tussen 2 ruimtes.' for subject: [[urn:oslo-toolchain:89a7f6d755df344f0e81db34b85a739ee18c685f5a350422d57fbfa7622731a6](all-wegenenverkeer-installatie.jsonld#L24926)](all-wegenenverkeer-installatie.jsonld#L1108), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.852Z warn: [JsonLdValidationService]: Found abbreviation 'e.d' in sentence 'Een pyloon is een taps toelopende hoge constructie, als drager van kabels e.d. (bijvoorbeeld een hoogspanningmast of een mast van een brug).' for subject: [[urn:oslo-toolchain:761146a153bbe68cd415aed1bad1e91b5c268e65b22a136c8cc22149063eaef7](all-wegenenverkeer-installatie.jsonld#L25343)](all-wegenenverkeer-installatie.jsonld#L2868), replace with 'en dergelijke'
+2026-12-11T12:32:51.215Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een plaat die dient ter constructie en die horizontaal wordt gebruikt. Deze omvat geen platen die met fundering te maken hebben (vb.: funderingsplaat,funderingszool,...).' for subject: [[urn:oslo-toolchain:2495c4574120bc42c6cdd5b7ef1e58cc95b48918c605c101b74a880511f9583f](all-wegenenverkeer-installatie.jsonld#L24961)](all-wegenenverkeer-installatie.jsonld#L1304), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.854Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Lijst van voorkomende types aardingsnet' for subject: [urn:oslo-toolchain:3096f2a90347558c4fca560849050ac4a1cc2a95315f99259501e762fa12e922](all-wegenenverkeer-installatie.jsonld#L5224)
+2026-12-11T12:32:51.215Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Nagespannen kabel of staaf die wordt geplaatst om de draagkracht van een structuur (bv. van een brug) te verhogen. Dit kan zowel in bestaande als in nieuwe structuren wordt toegepast.' for subject: [[urn:oslo-toolchain:c66041f7168ee7238e17a34dc6342403b66fbd7deff897a2844d5346d8c14eb7](all-wegenenverkeer-installatie.jsonld#L24965)](all-wegenenverkeer-installatie.jsonld#L1339), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.855Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een aaneengesloten reeks van benen die samen een verbinding realiseren over het netwerk, gebruik makende van eenzelfde technologie (vb SDH, OTN...). De verschillende benen binnen een pad volgen bij voorkeur een gescheiden geografisch traject binnen het netwerk.' for subject: [[urn:oslo-toolchain:2312a7b6b2a722aea0fba19ff8bdf30fa3dfcab50be01c97371c9b49d60ba3b3](all-wegenenverkeer-installatie.jsonld#L25962)](all-wegenenverkeer-installatie.jsonld#L6242), replace with 'bijvoorbeeld'
+2026-12-11T12:32:51.215Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het type hanger' for subject: [urn:oslo-toolchain:874647a9d895aa05fa79e14af1e3f66248a611a03d6b6b78b6e9107ce5124210](all-wegenenverkeer-installatie.jsonld#L1400)
 
-2026-12-11T10:06:43.855Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een aaneengesloten reeks van links die samen een traject realiseren over het netwerk,gebruik makende van eenzelfde technologie (vb SDH,OTN...).' for subject: [[urn:oslo-toolchain:243d9f687927001615583e0f16bb7cfa72366c33032f7b195e7307dadd7e9f95](all-wegenenverkeer-installatie.jsonld#L25970)](all-wegenenverkeer-installatie.jsonld#L6312), replace with 'bijvoorbeeld'
+2026-12-11T12:32:51.216Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Landhoofd uitgerust met kelder voor het herbergen van bewegende delen of onderhoudsvoorzieningen (bv. beweging tegengewicht). Deze kan ook afgesloten zijn (niet toegankelijk) en holle ruimtes bevatten.' for subject: [[urn:oslo-toolchain:c8617fa0316d36dae17e5bd979187e5f43ff97460049f2f831bf293871fbede4](all-wegenenverkeer-installatie.jsonld#L25335)](all-wegenenverkeer-installatie.jsonld#L2810), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.856Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'Het geheel van o.a. slagbomen,verkeerslichten en detectielussen in functie van de afsluiting van een koker.' for subject: [[urn:oslo-toolchain:359aa0e111c4f3afde130692f17f9bf6a91f694e570e577a81af72a78f19f64e](all-wegenenverkeer-installatie.jsonld#L26081)](all-wegenenverkeer-installatie.jsonld#L7204), replace with 'onder andere'
+2026-12-11T12:32:51.216Z warn: [JsonLdValidationService]: Found abbreviation 'e.d' in sentence 'Een pyloon is een taps toelopende hoge constructie, als drager van kabels e.d. (bv. een hoogspanningmast of een mast van een brug).' for subject: [[urn:oslo-toolchain:710ad26a8b75d221e781a28fe7bd9f1250c7e62ce167298aadd7827605b96a80](all-wegenenverkeer-installatie.jsonld#L25343)](all-wegenenverkeer-installatie.jsonld#L2893), replace with 'en dergelijke'
 
-2026-12-11T10:06:43.856Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Mogelijke opties van eenheid types/' for subject: [urn:oslo-toolchain:31c591bc2a345346261a44b618289d14f31c84977903e4ce4af1561f3a3fe758](all-wegenenverkeer-installatie.jsonld#L7499)
+2026-12-11T12:32:51.217Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Een pyloon is een taps toelopende hoge constructie, als drager van kabels e.d. (bv. een hoogspanningmast of een mast van een brug).' for subject: [[urn:oslo-toolchain:710ad26a8b75d221e781a28fe7bd9f1250c7e62ce167298aadd7827605b96a80](all-wegenenverkeer-installatie.jsonld#L25343)](all-wegenenverkeer-installatie.jsonld#L2893), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.857Z warn: [JsonLdValidationService]: Found abbreviation 'oa' in sentence 'Dit is een document waarin allerlei berekeningen bijgehouden worden omtrent de stabiliteit en sterkte van de geluidswerende constructie (oa de variatie in statische belasting en windbelasting over het verloop van geluidswerende constructie).' for subject: [urn:oslo-toolchain:14e71d9852d5186514cfac2ae9ef8d21420d27c157532737120c0e8a5bb60b07](all-wegenenverkeer-installatie.jsonld#L9463), replace with 'onder andere'
+2026-12-11T12:32:51.217Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Voorziening om opwaartse reacties ter hoogte van de steunpunten tegen te gaan, bv. stalen staven. Dit element maakt de verbinding tussen brugdeel en landhoofd/pijler en bevindt zich in de onmiddellijke omgeving van de opleggingen. De oplegging (dit is een andere klasse) kan zowel druk als trek opnemen en kan ook gebruikt worden als een voorziening tegen negatieve reactie.' for subject: [[urn:oslo-toolchain:ffe2d2c1db53da5cfb19c52f98aa09bd9f2bab975ad3536c9922f79b32ba2acc](all-wegenenverkeer-installatie.jsonld#L25359)](all-wegenenverkeer-installatie.jsonld#L3134), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.858Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'Tekening of plan van de brugligger. Deze omvat o.a. ook afmetingen,...' for subject: [urn:oslo-toolchain:93acb0dea55ad10d8becef63dede6f0f87e4c9d578755d386887fcca10c20017](all-wegenenverkeer-installatie.jsonld#L10817), replace with 'onder andere'
+2026-12-11T12:32:51.218Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Lijst van voorkomende types aardingsnet' for subject: [urn:oslo-toolchain:f673c75e71b071176e9bfa0de03d86a1247b12a414e1b5fdc1662fd7d174e9e8](all-wegenenverkeer-installatie.jsonld#L5249)
 
-2026-12-11T10:06:43.858Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'De rekennota van de combiwand, met o.a. de vermelding van UGT's en GGT's.' for subject: [urn:oslo-toolchain:b4a8080862b6a92e3080e5f2d15fec4ecf302c1c6a784604580fa35c36301e5c](all-wegenenverkeer-installatie.jsonld#L11121), replace with 'onder andere'
+2026-12-11T12:32:51.218Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Een vast draaipunt waar de rotatie van een bewegend onderdeel plaatsvindt rond een as. Het scharnierpunt is samengesteld uit kleinere onderdelen zoals een as, ring, draagstoel, …' for subject: [[urn:oslo-toolchain:49e380780678112119872da28b9d7e1d5afee2b156161da166377b38e642d55a](all-wegenenverkeer-installatie.jsonld#L25849)](all-wegenenverkeer-installatie.jsonld#L5853)
 
-2026-12-11T10:06:43.859Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'De individuele afstand tussen opeenvolgende opleggingen, in meter. Dit wordt uitgedrukt gaande van LO naar RO, of in oplopende kilometerpunten. Er kunnen meerdere waarden mogelijk zijn (vb.: voor hyperstatische brugdelen).' for subject: [urn:oslo-toolchain:2c829c3031d763f348cba46577942f37cbe093fd9071f92a2492c036600f4c7c](all-wegenenverkeer-installatie.jsonld#L14425), replace with 'bijvoorbeeld'
+2026-12-11T12:32:51.218Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een aaneengesloten reeks van benen die samen een verbinding realiseren over het netwerk, gebruik makende van eenzelfde technologie (vb SDH, OTN...). De verschillende benen binnen een pad volgen bij voorkeur een gescheiden geografisch traject binnen het netwerk.' for subject: [[urn:oslo-toolchain:b82863a055ddacc471e3b043e09c038b1f971165e98534c3dc87869b6a334da3](all-wegenenverkeer-installatie.jsonld#L25962)](all-wegenenverkeer-installatie.jsonld#L6267), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.862Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Complex datatype om het type beweegbare waterkerende constructie aan te duiden' for subject: [urn:oslo-toolchain:3e0534d9491e303a0360dc8accdcc774588901caf468abd68076c647dc338ea9](all-wegenenverkeer-installatie.jsonld#L24419)
+2026-12-11T12:32:51.218Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'Een aaneengesloten reeks van links die samen een traject realiseren over het netwerk,gebruik makende van eenzelfde technologie (vb SDH,OTN...).' for subject: [[urn:oslo-toolchain:63475033ec81c93c23d0d0d5a71e8120de274f24f35848cdc7c835c9c38bf9c8](all-wegenenverkeer-installatie.jsonld#L25970)](all-wegenenverkeer-installatie.jsonld#L6337), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.862Z warn: [JsonLdValidationService]: Found abbreviation 'd.m.v' in sentence 'Diepfundering waarbij d.m.v. palen de belasting wordt afgedragen naar de diepe ondergrond. Enkel te gebruiken wanneer het type paal niet gekend is.' for subject: [urn:oslo-toolchain:98206b41916681bc69951559e5bdfc738bac4bd007a5afb24cc44e1f9fc692af](all-wegenenverkeer-installatie.jsonld#L25007), replace with 'door middel van'
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Netwerk dat bestaat uit meerdere L3 switches. Zij verbinden de verschillende L2 access structuren met de datacentres' for subject: [[urn:oslo-toolchain:4200ef66289bd6da4370acec56d9f69df832770e26a4b6ac3c0a69413cf33790](all-wegenenverkeer-installatie.jsonld#L25974)](all-wegenenverkeer-installatie.jsonld#L6372)
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Complex datatype waarmee een referentienummer zoals gekend bij de externe partij bv. aannemer, VLCC, ... kan toegevoegd worden aan object.' for subject: [urn:oslo-toolchain:8a2dc8d1eca97f018f919daa154030c213ba84d71fc1587d530bca8cacd685a7](all-wegenenverkeer-installatie.jsonld#L26518), replace with 'bijvoorbeeld'
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Een overbrenging of transmissie brengt een vermogen (bv. van een motor) over op een bewegingsmechanisme. Daarbij kan de snelheid, de kracht en het koppel aangepast worden aan de noden van het bewegingsmechanisme (bv. door gebruik te maken van een tandwielkast).' for subject: [[urn:oslo-toolchain:6d483aa5dbd7ed3b34d28adabff8bec3a10e7b37a626c39ae259ac282c8fcfda](all-wegenenverkeer-installatie.jsonld#L25990)](all-wegenenverkeer-installatie.jsonld#L6562), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het prioriteitsniveau dat aangeeft hoe dringend iets moet onderhouden/gerepareerd worden' for subject: [urn:oslo-toolchain:3a94fc8d417f14f7628d1c42702d1c8e3a88ffe4c2ef7c11d663a5ee3ebee5d4](all-wegenenverkeer-installatie.jsonld#L27589)
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het geheel van componenten die ontworpen zijn om snel en effectief de evacuatie van mensen te faciliteren vanuit de voertuigkoker/rijwegkoker tot een veilige ruimte' for subject: [[urn:oslo-toolchain:1470e7c7a818cf34d105d7333a3541242ebf75592a7a7fbf197a0163f31d7ea8](all-wegenenverkeer-installatie.jsonld#L26057)](all-wegenenverkeer-installatie.jsonld#L7055)
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:9cba855294581c06ce3d28f67c6af6a5023b04cd71e8d78b1fcea60e6f6dc311](all-wegenenverkeer-installatie.jsonld#L8046)
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'Het geheel van o.a. slagbomen,verkeerslichten en detectielussen in functie van de afsluiting van een koker.' for subject: [[urn:oslo-toolchain:61da9c33517185ce9106cef238b3c38e304aa68fa9f140c505f8cb56eb624a63](all-wegenenverkeer-installatie.jsonld#L26081)](all-wegenenverkeer-installatie.jsonld#L7229), replace with 'onder andere'
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [[urn:oslo-toolchain:eafb5b6f128aa13c52ac0a9c98e4e0f0c9f0b563a851ca0b34610f88d02a49b1](all-wegenenverkeer-installatie.jsonld#L26237)](all-wegenenverkeer-installatie.jsonld#L8150)
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Mogelijke opties van eenheid types/' for subject: [urn:oslo-toolchain:03793a46c65d7fcd2bbb0d2060629ae772026fa779bfb3524e1b969b4952a1d3](all-wegenenverkeer-installatie.jsonld#L7524)
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:7f1a2a75c4821216673f7bb17066185199423d7ddd41cb94b149f07c4440a149](all-wegenenverkeer-installatie.jsonld#L26927)
+2026-12-11T12:32:51.219Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Een groepstype dat een coordinatiesysteem voor verkeerslichten beschrijft (CVL)' for subject: [[urn:oslo-toolchain:c7e797584f8238e9d46ada7af3e8837564c05d8fa505f0c72509ede72124e70d](all-wegenenverkeer-installatie.jsonld#L26176)](all-wegenenverkeer-installatie.jsonld#L7891)
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:7e30058b1330459d2f88fdf87e1af62530794f602b2ce092c4b88bf1a5c99404](all-wegenenverkeer-installatie.jsonld#L23793)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Het type van ecokoker zoals bv. amfibieënkoker, ….' for subject: [urn:oslo-toolchain:2ab7fc8fb7c468e7ad01d8fbc2210e2df87bd97adc61e71214345909e136b0ea](all-wegenenverkeer-installatie.jsonld#L9053), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:ad9210292f602db8ee6064f83c40d540d92d3e2a47faa3f6d44c2fc0a803e957](all-wegenenverkeer-installatie.jsonld#L23837)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found abbreviation 'oa' in sentence 'Dit is een document waarin allerlei berekeningen bijgehouden worden omtrent de stabiliteit en sterkte van de geluidswerende constructie (oa de variatie in statische belasting en windbelasting over het verloop van geluidswerende constructie).' for subject: [urn:oslo-toolchain:22dbf58dec13018a884d2305dc751ec97956328565b4e3a353d8f18f5ce0dc0a](all-wegenenverkeer-installatie.jsonld#L9457), replace with 'onder andere'
 
-2026-12-11T10:06:43.863Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:c5f1f4df28cb4a9982dbf6cdd511c2c484efb05094e373952cf7134a533c16d6](all-wegenenverkeer-installatie.jsonld#L23881)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Het type van ecoduct, zoals bv ecoveloduct, bermbrug,….' for subject: [urn:oslo-toolchain:ef00c5085f2e4cd929d3ed583146e652a0f4dc1a468387b8b5246e2d3d73b1a6](all-wegenenverkeer-installatie.jsonld#L9691), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:4272297f33f92240e195a1b80a75ec753c79aeeff2071cbd9b912a18444ce4a7](all-wegenenverkeer-installatie.jsonld#L23925)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het grootste schip dat door de sluis kan passeren' for subject: [urn:oslo-toolchain:246d698e6f3c2e83f6907713e8271ed2ecb36d6afd58642679d416434be63103](all-wegenenverkeer-installatie.jsonld#L10033)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:feb8ec15a3abf4352c856cd7a10e0fe5ee8a5a053c239790c7045a2e04ce2b3f](all-wegenenverkeer-installatie.jsonld#L23969)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Geeft aan of er een stopstreep aanwezig is' for subject: [urn:oslo-toolchain:87ba848b227d0c201849967b0a728055c684b9c1607b58394ee0b9dbf9a3e4e4](all-wegenenverkeer-installatie.jsonld#L10109)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:f597b9848cf20874969106db232879a521960501a00d0cb13170db9aa1381830](all-wegenenverkeer-installatie.jsonld#L24013)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De dikte van de bodembescherming uitgedrukt in cm' for subject: [urn:oslo-toolchain:f71f7b13a4b97f6bb6dceb5ab5403de030e130d7e67151b8ca94bf9b7fb62632](all-wegenenverkeer-installatie.jsonld#L10337)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:5b4c54f13824be2a15ee50f874000d30754a63b6574a47c36795bc532c48d0c2](all-wegenenverkeer-installatie.jsonld#L24057)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Geeft aan of de bodembescherming al dan niet voegen heeft' for subject: [urn:oslo-toolchain:cc2e18065735b3339c22e94ee7b36173780f1fce806b08c1e1b8f8e5f25ee05a](all-wegenenverkeer-installatie.jsonld#L10413)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:fa95699b0ff64a8d7032ea86817d0e92070a1ae951d386bc0ae4f248a63b88ff](all-wegenenverkeer-installatie.jsonld#L24101)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het peil van de bovenkant van de vloer' for subject: [urn:oslo-toolchain:039950abc182f267f49c8c369479b594c7fd78d790063825fd66151a6aadbe4a](all-wegenenverkeer-installatie.jsonld#L10565)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.9.0-RC4' for subject: [[urn:oslo-toolchain:bbce11fa7462fc76393d6b49806da65bfe904615b6624b23ee568e02b2e1c0fd](all-wegenenverkeer-installatie.jsonld#L26229)](all-wegenenverkeer-installatie.jsonld#L8077)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De verschillende mogelijkheden m.b.t. het materiaal van de aanslag' for subject: [urn:oslo-toolchain:a4af960ef4dbcf93cb209851b8aed5066cee3c43941f94b389899dd1c660e183](all-wegenenverkeer-installatie.jsonld#L10679)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.9.0-RC4' for subject: [urn:oslo-toolchain:37e7493e4334cda9be26fb9069d2d4ac4884baedd286548b5b0c939ad3778d50](all-wegenenverkeer-installatie.jsonld#L23749)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De verschillende mogelijkheden m.b.t. het materiaal van de aanslag' for subject: [urn:oslo-toolchain:fa34ebf3681b735b86eeb409a0f49693a35adb79b61aa6b716f356be24a0c401](all-wegenenverkeer-installatie.jsonld#L10869)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.12.0-RC2' for subject: [[urn:oslo-toolchain:59b5d2e51bcdf40fdd1086e954ecc3af82a4d046cb709228be01756092bf2425](all-wegenenverkeer-installatie.jsonld#L26233)](all-wegenenverkeer-installatie.jsonld#L8112)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De verschillende mogelijkheden m.b.t. het materiaal van de aanslag' for subject: [urn:oslo-toolchain:9c9087f7700693b1365ddb7d99ae0a83542a3c83da93ceab2ca0d8db1c49c89a](all-wegenenverkeer-installatie.jsonld#L18687)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.10.0-RC2' for subject: [[urn:oslo-toolchain:0d9c495ad0fd8cddd384d6ce4a8e54e2eca815b2787fe62f190c3686eaec8b7c](all-wegenenverkeer-installatie.jsonld#L26241)](all-wegenenverkeer-installatie.jsonld#L8185)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Verwijst naar de type van draagstructuur gebruikt in beweegbare waterkerende constructies en tijdelijke waterkerende constructies' for subject: [urn:oslo-toolchain:f3ae9881045fa9d724142eef79cca9088349aa9f2afbc70b43b1a512143c427c](all-wegenenverkeer-installatie.jsonld#L10717)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 0.0.0-RC0' for subject: [urn:oslo-toolchain:b47beaaba8248d3840241fe9ca9903a09bf76abee41fc391f6dd18b80eb3562f](all-wegenenverkeer-installatie.jsonld#L8220)
+2026-12-11T12:32:51.220Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Geeft aan welke functie het rioleringsstelsel vervult,' for subject: [urn:oslo-toolchain:41f0bb0aac9b77375626a7f52c14ffa2778ee9ec0f18ff7faa2b168e25f34be9](all-wegenenverkeer-installatie.jsonld#L10945)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.11.0-RC1' for subject: [[urn:oslo-toolchain:32ce2f50aa86dbf5536ac7fedd9536e7cdc0d4380e1b78bc9ca5a63135cbb896](all-wegenenverkeer-installatie.jsonld#L26245)](all-wegenenverkeer-installatie.jsonld#L8251)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het type van de zijden dat de kolom heeft (recht, rond, schuin,...)' for subject: [urn:oslo-toolchain:1ff2068fac4c56edb55129d70a70236a1dc02799ada40e1a5551f96b06e981f9](all-wegenenverkeer-installatie.jsonld#L11881)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.11.0-RC1' for subject: [urn:oslo-toolchain:3b31f44d7c46eaa07aa845ed509c67074673fff09b6c6619c760181d71b099e3](all-wegenenverkeer-installatie.jsonld#L8286)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'Tekening of plan van de brugligger. Deze omvat o.a. ook afmetingen,...' for subject: [urn:oslo-toolchain:899a94298f47f0b7816a40934692d11f2f44343150667e40da249086ee405ced](all-wegenenverkeer-installatie.jsonld#L11957), replace with 'onder andere'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.18.0-RC1' for subject: [[urn:oslo-toolchain:b7d97c17e79577b9cd06269a7deacaa25851a38bdbf6355d4b7b1890c634c76d](all-wegenenverkeer-installatie.jsonld#L26249)](all-wegenenverkeer-installatie.jsonld#L8317)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found abbreviation 'o.a' in sentence 'De rekennota van de combiwand, met o.a. de vermelding van UGT's en GGT's.' for subject: [urn:oslo-toolchain:190e52162bab633673bd0fa73d772583ca812c9671a3eae5c18519c2dbc5f584](all-wegenenverkeer-installatie.jsonld#L12261), replace with 'onder andere'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:c0cb0c9778e4976cff4b65d7b7f32e68ed9633470330cf292ae3b374f948f553](all-wegenenverkeer-installatie.jsonld#L24277)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De technische gegevens van de MV-paal (detail afmetingen, dikte, hoogte, groutspecificaties,...)' for subject: [urn:oslo-toolchain:7ea8a7752a20fb2fc64425126418059a139c6d8bc22e40144c7836b8f8d0e117](all-wegenenverkeer-installatie.jsonld#L12489)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.19.0-RC3' for subject: [urn:oslo-toolchain:9cbb237e9e39f1f04cea6c5e1aa9b403eba6534885cd73675387a90f08266004](all-wegenenverkeer-installatie.jsonld#L8661)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De vorm van de leuning' for subject: [urn:oslo-toolchain:e8eff327018d9cdbcd6f5b6946d97d6916279e4c4f657a0a923bc1bba1c50cf6](all-wegenenverkeer-installatie.jsonld#L14419)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Bijvoorbeeld: boven, rechts, links' for subject: [urn:oslo-toolchain:c6b7d0b67993d2776a687b3be349266fab6c4646b51bc67cdd31ab3e737a4929](all-wegenenverkeer-installatie.jsonld#L9097)
+2026-12-11T12:32:51.221Z warn: [JsonLdValidationService]: Found abbreviation 'vb' in sentence 'De individuele afstand tussen opeenvolgende opleggingen, in meter. Dit wordt uitgedrukt gaande van LO naar RO, of in oplopende kilometerpunten. Er kunnen meerdere waarden mogelijk zijn (vb.: voor hyperstatische brugdelen).' for subject: [urn:oslo-toolchain:4bcd634b443c68d0578cd3cdb51636f5c60961e3a422eb3dad082078bf3416c7](all-wegenenverkeer-installatie.jsonld#L15565), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.1.0-RC2' for subject: [urn:oslo-toolchain:cf6d1f782a1210fb4f87f66bc4d2ff4a0dd7456c285840cc8dd50b46a7e6c5e7](all-wegenenverkeer-installatie.jsonld#L9887)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Totale breedte van de bovenbouw, gemeten loodrecht op de lengteas van de bovenliggende weg, tussen de uiterste grens van de constructie, uitgedrukt in meter. Indien de breedte van de constructie variabel is (bv. trapeziumvormige brug, boog die uitwaaiert), wordt de gemiddelde breedte van de constructie genomen — d.w.z. de gemiddelde breedte van de dwarsprofielen gemeten loodrecht op de bovenliggende weg.' for subject: [urn:oslo-toolchain:21c107608c534047f905c23eaa76c43f4994a6640d2ce443f066657c01a3d5f0](all-wegenenverkeer-installatie.jsonld#L16363), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC1' for subject: [urn:oslo-toolchain:214b84cf321b5b8d92649af3921c264ad90db85bff38356ae9926600f1d2fc6f](all-wegenenverkeer-installatie.jsonld#L9969)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het aantal elementen waaruit de tijdelijke waterkerende constructie bestaat' for subject: [urn:oslo-toolchain:e0c835405bf77c90a3000066b6f15024eb337fa93cf13f94d6b96a838b86dfe8](all-wegenenverkeer-installatie.jsonld#L17243)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:c4263e2c363dc393218b66478569d56978e7809ac2193a6f11d112278e3e19a2](all-wegenenverkeer-installatie.jsonld#L10127)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De natte sectie van het omloopriool uitgedrukt in vierkante meter' for subject: [urn:oslo-toolchain:ddf86d385d31977d43947725ab8220bbc85760c07bd01d1d8dc61358afb6d9c2](all-wegenenverkeer-installatie.jsonld#L17547)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:53bcfe4a981d59babf4091b7ca8cc5d696db767c61b478bdc25b932aa32a1e93](all-wegenenverkeer-installatie.jsonld#L11729)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Complex datatype om het type beweegbare waterkerende constructie aan te duiden' for subject: [urn:oslo-toolchain:52cf84fcb2cab849c8c81e0a8783ffa4b483130a93559275baf89402d0b7d1f5](all-wegenenverkeer-installatie.jsonld#L24419)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC2' for subject: [urn:oslo-toolchain:ff879e5527a3eaee9210aedb3f3cce585a8ac874d4d9cc0a741d30dc5f1dab32](all-wegenenverkeer-installatie.jsonld#L12989)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Complex datatype om het type beweegbare waterkerende constructie aan te duiden' for subject: [urn:oslo-toolchain:36c82c081137e7b7cd347706363dcaf7969a9a69d91ecae816065a89d5298f60](all-wegenenverkeer-installatie.jsonld#L17965)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC2' for subject: [urn:oslo-toolchain:9503f1045b1904633a310d12bcfd6e5d097ad790166c765acb1a5ad959fb64e8](all-wegenenverkeer-installatie.jsonld#L13033)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De afmetingen van de deurkamer, breedte en lengte, uitgedrukt in meter' for subject: [urn:oslo-toolchain:c74f9e02501b7266bef3a7ac873298e2dca0d988dfe6cb1cf8297b5e74d58ec8](all-wegenenverkeer-installatie.jsonld#L18383)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:1302e7f0a3d4078f051bb09035ae8fee9fdb81dadf48c848667edfa4a3319a58](all-wegenenverkeer-installatie.jsonld#L13077)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De afmetingen van de deurkamer, breedte en lengte, uitgedrukt in meter' for subject: [urn:oslo-toolchain:13c02c249f44fb86d7bffcc924b4dd4748a8f76512bbc1438642bf26ae636cfe](all-wegenenverkeer-installatie.jsonld#L18421)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:2dd9f8d2e17679c3d907e4477297c4dc6545370df6d4fd8419e994da0310825b](all-wegenenverkeer-installatie.jsonld#L13235)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De afmetingen van de deurkas, breedte en lengte, uitgedrukt in meter' for subject: [urn:oslo-toolchain:3929bbe0f53f490455934efea6b83d149e363ad657ca09182ce20fb877990308](all-wegenenverkeer-installatie.jsonld#L18459)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.20.0-RC1' for subject: [urn:oslo-toolchain:6a40eba7dae4c8292fe889000d4f92ec62b8bca6c4a3f8f713e84e8a40b1f10a](all-wegenenverkeer-installatie.jsonld#L13621)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De maximale toelaatbare Breedte' for subject: [urn:oslo-toolchain:cb0ac1a9f570b6e844fc4b83e573b1fb1aeff219a8f1152f13399189750c360c](all-wegenenverkeer-installatie.jsonld#L18763)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.20.0-RC1' for subject: [urn:oslo-toolchain:522be33d9e54568aaf94506457c9eb29498e80c7195113be87f228e380e2c334](all-wegenenverkeer-installatie.jsonld#L15337)
+2026-12-11T12:32:51.222Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'De wijze waarop verschillende aardingen (bv. laagspanningsaarding, nulpuntsaarding, hoogspanningsaarding) zich t.o.v. elkaar bevinden: ofwel bevinden alle aardingen zich uit elkaars invloedssfeer en hebben ze geen impact op elkaars potentiaal ofwel zijn alle aardverbindingen galvanisch met elkaar in contact. In het eerste geval spreekt men van gescheiden aardingsstelsel, in het tweede geval van een globale aarding.' for subject: [urn:oslo-toolchain:81c70d5c2a02d8841ceca32e6750e8e89a31d469e554d5ca11c89463ff3db1e2](all-wegenenverkeer-installatie.jsonld#L19149), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Voor een globaal aardingsstelsel moet een attest voorzien worden zoniet moet er van uitgegaan worden dat het om een gescheiden stelsel gaat' for subject: [urn:oslo-toolchain:18a270aeaa76f7ec2dd2a1716085f0c3cc615e36639c81c16898145875d51fb0](all-wegenenverkeer-installatie.jsonld#L19301)
+2026-12-11T12:32:51.223Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Geeft aan hoe de verbinding tussen Netwerkelementen fysiek gerealiseerd wordt' for subject: [urn:oslo-toolchain:075d3f07aaf1a205387feccc0a7d6256c86dc62e217fafd98289347fbb5e88e9](all-wegenenverkeer-installatie.jsonld#L21207)
 
-2026-12-11T10:06:43.864Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Deze eigenschap is tijdelijk toegevoegd in het kader van het verweven van Legacy data en OTL data. De informatie in deze eigenschap zal op termijn moeten worden bijgehouden  in het type Datakabel' for subject: [urn:oslo-toolchain:8d4cd4114fc0540a30fe8b8c611f74639b6c910d4e606908da758e7c80ac6790](all-wegenenverkeer-installatie.jsonld#L22997)
+2026-12-11T12:32:51.223Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Referentie zoals gekend bij een externe partij bv. aannemer, VLCC, ...' for subject: [urn:oslo-toolchain:05eb96b57439b5977faee50bc79552921ea2ac28b45182d05e0a7327c058637d](all-wegenenverkeer-installatie.jsonld#L22391), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.867Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Verkeersbord - verkeersteken' for subject: [[urn:oslo-toolchain:ee83634e565e124cf5c4d3003c19d163defa7b587d38e8b1ba420e2c73833471](all-wegenenverkeer-installatie.jsonld#L24577)](all-wegenenverkeer-installatie.jsonld#L217)
+2026-12-11T12:32:51.223Z warn: [JsonLdValidationService]: Found sentence without a '.': 'De afmetingen van de lussen als lengte en breedte volgens een lijst van vaste afmetingen' for subject: [urn:oslo-toolchain:700acd620ed1c465003b0cce9a66c47a6860e218bc8274edb39e47ece46be1aa](all-wegenenverkeer-installatie.jsonld#L22827)
 
-2026-12-11T10:06:43.867Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Type vakwerk-element' for subject: [urn:oslo-toolchain:bd43be726db8508dc7cd6ad9b6365f488e62a6b29b66821ed8532f81eff038e7](all-wegenenverkeer-installatie.jsonld#L816)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found abbreviation 'd.m.v' in sentence 'Diepfundering waarbij d.m.v. palen de belasting wordt afgedragen naar de diepe ondergrond. Enkel te gebruiken wanneer het type paal niet gekend is.' for subject: [urn:oslo-toolchain:d95bc15abdb93d01a482d5d040754026f1b66129f97bfabb2a29558c792267c0](all-wegenenverkeer-installatie.jsonld#L25093), replace with 'door middel van'
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Secans- of tangenspalenwand' for subject: [[urn:oslo-toolchain:5fc1d7fe790a84ae0602ede8ebb80062431556ee0ff4b96e06f3e110e8dfa48e](all-wegenenverkeer-installatie.jsonld#L25065)](all-wegenenverkeer-installatie.jsonld#L1524)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Abstracte met technisch document' for subject: [urn:oslo-toolchain:cdd4fd1005880231d4b105e39846014e34f35f6594f5de353bc6d873d78b6ec4](all-wegenenverkeer-installatie.jsonld#L25371)
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'L-muur' for subject: [[urn:oslo-toolchain:253b3c97b2080d5db4dc1ba1c95b363b86d1638141c930225ef6c7e482df8985](all-wegenenverkeer-installatie.jsonld#L25108)](all-wegenenverkeer-installatie.jsonld#L1684)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Abstracte om de streefpeilen en relevante ontwerpwaterstanden (afwaarts & opwaarts) van sluizen en stuwen te bundelen' for subject: [urn:oslo-toolchain:8b7af39a293328c357b80fdedd6f8872aab36d453cd2d003c0314b0109bc8661](all-wegenenverkeer-installatie.jsonld#L25434)
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Groep dwarse- en figuratiemarkering' for subject: [[urn:oslo-toolchain:e9c65bccb4bdf5c897eaf3140b76f5d0828f0c5994bb14acc9cf3ac7f028cfe3](all-wegenenverkeer-installatie.jsonld#L25194)](all-wegenenverkeer-installatie.jsonld#L2014)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Abstracte om eigenschappen en relaties te bundelen voor sluishoofd en stuwhoofd' for subject: [urn:oslo-toolchain:36f0b7a7e661659865ab6dfb50c3465784ac8dad4774b308aa978579cbf28cb2](all-wegenenverkeer-installatie.jsonld#L25536)
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Draagstructuur van een beweegbare -en tijdelijke waterkerende constructie' for subject: [[urn:oslo-toolchain:6709754b9793ab06c2ef6d6f885e923dbbdc89ec5e06de88b436b2be3a9d1f86](all-wegenenverkeer-installatie.jsonld#L25563)](all-wegenenverkeer-installatie.jsonld#L4423)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Een abstracte klasse voor de Voedt- en Sturing-relaties van allerlei types elektromechansiche afbakening (anders dan de gewone openbare verlichting) in en langs de weg' for subject: [urn:oslo-toolchain:bddf845bcc8a4b4ab4f26a57e47d9f23777a58b5bac58f88c8a3d049ccb6c3d6](all-wegenenverkeer-installatie.jsonld#L25810)
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Bi-Flash installatie' for subject: [[urn:oslo-toolchain:06e81a3cafb75a5240838855610380555aa765cbdcc5d0fe2982671b3ec31219](all-wegenenverkeer-installatie.jsonld#L25802)](all-wegenenverkeer-installatie.jsonld#L5623)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Abstracte met staalsoorten' for subject: [urn:oslo-toolchain:bc059cf9f12bc05441b75020f0202d127ea93bfa1f0ae78c1cc64a55bc34101f](all-wegenenverkeer-installatie.jsonld#L25861)
 
-2026-12-11T10:06:43.868Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Z-pad type' for subject: [urn:oslo-toolchain:42dc0c7a6c67d09a5877580c42db10b3bb1b304e402459d97493559e929c5f8f](all-wegenenverkeer-installatie.jsonld#L6487)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found abbreviation 'bv' in sentence 'Complex datatype waarmee een referentienummer zoals gekend bij de externe partij bv. aannemer, VLCC, ... kan toegevoegd worden aan object.' for subject: [urn:oslo-toolchain:da6bc1937940bc2902fa72897b7abe4891048bf25e9d6c3ccc6a2c8a79b1d1ee](all-wegenenverkeer-installatie.jsonld#L26518), replace with 'bijvoorbeeld'
 
-2026-12-11T10:06:43.869Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-module' for subject: [[urn:oslo-toolchain:dff85c0fd50885c68ac180ea98b6368ad8771283df5836ebcd02f391b7cd05c4](all-wegenenverkeer-installatie.jsonld#L26113)](all-wegenenverkeer-installatie.jsonld#L7461)
+2026-12-11T12:32:51.224Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Het prioriteitsniveau dat aangeeft hoe dringend iets moet onderhouden/gerepareerd worden' for subject: [urn:oslo-toolchain:6946d55fc02812396489c6795233d6423bd999537a92608bb641ecc93f6d9391](all-wegenenverkeer-installatie.jsonld#L27589)
 
-2026-12-11T10:06:43.869Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-meetpunt' for subject: [[urn:oslo-toolchain:2228017f47d4332acbc6ca993cb8b68e215f63ba9a9b6f52d71946b913233ec2](all-wegenenverkeer-installatie.jsonld#L26152)](all-wegenenverkeer-installatie.jsonld#L7611)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Complex datatype voor een rapport waarin vastgelegd wordt dat een apparaat of installatie voldoet aan vooropgestelde kwaliteitseisen. Kan vereist zijn voor de tegenstelbaarheid van het gebruik van het toestel of de installatie in kwestie' for subject: [urn:oslo-toolchain:c198e045ff31d0ce80d25be522a19b9eda20bc086ea6d5df8c0efce6930e6fb3](all-wegenenverkeer-installatie.jsonld#L27704)
 
-2026-12-11T10:06:43.869Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-installatie' for subject: [[urn:oslo-toolchain:bbce11fa7462fc76393d6b49806da65bfe904615b6624b23ee568e02b2e1c0fd](all-wegenenverkeer-installatie.jsonld#L26229)](all-wegenenverkeer-installatie.jsonld#L8077)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:760dc3293eb851f9088c583d502b12a9d5a7ce392e8b7d9e477f8aa58d5c615e](all-wegenenverkeer-installatie.jsonld#L8071)
 
-2026-12-11T10:06:43.869Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'type vakwerk-element' for subject: [urn:oslo-toolchain:ac9097c35fbedcc69f245746f2bff8e473be7e49c9e7b3765d2194b00414450d](all-wegenenverkeer-installatie.jsonld#L10665)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [[urn:oslo-toolchain:7f59d79d796491d78f333766f3ef4c02507dd8ab03c05bbe6c8659ca3a7a6567](all-wegenenverkeer-installatie.jsonld#L26237)](all-wegenenverkeer-installatie.jsonld#L8175)
 
-2026-12-11T10:06:43.869Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'technische fiche L-muur' for subject: [urn:oslo-toolchain:b204f2bc3faff708fc69f527c72f467495ec7138ca0abb9c985480ba2d26d79b](all-wegenenverkeer-installatie.jsonld#L12381)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:2ae0dbf48c28b091212e3e8a50aeaf2f086a23b854baec4552a50dacb122d8c7](all-wegenenverkeer-installatie.jsonld#L26973)
 
-2026-12-11T10:06:43.870Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'heeft voeding op zonne-energie' for subject: [urn:oslo-toolchain:b59e0921dd9715d04a0ac2f4b80c5fecefb436f87b67193ed4b43ffbd93536c6](all-wegenenverkeer-installatie.jsonld#L20143)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:b7f8d67d68b2fa286f0e85e2a056c07fab99eb19dc84520b0f2cdfdec98ee3f6](all-wegenenverkeer-installatie.jsonld#L23793)
 
-2026-12-11T10:06:43.870Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'geleidingsgroep T-nummer' for subject: [urn:oslo-toolchain:93bf6f3a372368c9e9a00e785a91cf8a0bc299620d48535df7e1570696cce548](all-wegenenverkeer-installatie.jsonld#L21131)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:1f458996c023e63c612e75d843449c487c209c556b71e19b5d4927e05756bb0e](all-wegenenverkeer-installatie.jsonld#L23837)
 
-2026-12-11T10:06:43.870Z warn: [JsonLdValidationService]: Labels must not end with a '.': 'Aardingsstelsel details.' for subject: [urn:oslo-toolchain:78fc3a35b852f1c334e66c560496df5239097cad2539d02b44f35ddfc2fb1249](all-wegenenverkeer-installatie.jsonld#L24467)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:1d1bcf38ba71a47db5ccf23b3fb861d5c8faf635e1994f43b47ada3be5389314](all-wegenenverkeer-installatie.jsonld#L23881)
 
-2026-12-11T10:06:43.871Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'IPv4-adres' for subject: [urn:oslo-toolchain:0bf751b2eec6cc5cade9450b933d9723daa3eef7f090554be425f7236489541c](all-wegenenverkeer-installatie.jsonld#L27422)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:fd3a7d31c23459c62ddf65ea2a080dd8e60bc0d45837a7825a65a01cc19cfd47](all-wegenenverkeer-installatie.jsonld#L23925)
 
-2026-12-11T10:06:43.871Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-lus uitslijprichting' for subject: [urn:oslo-toolchain:3d473a7d3e1f5e2904e7f8ce2c6da5472fa3beca167e3a1bda5b1be9ae2d8da3](all-wegenenverkeer-installatie.jsonld#L27543)
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:7308005fb3fa87b002b9c8ebc30daecf347974dab50e882858ba2c18f93d388c](all-wegenenverkeer-installatie.jsonld#L23969)
 
-2026-12-11T10:06:43.882Z info: [JsonLdValidationService]: Validation successful! All assigned URIs are whitelisted.
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:55acb4b2f923d7c87107055e76218d3a955b84d97c59ef8576c04b7c4e61b0fc](all-wegenenverkeer-installatie.jsonld#L24013)
 
-2026-12-11T10:06:43.882Z info: [JsonLdValidationService]: Validation found 50 sentences with spelling mistakes or abbreviations.
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:495fba675faebcb04efa502887292a2706f23ef9f439eb1396db9292130372d8](all-wegenenverkeer-installatie.jsonld#L24057)
 
-2026-12-11T10:06:43.882Z info: [JsonLdValidationService]: Validation found 18 labels with spelling mistakes or abbreviations.
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:f5684a1c6bf41bfd7b992da23b4af4de5f0599eba5bbbec807949712a23b25f8](all-wegenenverkeer-installatie.jsonld#L24101)
 
-2026-12-11T10:06:43.882Z info: [JsonLdValidationService]: Validation successful! All base URIs seem to be valid.
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.9.0-RC4' for subject: [[urn:oslo-toolchain:705376651425eb9014f9efea415bc000db884f1e257f4e619346197a9d443e4d](all-wegenenverkeer-installatie.jsonld#L26229)](all-wegenenverkeer-installatie.jsonld#L8102)
 
-2026-12-11T10:06:43.882Z info: [JsonLdValidationService]: Validation successful! All referenced classes and attributes seem to be included.
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.9.0-RC4' for subject: [urn:oslo-toolchain:28a69aa0792c6790fb08e776d91d9173881cf6d27db4dc3e8fbcd8cb23f602bf](all-wegenenverkeer-installatie.jsonld#L23749)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.12.0-RC2' for subject: [[urn:oslo-toolchain:25c6935b40c85559645f404d4a4f898f15bb5473f2096963b5088831e4bfaf97](all-wegenenverkeer-installatie.jsonld#L26233)](all-wegenenverkeer-installatie.jsonld#L8137)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.10.0-RC2' for subject: [[urn:oslo-toolchain:cd75e64c257ade8cbafcfac667507dd45d5499f7db2c20d77e5a2cf4ff2f6324](all-wegenenverkeer-installatie.jsonld#L26241)](all-wegenenverkeer-installatie.jsonld#L8210)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.11.0-RC1' for subject: [[urn:oslo-toolchain:82856b09523d4423cb8aab3172b4c976d51a59f8374d8f8bea24db8dbbe47575](all-wegenenverkeer-installatie.jsonld#L26245)](all-wegenenverkeer-installatie.jsonld#L8245)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.11.0-RC1' for subject: [urn:oslo-toolchain:c12dd5482a5154a696cb9eb77f6e7ad285a7bb2bf86b75a24d52428e54baaf77](all-wegenenverkeer-installatie.jsonld#L8280)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.18.0-RC1' for subject: [[urn:oslo-toolchain:34b83a79c56a44c07849523b4b6af4196e295bc5f1f84feb211dedea010b99a1](all-wegenenverkeer-installatie.jsonld#L26249)](all-wegenenverkeer-installatie.jsonld#L8311)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Klasse uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:5fee9d143a3cd52fd007e89b74e46d7264245a08f72008d9139761b017e120f7](all-wegenenverkeer-installatie.jsonld#L24277)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.19.0-RC3' for subject: [urn:oslo-toolchain:c3aa425c65c3b0a0951eff9ae28c45b0aab56890ec51c135f9a8171fedb8e29f](all-wegenenverkeer-installatie.jsonld#L8655)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Bijvoorbeeld: boven, rechts, links' for subject: [urn:oslo-toolchain:9098b42929a0cef24cc1887e74746050dea94509f3e37509b6befb757a9e70a4](all-wegenenverkeer-installatie.jsonld#L9091)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.1.0-RC2' for subject: [urn:oslo-toolchain:8f3dd115f4aa20b6c499ca18cfc0e4d3dfa768d86ca22e28f7445535376270cb](all-wegenenverkeer-installatie.jsonld#L11021)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC1' for subject: [urn:oslo-toolchain:f08a0ed3a5f0f4566580a67a3fce3e5ad633a6f75520d1407dafd76896a1a6f6](all-wegenenverkeer-installatie.jsonld#L11103)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'hoek' for subject: [urn:oslo-toolchain:d6067a017244a13e13a2f58e7b0a01bc729ac8db5f8d536aab85d240baf5553f](all-wegenenverkeer-installatie.jsonld#L11185)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:37887983ed55ff0786cd94feed01d1fcc522e93c8bd35460e171912b72e2af1f](all-wegenenverkeer-installatie.jsonld#L11267)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.14.0-RC1' for subject: [urn:oslo-toolchain:34e24b90a231e854c34e5d2562557bf54960691e87d4f94d7d2d0d2559dbd482](all-wegenenverkeer-installatie.jsonld#L12869)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC2' for subject: [urn:oslo-toolchain:b5b4daa1b029beb6c22f8a5bb2d76b6ca86c5ddd191b5f8b6f44b3201e8e6d6b](all-wegenenverkeer-installatie.jsonld#L14129)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.11.0-RC2' for subject: [urn:oslo-toolchain:20048a718371f521d24ff1bedebbd3acec97a1e0929bac24d1d17fd220b2bdad](all-wegenenverkeer-installatie.jsonld#L14173)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:218fdaed226884fdd0d2fbe1633eeb914203af4eac278189c66d7103647af4f4](all-wegenenverkeer-installatie.jsonld#L14217)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.18.0-RC1' for subject: [urn:oslo-toolchain:058f6d9fda0bde983a5c5f5fcc66a6b13d9cf2a92a24b1aad5ed7a75bedb725e](all-wegenenverkeer-installatie.jsonld#L14375)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.20.0-RC1' for subject: [urn:oslo-toolchain:240cfde97b972d0b4972d81f6417ced3a9034fc2302d6ef21353b36433d5ce37](all-wegenenverkeer-installatie.jsonld#L14761)
+
+2026-12-11T12:32:51.225Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Attribuut uit gebruik sinds versie 2.20.0-RC1' for subject: [urn:oslo-toolchain:794ccf58928722543193ab4081b70ae1be3eb8ca3c4ba1cea01f2e7baf4c6b42](all-wegenenverkeer-installatie.jsonld#L16477)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Voor een globaal aardingsstelsel moet een attest voorzien worden zoniet moet er van uitgegaan worden dat het om een gescheiden stelsel gaat' for subject: [urn:oslo-toolchain:dc5d0ff8bd1fe4ded52cf0bced0e790e50e125393983bf54951b1a3de17b87df](all-wegenenverkeer-installatie.jsonld#L19301)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without a '.': 'Deze eigenschap is tijdelijk toegevoegd in het kader van het verweven van Legacy data en OTL data. De informatie in deze eigenschap zal op termijn moeten worden bijgehouden  in het type Datakabel' for subject: [urn:oslo-toolchain:e4659a0e7033af2d27cb3497f10d4c578adae4d3cd3b85386df9131aed5d9660](all-wegenenverkeer-installatie.jsonld#L22997)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#decimal' for subject: [urn:oslo-toolchain:54bf21a7936d2b66def15dce3b7619aa82efa72ddc7b60cd6d38f00b5712d903](all-wegenenverkeer-installatie.jsonld#L26299)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#string' for subject: [urn:oslo-toolchain:77ab3995e673879f71c4dca50f1d62c660c1f4beb76441aa0e0e18046882263c](all-wegenenverkeer-installatie.jsonld#L26420)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#boolean' for subject: [urn:oslo-toolchain:e0828721d88956716e4f3d9b1316e23f1e8250d62df14b298cd253a7f9f3b1f7](all-wegenenverkeer-installatie.jsonld#L26639)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#nonNegativeInteger' for subject: [urn:oslo-toolchain:3ddf1012677e08801193228f85be9d0e3801e30afb3a2ce4c8c2c40ea19c65b4](all-wegenenverkeer-installatie.jsonld#L26852)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#integer' for subject: [urn:oslo-toolchain:f88faddd5b5e8f59dfb1f68a0f078d6c3328b242cc15576b9d13c1234e4428ed](all-wegenenverkeer-installatie.jsonld#L27048)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#date' for subject: [urn:oslo-toolchain:ecf040c9da47c0299d20426988e713a8249858e100e4d552beb2c998bcf855e6](all-wegenenverkeer-installatie.jsonld#L27514)
+
+2026-12-11T12:32:51.226Z warn: [JsonLdValidationService]: Found sentence without capital letter: 'https://www.w3.org/TR/xmlschema-2/#anyURI' for subject: [urn:oslo-toolchain:2f07314863e649aef93a5326826fff9b8a97e5ef5f3d588610bc6723fe7f78bb](all-wegenenverkeer-installatie.jsonld#L27796)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Groep dwarse- en figuratiemarkering' for subject: [[urn:oslo-toolchain:0c3ed19abcf411ec5296480dafde80456bfc8c9b4f3f716b0b0a1b5e4203984f](all-wegenenverkeer-installatie.jsonld#L24662)](all-wegenenverkeer-installatie.jsonld#L361)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Verkeersbord - verkeersteken' for subject: [[urn:oslo-toolchain:92b1f1901e9061b8bec50c6c02012c6bd70fefac344fdee39855fcc9c87aaf1d](all-wegenenverkeer-installatie.jsonld#L24709)](all-wegenenverkeer-installatie.jsonld#L544)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Type vakwerk-element' for subject: [urn:oslo-toolchain:32a1f35043a54ecd67d2bbe1077287c7ea4e58ba34b1b35c83a0f4cc18d26a1a](all-wegenenverkeer-installatie.jsonld#L1143)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Secans- of tangenspalenwand' for subject: [[urn:oslo-toolchain:0e9ac982b12e226be098e51ba6dc2209c4d424bc41192b337ff865d5e23be02e](all-wegenenverkeer-installatie.jsonld#L25151)](all-wegenenverkeer-installatie.jsonld#L1851)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'L-muur' for subject: [[urn:oslo-toolchain:54643092c8737d8105ff42f30211224e53f9a6b6af33ceae3f626c7462a7b2dc](all-wegenenverkeer-installatie.jsonld#L25194)](all-wegenenverkeer-installatie.jsonld#L2011)
+
+2026-12-11T12:32:51.228Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Draagstructuur van een beweegbare -en tijdelijke waterkerende constructie' for subject: [[urn:oslo-toolchain:d3deedb6607ba3e9c0a60d857a6b1f85b791b43641118ac9f5648a1106f8d1ae](all-wegenenverkeer-installatie.jsonld#L25563)](all-wegenenverkeer-installatie.jsonld#L4448)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Bi-Flash installatie' for subject: [[urn:oslo-toolchain:8102de4107306e089b65b4f27f919a2a466d13aec3d4def010e43e023e52c49d](all-wegenenverkeer-installatie.jsonld#L25802)](all-wegenenverkeer-installatie.jsonld#L5648)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'Z-pad type' for subject: [urn:oslo-toolchain:ed49442489edffb199a9403f189987976a4561c80722414c7e9f18f9062e13df](all-wegenenverkeer-installatie.jsonld#L6512)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-installatie' for subject: [[urn:oslo-toolchain:705376651425eb9014f9efea415bc000db884f1e257f4e619346197a9d443e4d](all-wegenenverkeer-installatie.jsonld#L26229)](all-wegenenverkeer-installatie.jsonld#L8102)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'type vakwerk-element' for subject: [urn:oslo-toolchain:a15662dd2d89f80814e06c7c9cb4cbbf26351c4c16d8eddb9168ea7e485b1f65](all-wegenenverkeer-installatie.jsonld#L11805)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'h. o. h. afstand palen' for subject: [urn:oslo-toolchain:8382fed003ba588993d65abb25be0b5ac42fe55af2e67fd44fff05ed5258496a](all-wegenenverkeer-installatie.jsonld#L13103)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'technische fiche L-muur' for subject: [urn:oslo-toolchain:2f2d81c62aa0a38cf7af0b7d2996eeff3a41f17df72e04a61ac10063082d3a0a](all-wegenenverkeer-installatie.jsonld#L13521)
+
+2026-12-11T12:32:51.229Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'h. o. h. afstand grondankers' for subject: [urn:oslo-toolchain:d0aebfb54b818c0963391344014607e2906409e395af78ede974846cde4b4d90](all-wegenenverkeer-installatie.jsonld#L13597)
+
+2026-12-11T12:32:51.230Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'heeft voeding op zonne-energie' for subject: [urn:oslo-toolchain:e339b9161867126b43bd28401c16f9dc24046c550282c7b9406542fcb6f5beb4](all-wegenenverkeer-installatie.jsonld#L20143)
+
+2026-12-11T12:32:51.230Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'geleidingsgroep T-nummer' for subject: [urn:oslo-toolchain:00ab5719ab2ffa8ad7439dc0fbed74514d1daa3cf64cdf569388a1900ef4f893](all-wegenenverkeer-installatie.jsonld#L21131)
+
+2026-12-11T12:32:51.230Z warn: [JsonLdValidationService]: Labels must not end with a '.': 'Aardingsstelsel details.' for subject: [urn:oslo-toolchain:25daf98fbe38fa6bef68af4048aa739120ddf359a28dbb73159f14df915317c1](all-wegenenverkeer-installatie.jsonld#L24467)
+
+2026-12-11T12:32:51.230Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'IPv4-adres' for subject: [urn:oslo-toolchain:f234af69d4c37434e729828b222f7a450433efcbbccbaf6a4305f435a336ab81](all-wegenenverkeer-installatie.jsonld#L27422)
+
+2026-12-11T12:32:51.230Z warn: [JsonLdValidationService]: Labels must only contain alphabetical characters: 'MIV-lus uitslijprichting' for subject: [urn:oslo-toolchain:fae69e3bf037581d6c92702d80b7e4058e236a1ae4cdebb2b8cdad06b2599afb](all-wegenenverkeer-installatie.jsonld#L27543)
+
+2026-12-11T12:32:51.239Z info: [JsonLdValidationService]: Validation successful! All assigned URIs are whitelisted.
+
+2026-12-11T12:32:51.239Z info: [JsonLdValidationService]: Validation found 100 sentences with spelling mistakes or abbreviations.
+
+2026-12-11T12:32:51.239Z info: [JsonLdValidationService]: Validation found 18 labels with spelling mistakes or abbreviations.
+
+2026-12-11T12:32:51.239Z info: [JsonLdValidationService]: Validation successful! All base URIs seem to be valid.
+
+2026-12-11T12:32:51.239Z info: [JsonLdValidationService]: Validation successful! All referenced classes and attributes seem to be included.
 

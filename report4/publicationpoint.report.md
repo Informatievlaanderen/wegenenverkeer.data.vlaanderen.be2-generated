@@ -1,3 +1,3 @@
 | Execution | Existence | Support |
 | --- | --- | --- |
-| [commit cc073f450ca11513df65fb0837ef05e68ddd79ea](https://github.com/Informatievlaanderen/wegenenverkeer.data.vlaanderen.be2/commit/cc073f450ca11513df65fb0837ef05e68ddd79ea) | [&#9729;](/report4/existence_publicationpoints.report.md)| [&#9728;](/report4/support_publicationpoints.report.md)|
+| [commit 741e0650d658f694ec8f30ef7dc3c6b70e92c9b3](https://github.com/Informatievlaanderen/wegenenverkeer.data.vlaanderen.be2/commit/741e0650d658f694ec8f30ef7dc3c6b70e92c9b3) | [&#9729;](/report4/existence_publicationpoints.report.md)| [&#9728;](/report4/support_publicationpoints.report.md)|
