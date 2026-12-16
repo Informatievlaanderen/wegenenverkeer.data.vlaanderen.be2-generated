@@ -6,9 +6,13 @@
 
 #||# done  
 
-SyntaxError: /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/all-7246f84d00137beb2a6c0ff4f290f1e121a6ad45.jsonld: Unexpected end of JSON input
+#||# start processing  
 
-    at JSON.parse (<anonymous>)
+#||# Checking Namespaces  
 
-    at Object._readFile (/app/node_modules/jsonfile/index.js:25:16)
+#||# Finished  
+
+#||# start writing  
+
+#||# The file has been saved to /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/html/meta_signalisatievlaanderen_nl.json  
 
