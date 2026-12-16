@@ -1,8 +1,8 @@
-INPUTTRANSLATIONFILE: /tmp/workspace/src/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/translation/signalisatievlaanderen_nl.json
+INPUTTRANSLATIONFILE: /tmp/workspace/src/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/translation/_nl.json
 
-OUTPUTTRANSLATIONFILE: /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/translation/signalisatievlaanderen_nl.json
+OUTPUTTRANSLATIONFILE: /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/translation/_nl.json
 
-TRANSLATIONFILE: signalisatievlaanderen_nl.json
+TRANSLATIONFILE: _nl.json
 
 #||# translate for language nl  
 
@@ -12,11 +12,9 @@ TRANSLATIONFILE: signalisatievlaanderen_nl.json
 
 #||# done  
 
-#||# start processing  
+SyntaxError: /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/all-7246f84d00137beb2a6c0ff4f290f1e121a6ad45.jsonld: Unexpected end of JSON input
 
-WARNING The entered language values are the same!  
+    at JSON.parse (<anonymous>)
 
-#||# Write complete  
-
-#||# the file was saved to: /tmp/workspace/report4/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV/translation/signalisatievlaanderen_nl.json  
+    at Object._readFile (/app/node_modules/jsonfile/index.js:25:16)
 
