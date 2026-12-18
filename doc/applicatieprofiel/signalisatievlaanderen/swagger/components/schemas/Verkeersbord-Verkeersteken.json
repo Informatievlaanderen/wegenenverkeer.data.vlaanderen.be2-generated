@@ -63,6 +63,32 @@
     "wettelijkeStatus": {
       "$ref": "#/components/schemas/VerkeerstekenWettelijkeStatus"
     },
+    "realiseert": {
+      "type": "array",
+      "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/DwarseMarkeringToegang"
+          },
+          {
+            "$ref": "#/components/schemas/FiguratiemarkeringToegang"
+          },
+          {
+            "$ref": "#/components/schemas/OverlangseMarkering"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "@type",
+          "mapping": {
+            "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
+            "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
+            "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
+          }
+        }
+      },
+      "minItems": 1
+    },
     "bevatVerkeersteken": {
       "type": "array",
       "description": "undefined Lijst van Verkeersteken items.",
@@ -110,32 +136,6 @@
             "Verkeersteken": "#/components/schemas/Verkeersteken",
             "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
             "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
-          }
-        }
-      },
-      "minItems": 1
-    },
-    "realiseert": {
-      "type": "array",
-      "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
-      "items": {
-        "oneOf": [
-          {
-            "$ref": "#/components/schemas/DwarseMarkeringToegang"
-          },
-          {
-            "$ref": "#/components/schemas/FiguratiemarkeringToegang"
-          },
-          {
-            "$ref": "#/components/schemas/OverlangseMarkering"
-          }
-        ],
-        "discriminator": {
-          "propertyName": "@type",
-          "mapping": {
-            "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
-            "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
-            "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
           }
         }
       },

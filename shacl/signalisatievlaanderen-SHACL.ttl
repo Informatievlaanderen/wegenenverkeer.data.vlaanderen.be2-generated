@@ -23,12 +23,12 @@
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#RelatieobjectShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratiemarkeringVKSShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordopstellingVKSShape>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DirectioneleRelatieSignalisatieVlaanderenShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordsteunVKSShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#LinkObjectSVShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#BaseAttributenSignalisatieVlaanderenShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VKSSteunShape>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangsMarkeringVKSShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DwarseMarkeringVKSShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#GroepDwarse-EnFiguratiemarkeringShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape>,
@@ -123,6 +123,7 @@
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#MimetypeShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#ProvincieShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#GemeenteShape>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#WindzonesVanEenVerkeersbordopstellingShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#MateriaalSoortenShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DraagconstructieBeschermlaagShape>,
     <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OndergrondSVShape>,
@@ -535,30 +536,19 @@
     shacl:minCount 1;
     shacl:name "hoek"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.hoek>
-  ];
-  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling> .
-
-<https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape> a shacl:NodeShape;
-  rdfs:label "Aanzicht verkeersbordopstelling VKS"@nl;
-  <http://purl.org/vocab/vann/usageNote> "Implementatietype enkel voor Signalisatie Vlaanderen (VKS)."@nl;
-  rdfs:comment "Implementatie klasse voor VKS als extensie op de AanzichtVerkeersbordopstelling van de OTL."@nl;
-  rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS>;
-  shacl:closed false;
-  shacl:property [
+  ], [
     a shacl:PropertyShape;
     rdfs:label "orientatiehoek"@nl;
-    <http://purl.org/vocab/vann/usageNote> "Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS)."@nl;
     rdfs:comment "De hoek van het aanzicht in radialen. Gaat tegenwijzerzin in, 0 punt is aanzicht voor wie van zuid naar noord gaat."@nl;
-    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS.Orientatiehoek>;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling.Orientatiehoek>;
     shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen>;
     shacl:description "De hoek van het aanzicht in radialen. Gaat tegenwijzerzin in, 0 punt is aanzicht voor wie van zuid naar noord gaat."@nl;
     shacl:maxCount 1;
     shacl:minCount 1;
     shacl:name "orientatiehoek"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.orientatiehoek>
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.orientatiehoek>
   ];
-  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling>,
-    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS> .
+  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AdresShape> a shacl:NodeShape;
   rdfs:label "Adres"@nl;
@@ -1321,6 +1311,25 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS.verschuiningshoek>
   ], [
     a shacl:PropertyShape;
+    rdfs:label "wegsegment"@nl;
+    rdfs:comment "Wegsegment waaropj de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DwarseMarkeringVKS.Wegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Wegsegment waaropj de markering geplaatst is."@nl;
+    shacl:name "wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS.wegSegment>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "gelinkt wegsegment"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS)."@nl;
+    rdfs:comment "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DwarseMarkeringVKS.GelinktWegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    shacl:name "gelinkt wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DwarseMarkeringVKS.gelinktWegsegment>
+  ], [
+    a shacl:PropertyShape;
     rdfs:label "orientatiehoek"@nl;
     <http://purl.org/vocab/vann/usageNote> "Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS)."@nl;
     rdfs:comment "De hoek, uitgedrukt in radialen, die de oriëntatie vastlegt van de markering ten opzichte van een vooropgestelde as."@nl;
@@ -1443,6 +1452,25 @@
     shacl:minCount 1;
     shacl:name "verschuiningshoek"@nl;
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS.verschuiningshoek>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "wegsegment"@nl;
+    rdfs:comment "Wegsegment waarop de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratiemarkeringVKS.Wegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Wegsegment waarop de markering geplaatst is."@nl;
+    shacl:name "wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS.wegSegment>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "gelinkt wegsegment"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS)."@nl;
+    rdfs:comment "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratiemarkeringVKS.GelinktWegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    shacl:name "gelinkt wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#FiguratieMarkeringVKS.gelinktWegsegment>
   ], [
     a shacl:PropertyShape;
     rdfs:label "orientatiehoek"@nl;
@@ -2237,6 +2265,35 @@
     shacl:path <https://data.vlaanderen.be/ns/mobiliteit#bevatVerkeersteken>
   ];
   shacl:targetClass <https://data.vlaanderen.be/ns/mobiliteit#OntwerpVerkeersteken> .
+
+<https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangsMarkeringVKSShape> a shacl:NodeShape;
+  rdfs:label "Overlangs markering VKS"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Implementatietype enkel voor Signalisatie Vlaanderen (VKS)."@nl;
+  rdfs:comment "Implementatie klasse voor VKS als extensie op de OverlangsMarkering van de OTL."@nl;
+  rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangsMarkeringVKS>;
+  shacl:closed false;
+  shacl:property [
+    a shacl:PropertyShape;
+    rdfs:label "wegsegment"@nl;
+    rdfs:comment "Wegsegment waaropj de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangsMarkeringVKS.Wegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Wegsegment waaropj de markering geplaatst is."@nl;
+    shacl:name "wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#OverlangseMarkeringVKS.wegSegment>
+  ], [
+    a shacl:PropertyShape;
+    rdfs:label "gelinkt wegsegment"@nl;
+    <http://purl.org/vocab/vann/usageNote> "Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS)."@nl;
+    rdfs:comment "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangsMarkeringVKS.GelinktWegsegment>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#DtcExterneReferentie>;
+    shacl:description "Gelinkt wegsegment waarbij de markering geplaatst is."@nl;
+    shacl:name "gelinkt wegsegment"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#OverlangseMarkeringVKS.gelinktWegsegment>
+  ];
+  shacl:targetClass <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#OverlangseMarkering>,
+    <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#OverlangseMarkeringVKS> .
 
 <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangseMarkeringShape> a shacl:NodeShape;
   rdfs:label "Overlangse markering"@nl;
@@ -3113,6 +3170,17 @@
     shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling.wegSegment>
   ], [
     a shacl:PropertyShape;
+    rdfs:label "windzone"@nl;
+    rdfs:comment "De windbelastingszone waarin de verkeersbordopstelling zich bevindt en die bepalend is voor het vastleggen van de vereiste winddrukklasse."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersbordopstelling.Windzone>;
+    shacl:description "De windbelastingszone waarin de verkeersbordopstelling zich bevindt en die bepalend is voor het vastleggen van de vereiste winddrukklasse."@nl;
+    shacl:maxCount 1;
+    shacl:minCount 1;
+    shacl:name "windzone"@nl;
+    shacl:nodeKind shacl:BlankNodeOrIRI;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#Verkeersbordopstelling.windzone>
+  ], [
+    a shacl:PropertyShape;
     rdfs:label "soort steun"@nl;
     <http://purl.org/vocab/vann/usageNote> "Attribuut uit gebruik sinds versie xxx"@nl;
     rdfs:comment "Aanduiding welk type steun het verkeersbord draagt."@nl;
@@ -3395,6 +3463,16 @@
     shacl:path <https://data.vlaanderen.be/ns/mobiliteit#Verkeersteken.wettelijkeStatus>
   ], [
     a shacl:PropertyShape;
+    rdfs:label "Realiseert"@nl;
+    rdfs:comment "Verwijst naar een extern element in een extern vocabularium."@nl;
+    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken.Realiseert>;
+    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering>;
+    shacl:description "Verwijst naar een extern element in een extern vocabularium."@nl;
+    shacl:maxCount 1;
+    shacl:name "Realiseert"@nl;
+    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert>
+  ], [
+    a shacl:PropertyShape;
     rdfs:label "bevat verkeersteken"@nl;
     rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken.BevatVerkeersteken>;
     shacl:maxCount 1;
@@ -3418,16 +3496,6 @@
     shacl:name "heeft gerelateerd verkeersteken"@nl;
     shacl:or ([shacl:class <https://data.vlaanderen.be/ns/mobiliteit#Verkeersteken>] [shacl:class <https://data.vlaanderen.be/ns/mobiliteit#VerkeersbordVerkeersteken>] [shacl:class <https://data.vlaanderen.be/ns/mobiliteit#WegmarkeringVerkeersteken>]);
     shacl:path <https://data.vlaanderen.be/ns/mobiliteit#heeftGerelateerdVerkeersteken>
-  ], [
-    a shacl:PropertyShape;
-    rdfs:label "Realiseert"@nl;
-    rdfs:comment "Verwijst naar een extern element in een extern vocabularium."@nl;
-    rdfs:seeAlso <https://wegenenverkeer.data.dev-vlaanderen.be/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken.Realiseert>;
-    shacl:class <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering>;
-    shacl:description "Verwijst naar een extern element in een extern vocabularium."@nl;
-    shacl:maxCount 1;
-    shacl:name "Realiseert"@nl;
-    shacl:path <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert>
   ], [
     a shacl:PropertyShape;
     rdfs:label "Realiseert"@nl;

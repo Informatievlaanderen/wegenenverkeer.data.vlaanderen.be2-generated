@@ -5829,6 +5829,20 @@
                   "id": "$response.body#/OverlangseMarkering.asset-Versie/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `AssetVersie` op te halen."
+              },
+              "OverlangseMarkering.wegsegment": {
+                "operationId": "OverlangseMarkeringGET",
+                "parameters": {
+                  "id": "$response.body#/OverlangseMarkering.wegsegment/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ExterneReferentie` op te halen."
+              },
+              "OverlangseMarkering.gelinktWegsegment": {
+                "operationId": "OverlangseMarkeringGET",
+                "parameters": {
+                  "id": "$response.body#/OverlangseMarkering.gelinktWegsegment/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `ExterneReferentie` op te halen."
               }
             }
           },
@@ -11323,6 +11337,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `VerkeerstekenWettelijkeStatus` op te halen."
               },
+              "Verkeersbord-Verkeersteken.realiseert": {
+                "operationId": "Verkeersbord-VerkeerstekenGET",
+                "parameters": {
+                  "id": "$response.body#/Verkeersbord-Verkeersteken.realiseert/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
+              },
               "Verkeersbord-Verkeersteken.bevatVerkeersteken": {
                 "operationId": "Verkeersbord-VerkeerstekenGET",
                 "parameters": {
@@ -11336,13 +11357,6 @@
                   "id": "$response.body#/Verkeersbord-Verkeersteken.heeftGerelateerdVerkeersteken/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verkeersteken` op te halen."
-              },
-              "Verkeersbord-Verkeersteken.realiseert": {
-                "operationId": "Verkeersbord-VerkeerstekenGET",
-                "parameters": {
-                  "id": "$response.body#/Verkeersbord-Verkeersteken.realiseert/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
               },
               "Verkeersbord-Verkeersteken.asset-Id": {
                 "operationId": "Verkeersbord-VerkeerstekenGET",
@@ -11603,6 +11617,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `VerkeerstekenWettelijkeStatus` op te halen."
               },
+              "Verkeersteken.realiseert": {
+                "operationId": "VerkeerstekenGET",
+                "parameters": {
+                  "id": "$response.body#/Verkeersteken.realiseert/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
+              },
               "Verkeersteken.bevatVerkeersteken": {
                 "operationId": "VerkeerstekenGET",
                 "parameters": {
@@ -11616,13 +11637,6 @@
                   "id": "$response.body#/Verkeersteken.heeftGerelateerdVerkeersteken/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verkeersteken` op te halen."
-              },
-              "Verkeersteken.realiseert": {
-                "operationId": "VerkeerstekenGET",
-                "parameters": {
-                  "id": "$response.body#/Verkeersteken.realiseert/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
               },
               "Verkeersteken.asset-Id": {
                 "operationId": "VerkeerstekenGET",
@@ -14594,6 +14608,13 @@
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `VerkeerstekenWettelijkeStatus` op te halen."
               },
+              "WegmarkeringVerkeersteken.realiseert": {
+                "operationId": "WegmarkeringVerkeerstekenGET",
+                "parameters": {
+                  "id": "$response.body#/WegmarkeringVerkeersteken.realiseert/@id"
+                },
+                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
+              },
               "WegmarkeringVerkeersteken.bevatVerkeersteken": {
                 "operationId": "WegmarkeringVerkeerstekenGET",
                 "parameters": {
@@ -14607,13 +14628,6 @@
                   "id": "$response.body#/WegmarkeringVerkeersteken.heeftGerelateerdVerkeersteken/@id"
                 },
                 "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Verkeersteken` op te halen."
-              },
-              "WegmarkeringVerkeersteken.realiseert": {
-                "operationId": "WegmarkeringVerkeerstekenGET",
-                "parameters": {
-                  "id": "$response.body#/WegmarkeringVerkeersteken.realiseert/@id"
-                },
-                "description": "De waarde van het attribuut `@id` kan gebruikt worden om het gerefereerde object van het type `Markering` op te halen."
               },
               "WegmarkeringVerkeersteken.asset-Id": {
                 "operationId": "WegmarkeringVerkeerstekenGET",
@@ -19567,6 +19581,22 @@
           },
           "asset-Versie": {
             "$ref": "#/components/schemas/AssetVersie"
+          },
+          "wegsegment": {
+            "type": "array",
+            "description": "Wegsegment waaropj de markering geplaatst is. Lijst van ExterneReferentie items.",
+            "items": {
+              "$ref": "#/components/schemas/ExterneReferentie"
+            },
+            "minItems": 1
+          },
+          "gelinktWegsegment": {
+            "type": "array",
+            "description": "Gelinkt wegsegment waarbij de markering geplaatst is. Gebruik deze eigenschap enkel voor aanlevering ikv Signalisatie Vlaanderen (VKS). Lijst van ExterneReferentie items.",
+            "items": {
+              "$ref": "#/components/schemas/ExterneReferentie"
+            },
+            "minItems": 1
           }
         },
         "required": [
@@ -20502,6 +20532,32 @@
           "wettelijkeStatus": {
             "$ref": "#/components/schemas/VerkeerstekenWettelijkeStatus"
           },
+          "realiseert": {
+            "type": "array",
+            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/OverlangseMarkering"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
+                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
+                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "bevatVerkeersteken": {
             "type": "array",
             "description": "undefined Lijst van Verkeersteken items.",
@@ -20549,32 +20605,6 @@
                   "Verkeersteken": "#/components/schemas/Verkeersteken",
                   "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
                   "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
-                }
-              }
-            },
-            "minItems": 1
-          },
-          "realiseert": {
-            "type": "array",
-            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
-            "items": {
-              "oneOf": [
-                {
-                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/OverlangseMarkering"
-                }
-              ],
-              "discriminator": {
-                "propertyName": "@type",
-                "mapping": {
-                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
-                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
-                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
                 }
               }
             },
@@ -20689,6 +20719,32 @@
           "wettelijkeStatus": {
             "$ref": "#/components/schemas/VerkeerstekenWettelijkeStatus"
           },
+          "realiseert": {
+            "type": "array",
+            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/OverlangseMarkering"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
+                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
+                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "bevatVerkeersteken": {
             "type": "array",
             "description": "undefined Lijst van Verkeersteken items.",
@@ -20736,32 +20792,6 @@
                   "Verkeersteken": "#/components/schemas/Verkeersteken",
                   "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
                   "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
-                }
-              }
-            },
-            "minItems": 1
-          },
-          "realiseert": {
-            "type": "array",
-            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
-            "items": {
-              "oneOf": [
-                {
-                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/OverlangseMarkering"
-                }
-              ],
-              "discriminator": {
-                "propertyName": "@type",
-                "mapping": {
-                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
-                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
-                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
                 }
               }
             },
@@ -21764,6 +21794,32 @@
           "wettelijkeStatus": {
             "$ref": "#/components/schemas/VerkeerstekenWettelijkeStatus"
           },
+          "realiseert": {
+            "type": "array",
+            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
+                },
+                {
+                  "$ref": "#/components/schemas/OverlangseMarkering"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "@type",
+                "mapping": {
+                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
+                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
+                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
+                }
+              }
+            },
+            "minItems": 1
+          },
           "bevatVerkeersteken": {
             "type": "array",
             "description": "undefined Lijst van Verkeersteken items.",
@@ -21811,32 +21867,6 @@
                   "Verkeersteken": "#/components/schemas/Verkeersteken",
                   "Verkeersbord-Verkeersteken": "#/components/schemas/Verkeersbord-Verkeersteken",
                   "WegmarkeringVerkeersteken": "#/components/schemas/WegmarkeringVerkeersteken"
-                }
-              }
-            },
-            "minItems": 1
-          },
-          "realiseert": {
-            "type": "array",
-            "description": "Verwijst naar een extern element in een extern vocabularium. Lijst van Markering items.",
-            "items": {
-              "oneOf": [
-                {
-                  "$ref": "#/components/schemas/DwarseMarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/FiguratiemarkeringToegang"
-                },
-                {
-                  "$ref": "#/components/schemas/OverlangseMarkering"
-                }
-              ],
-              "discriminator": {
-                "propertyName": "@type",
-                "mapping": {
-                  "DwarseMarkeringToegang": "#/components/schemas/DwarseMarkeringToegang",
-                  "FiguratiemarkeringToegang": "#/components/schemas/FiguratiemarkeringToegang",
-                  "OverlangseMarkering": "#/components/schemas/OverlangseMarkering"
                 }
               }
             },
